@@ -26,7 +26,7 @@ A separate roll history and more dice looks are planned.
 
 ## Install
 
-Install DiceRoller from [InkApps](https://inkapps.mudita.com/) on your Kompakt, or download the APK from
+Install DiceRoller from [InkApps](https://inkapps.mudita.com/apps/2740e196-ee27-40b4-bc14-13ecece6e3de) on your Kompakt, or download the APK from
 [GitHub Releases](https://github.com/dkarski/diceroller/releases/latest). Both are signed with the same key, so you can
 update from either source without losing your settings. To verify a download, see [SECURITY.md](SECURITY.md).
 
