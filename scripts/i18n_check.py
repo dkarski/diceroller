@@ -25,9 +25,11 @@ LANG_FILE = next((ROOT / "app/src/main/java").rglob("AppLanguage.kt"))
 SPECIAL = {"he": "iw", "id": "in", "zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "fil": "b+fil"}
 # Short labels shown in tiles, tabs and buttons: warn when a translation is much longer than English.
 SHORT_LABELS = {
-    "soon", "settings_title", "home_unit_life", "home_unit_players", "menu_continue", "menu_restart", "cancel",
-    "settings_vibration", "settings_section_app",
-    "coming_soon_copy", "settings_language", "language_system_default", "settings_about", "about_tip_jar",
+    "settings_title", "settings_vibration", "settings_language", "settings_about",
+    "language_system_default", "about_tip_jar", "back", "cancel",
+    # DiceRoller: the Custom icon label, Combine bar buttons and editor title stay on one line (docs/DECISIONS.md).
+    "roll_label", "combine_rolls", "combine_done", "reroll_set", "custom_dialog_title", "save_custom",
+    "coin_label", "custom_label",
 }
 PLACEHOLDER = re.compile(r"%(\d+\$)?[sd]")
 

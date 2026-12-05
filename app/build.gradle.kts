@@ -63,7 +63,8 @@ android {
         debug {
             // Separate package: the ADB debug build and the InkApps release build can coexist
             // even though they are signed with different keys.
-            applicationIdSuffix = ".debug"
+            // -PtestInstall: a separate app for UI tests on the phone, so the data in .debug stays untouched.
+            applicationIdSuffix = if (project.hasProperty("testInstall")) ".test" else ".debug"
             versionNameSuffix = "-debug"
         }
         release {
@@ -72,6 +73,14 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("release")
+        }
+        // Local release-mode validation: always the disposable .test app, never a production signing choice.
+        create("minifiedTest") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".test"
+            versionNameSuffix = "-minified-test"
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
         }
     }
 
