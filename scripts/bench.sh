@@ -18,11 +18,14 @@ fi
 
 echo "== $PKG on $(adb shell getprop ro.product.model | tr -d '\r'), Android $(adb shell getprop ro.build.version.release | tr -d '\r')"
 
+# A locked or sleeping screen gives no TotalTime: wake and unlock first.
+adb shell input keyevent KEYCODE_WAKEUP; adb shell wm dismiss-keyguard; sleep 2
+
 # Cold start: force-stop before every launch, read TotalTime from am start -W.
 times=()
 for i in $(seq 1 "$RUNS"); do
-  adb shell input keyevent KEYCODE_WAKEUP; adb shell wm dismiss-keyguard
   adb shell am force-stop "$PKG"
+  adb shell input keyevent KEYCODE_WAKEUP; adb shell wm dismiss-keyguard # the panel may lock between runs
   sleep 1
   t="$(adb shell am start -W -n "$PKG/$ACT" | tr -d '\r' | awk -F': ' '/TotalTime/ {print $2}')"
   times+=("$t")
@@ -40,4 +43,3 @@ adb shell dumpsys meminfo "$PKG" | tr -d '\r' | awk '/TOTAL PSS:|TOTAL:/ {print 
 APK_PATH="$(adb shell pm path "$PKG" | head -1 | tr -d '\r' | sed 's/package://')"
 SIZE="$(adb shell stat -c %s "$APK_PATH" | tr -d '\r')"
 echo "APK size: $((SIZE / 1024)) KB ($APK_PATH)"
-

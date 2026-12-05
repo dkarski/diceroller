@@ -155,9 +155,7 @@ private fun CombineBar(session: RollSession, onCombiningChange: (Boolean) -> Uni
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         if (!session.combining) {
-            AppOutlinedButton({ onCombiningChange(true) }, Modifier.fillMaxWidth().height(48.dp)) {
-                TextMMD(stringResource(R.string.combine_rolls))
-            }
+            AppOutlinedButton(stringResource(R.string.combine_rolls), { onCombiningChange(true) })
         } else {
             Column(Modifier.weight(1f)) {
                 TextMMD(
@@ -168,14 +166,12 @@ private fun CombineBar(session: RollSession, onCombiningChange: (Boolean) -> Uni
                 TextMMD(
                     pluralStringResource(R.plurals.dice_count, session.count, session.count),
                     style = MaterialTheme.typography.bodyMedium,
+                    maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
                 )
             }
-            AppOutlinedButton({ onCombiningChange(false) }, Modifier.height(48.dp)) {
-                TextMMD(stringResource(R.string.combine_done))
-            }
-            AppOutlinedButton(onReroll, Modifier.height(48.dp), enabled = session.canReroll) {
-                TextMMD(stringResource(R.string.reroll_set))
-            }
+            AppOutlinedButton(stringResource(R.string.combine_done), { onCombiningChange(false) }, Modifier)
+            // Nothing to reroll yet: dotted, not grey (E Ink).
+            AppOutlinedButton(stringResource(R.string.reroll_set), onReroll, Modifier, enabled = session.canReroll)
         }
     }
 }
@@ -195,7 +191,11 @@ private fun CustomIcon(sides: Int, size: Dp, onEdit: () -> Unit) {
             )
         }
         HorizontalDividerMMD(thickness = 1.5.dp, color = MaterialTheme.colorScheme.onSurface)
-        TextMMD(stringResource(R.string.roll_label), fontSize = 12.sp, lineHeight = 16.sp, fontWeight = FontWeight.Bold)
+        // One line in every language: a long word is cut, never wrapped over the box border.
+        TextMMD(
+            stringResource(R.string.roll_label), fontSize = 12.sp, lineHeight = 16.sp, fontWeight = FontWeight.Bold,
+            maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(horizontal = 2.dp),
+        )
     }
 }
 

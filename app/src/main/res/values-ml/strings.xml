@@ -9,6 +9,7 @@
     <string name="settings_about">ആപ്പിനെക്കുറിച്ച്</string>
     <string name="settings_section_app">ആപ്പ്</string>
     <string name="back">തിരികെ</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
     <string name="settings_language">ഭാഷ</string>
     <string name="language_system_default">സിസ്റ്റം ഭാഷ</string>
     <string name="language_more">കൂടുതൽ ഭാഷകൾ</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">നിയമം അനുവദിക്കുന്ന പരിധി വരെ, ആപ്പ് ഉപയോഗിച്ചതുമൂലമുള്ള നഷ്ടത്തിന് ഡെവലപ്പർ (%1$s, %2$s) ഉത്തരവാദിയല്ല. ഉപഭോക്താവെന്ന നിലയിലുള്ള നിങ്ങളുടെ നിയമപരമായ അവകാശങ്ങളെ ഇത് ബാധിക്കുന്നില്ല.</string>
     <string name="licenses_intro">%1$s ഈ ഓപ്പൺ സോഴ്സ് ഭാഗങ്ങൾ ഉപയോഗിച്ച് നിർമ്മിച്ചതാണ്:</string>
     <string name="license_text">ലൈസൻസ് വാചകം: %1$s</string>
+    <string name="runtime_libraries">റൺടൈം ലൈബ്രറികൾ</string>
     <string name="tip_jar_text">%1$s ഇഷ്ടമായോ? %2$s-യിൽ ടിപ്പ് നൽകാൻ മറ്റൊരു ഫോൺ കൊണ്ട് കോഡ് സ്കാൻ ചെയ്യുക. ടിപ്പ് സ്വമേധയാ ഉള്ളതാണ്, ഒന്നും അൺലോക്ക് ചെയ്യുന്നില്ല.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">എറിയലുകൾ കൂട്ടുക</string>
@@ -44,15 +46,15 @@
     <string name="custom_label">സ്വന്തം</string>
     <string name="coin_label">നാണയം</string>
     <string name="flip_coin">നാണയം എറിയുക</string>
-    <string name="roll_label">എറിയുക</string>
+    <string name="roll_label">എറി</string>
     <string name="coin_heads">തല</string>
     <string name="coin_tails">വാൽ</string>
     <string name="reroll_set">വീണ്ടും</string>
-    <string name="combine_done">പൂർത്തിയായി</string>
+    <string name="combine_done">ശരി</string>
     <string name="coin_as_numbers">നാണയം അക്കങ്ങളായി</string>
     <string name="keep_screen_on">സ്ക്രീൻ എപ്പോഴും ഓൺ</string>
     <string name="dark_theme">ഡാർക്ക് തീം</string>
-    <string name="custom_dialog_title">സ്വന്തം ഡൈസ്</string>
+    <string name="custom_dialog_title">സ്വന്തം</string>
     <string name="custom_sides_label">വശങ്ങൾ</string>
     <string name="custom_invalid">2 മുതൽ 9999 വരെയുള്ള ഒരു പൂർണ്ണസംഖ്യ നൽകുക.</string>
     <string name="custom_range_hint">1 മുതൽ ഈ സംഖ്യ വരെ എറിയുന്നു.</string>

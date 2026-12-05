@@ -9,6 +9,7 @@
     <string name="settings_about">Tungkol</string>
     <string name="settings_section_app">App</string>
     <string name="back">Bumalik</string>
+    <string name="cancel">Kanselahin</string>
     <string name="settings_language">Wika</string>
     <string name="language_system_default">Default ng system</string>
     <string name="language_more">Iba pang wika</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Hangga\'t pinapayagan ng batas, hindi mananagot ang developer (%1$s, %2$s) sa pinsalang dulot ng paggamit ng app. Hindi naaapektuhan ang iyong mga karapatan bilang consumer ayon sa batas.</string>
     <string name="licenses_intro">Ginawa ang %1$s gamit ang mga open source na bahaging ito:</string>
     <string name="license_text">Teksto ng lisensya: %1$s</string>
+    <string name="runtime_libraries">Mga runtime library</string>
     <string name="tip_jar_text">Gusto mo ba ang %1$s? I-scan ang code gamit ang ibang telepono para mag-iwan ng tip sa %2$s. Boluntaryo ang mga tip at walang binubuksan.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Pagsamahin ang mga roll</string>

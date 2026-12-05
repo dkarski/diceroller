@@ -9,6 +9,7 @@
     <string name="settings_about">ઍપ વિશે</string>
     <string name="settings_section_app">ઍપ</string>
     <string name="back">પાછળ</string>
+    <string name="cancel">રદ કરો</string>
     <string name="settings_language">ભાષા</string>
     <string name="language_system_default">સિસ્ટમની ભાષા</string>
     <string name="language_more">વધુ ભાષાઓ</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">કાયદો મંજૂરી આપે ત્યાં સુધી ડેવલપર (%1$s, %2$s) ઍપના ઉપયોગથી થતા નુકસાન માટે જવાબદાર નથી. આનાથી ગ્રાહક તરીકે તમારા કાનૂની અધિકારો પર અસર થતી નથી.</string>
     <string name="licenses_intro">%1$s આ ઓપન સોર્સ ભાગોથી બનેલી છે:</string>
     <string name="license_text">લાઇસન્સનો ટેક્સ્ટ: %1$s</string>
+    <string name="runtime_libraries">રનટાઇમ લાઇબ્રેરીઓ</string>
     <string name="tip_jar_text">%1$s ગમી? %2$s પર ટિપ આપવા માટે બીજા ફોનથી કોડ સ્કૅન કરો. ટિપ સ્વૈચ્છિક છે અને કંઈ અનલૉક કરતી નથી.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">ફેંકોનો સરવાળો</string>

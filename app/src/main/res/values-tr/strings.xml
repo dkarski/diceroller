@@ -9,6 +9,7 @@
     <string name="settings_about">Hakkında</string>
     <string name="settings_section_app">Uygulama</string>
     <string name="back">Geri</string>
+    <string name="cancel">İptal</string>
     <string name="settings_language">Dil</string>
     <string name="language_system_default">Sistem dili</string>
     <string name="language_more">Diğer diller</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Yasaların izin verdiği ölçüde geliştirici (%1$s, %2$s) uygulamanın kullanımından doğan zararlardan sorumlu değildir. Yasal tüketici haklarınız bundan etkilenmez.</string>
     <string name="licenses_intro">%1$s şu açık kaynak bileşenleriyle yapılmıştır:</string>
     <string name="license_text">Lisans metni: %1$s</string>
+    <string name="runtime_libraries">Çalışma zamanı kitaplıkları</string>
     <string name="tip_jar_text">%1$s\'i beğendiniz mi? %2$s üzerinden bahşiş bırakmak için kodu başka bir telefonla tarayın. Bahşişler isteğe bağlıdır ve hiçbir şeyin kilidini açmaz.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Atışları topla</string>

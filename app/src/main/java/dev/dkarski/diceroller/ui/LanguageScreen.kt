@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyListScope
@@ -54,7 +55,7 @@ import dev.dkarski.diceroller.ui.theme.AppTheme
  * Settings > Language, modelled on the system Settings > System Language screen: one line per language,
  * radio button, each language under its own name. Order: System default, the 9 MuditaOS system languages
  * (system order), then "More languages" grouped by script. The search icon filters by own name, English name,
- * name in the current UI language and tag.
+ * name in the current UI language and tag. The heading and the search appear only when there are more languages.
  *
  * [selectedTag] null = System default. [onSelect] receives null for System default.
  */
@@ -81,11 +82,11 @@ fun LanguageScreen(
             null
         },
         actions = {
-            if (!searching) {
+            if (!searching && AppLanguages.more.isNotEmpty()) {
                 IconButton(onClick = { searching = true }) {
                     Icon(painterResource(R.drawable.ic_search), contentDescription = stringResource(R.string.language_search))
                 }
-            } else if (query.isNotEmpty()) {
+            } else if (searching && query.isNotEmpty()) {
                 IconButton(onClick = { query = "" }) {
                     Icon(painterResource(R.drawable.ic_close), contentDescription = stringResource(R.string.language_clear_search))
                 }
@@ -121,6 +122,7 @@ private fun LazyListScope.fullList(selectedTag: String?, onSelect: (String?) -> 
         LanguageRowWithLabel(R.string.language_system_default, selected = selectedTag == null) { onSelect(null) }
     }
     items(AppLanguages.system, key = { it.tag }) { lang -> LanguageItem(lang, selectedTag, onSelect) }
+    if (AppLanguages.more.isEmpty()) return
     item(key = "more-header") {
         TextMMD(
             text = stringResource(R.string.language_more),
@@ -149,7 +151,7 @@ private fun LanguageRow(name: String, selected: Boolean, onClick: () -> Unit) {
             .clickable(onClick = onClick, role = Role.RadioButton, interactionSource = null, indication = null),
     ) {
         Row(
-            modifier = Modifier.fillMaxWidth().padding(start = 16.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
+            modifier = Modifier.fillMaxWidth().heightIn(min = ListRowHeight).padding(start = 16.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             RadioButtonMMD(selected = selected, onClick = null)
@@ -192,7 +194,7 @@ private fun SearchField(query: String, onQueryChange: (String) -> Unit) {
 }
 
 /** About one screen of rows per swipe (E Ink jump scrolling). */
-private const val SCROLL_STEP = 9
+private const val SCROLL_STEP = 6
 
 @Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable

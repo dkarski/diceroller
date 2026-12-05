@@ -15,7 +15,8 @@ export PROJECT_ROOT
 # App identity. The Kotlin namespace and package are dev.dkarski.diceroller.
 APP_ID="dev.dkarski.diceroller"
 export APP_SLUG="diceroller"
-export DEBUG_APP_ID="$APP_ID.debug"
+export DEBUG_APP_ID="${DEBUG_APP_ID:-$APP_ID.debug}" # UI tests: DEBUG_APP_ID=$APP_ID.test leaves the .debug data alone
+export TEST_APP_ID="$APP_ID.test" # gradlew -PtestInstall and minifiedTest
 export RELEASE_APP_ID="$APP_ID"
 export MAIN_ACTIVITY="dev.dkarski.diceroller.MainActivity"
 

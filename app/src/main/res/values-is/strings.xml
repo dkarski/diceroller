@@ -9,6 +9,7 @@
     <string name="settings_about">Um forritið</string>
     <string name="settings_section_app">Forrit</string>
     <string name="back">Til baka</string>
+    <string name="cancel">Hætta við</string>
     <string name="settings_language">Tungumál</string>
     <string name="language_system_default">Tungumál kerfis</string>
     <string name="language_more">Fleiri tungumál</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Að því marki sem lög leyfa ber forritarinn (%1$s, %2$s) ekki ábyrgð á tjóni sem hlýst af notkun forritsins. Þetta hefur ekki áhrif á lögbundin neytendaréttindi þín.</string>
     <string name="licenses_intro">%1$s er byggt á þessum hlutum úr opnum hugbúnaði:</string>
     <string name="license_text">Texti leyfis: %1$s</string>
+    <string name="runtime_libraries">Keyrslusöfn</string>
     <string name="tip_jar_text">Líkar þér %1$s? Skannaðu kóðann með öðrum síma til að gefa þjórfé á %2$s. Þjórfé er valfrjálst og opnar ekkert.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Leggja köst saman</string>

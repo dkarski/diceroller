@@ -9,6 +9,7 @@
     <string name="settings_about">ऐप के बारे में</string>
     <string name="settings_section_app">ऐप</string>
     <string name="back">वापस</string>
+    <string name="cancel">रद्द करें</string>
     <string name="settings_language">भाषा</string>
     <string name="language_system_default">सिस्टम की भाषा</string>
     <string name="language_more">और भाषाएँ</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">कानून द्वारा अनुमत सीमा तक डेवलपर (%1$s, %2$s) ऐप के उपयोग से हुए नुकसान के लिए ज़िम्मेदार नहीं है। इससे उपभोक्ता के रूप में आपके कानूनी अधिकार प्रभावित नहीं होते।</string>
     <string name="licenses_intro">%1$s इन ओपन सोर्स हिस्सों से बना है:</string>
     <string name="license_text">लाइसेंस का पाठ: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लाइब्रेरी</string>
     <string name="tip_jar_text">%1$s पसंद आया? %2$s पर टिप देने के लिए कोड को दूसरे फ़ोन से स्कैन करें। टिप स्वैच्छिक है और कुछ भी अनलॉक नहीं करती।</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">रोल जोड़ें</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Қолданба туралы</string>
     <string name="settings_section_app">Қолданба</string>
     <string name="back">Артқа</string>
+    <string name="cancel">Бас тарту</string>
     <string name="settings_language">Тіл</string>
     <string name="language_system_default">Жүйе тілі</string>
     <string name="language_more">Басқа тілдер</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Заң рұқсат ететін шекте әзірлеуші (%1$s, %2$s) қолданбаны пайдаланудан келген зиян үшін жауап бермейді. Бұл тұтынушы ретіндегі заңды құқықтарыңызға әсер етпейді.</string>
     <string name="licenses_intro">%1$s мына ашық бастапқы код бөліктерімен жасалған:</string>
     <string name="license_text">Лицензия мәтіні: %1$s</string>
+    <string name="runtime_libraries">Орындау кітапханалары</string>
     <string name="tip_jar_text">%1$s ұнай ма? %2$s-да шайпұл қалдыру үшін кодты басқа телефонмен сканерлеңіз. Шайпұл ерікті және ештеңені ашпайды.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Лақтыруларды қосу</string>

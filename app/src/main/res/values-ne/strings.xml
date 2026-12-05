@@ -9,6 +9,7 @@
     <string name="settings_about">एपबारे</string>
     <string name="settings_section_app">एप</string>
     <string name="back">पछाडि</string>
+    <string name="cancel">रद्द गर्नुहोस्</string>
     <string name="settings_language">भाषा</string>
     <string name="language_system_default">प्रणालीको भाषा</string>
     <string name="language_more">थप भाषाहरू</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">कानुनले अनुमति दिएसम्म डेभलपर (%1$s, %2$s) एपको प्रयोगबाट हुने हानिका लागि जिम्मेवार हुँदैन। यसले उपभोक्ताका रूपमा तपाईंका कानुनी अधिकारमा असर गर्दैन।</string>
     <string name="licenses_intro">%1$s यी खुला स्रोत भागहरूबाट बनेको हो:</string>
     <string name="license_text">इजाजतपत्रको पाठ: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लाइब्रेरीहरू</string>
     <string name="tip_jar_text">%1$s मन पर्‍यो? %2$s मा टिप दिन अर्को फोनबाट कोड स्क्यान गर्नुहोस्। टिप स्वैच्छिक हो र केही पनि अनलक गर्दैन।</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">फ्याँकहरू जोड्नुहोस्</string>

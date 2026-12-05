@@ -30,12 +30,14 @@ import dev.dkarski.diceroller.ui.components.SecondaryLayout
 /** Keep screen on releases the display after this long without a roll or other action. */
 private const val KEEP_AWAKE_MILLIS = 10 * 60 * 1000L
 
-enum class Screen { Home, CustomDie, Settings, Language, About, TipJar }
+enum class Screen { Home, CustomDie, Settings, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
-private fun Screen.parent(): Screen? = when (this) {
+/** Where Back goes from each screen; null = leave the app. */
+internal fun Screen.parent(): Screen? = when (this) {
     Screen.Home -> null
     Screen.CustomDie, Screen.Settings -> Screen.Home
     Screen.Language, Screen.About, Screen.TipJar -> Screen.Settings
+    Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> Screen.About
 }
 
 /** Navigation and shared preferences. Add domain state/screens here when starting an app. */
@@ -95,6 +97,7 @@ fun App(
     }
     var emailAvailable by remember { mutableStateOf(hasEmailApp(context)) }
     var contactCopied by rememberSaveable { mutableStateOf(false) }
+    val contact = if (AppConfig.DEVELOPER_EMAIL.isBlank()) null else ContactState(AppConfig.DEVELOPER_EMAIL, emailAvailable, contactCopied)
     val supportEnabled = isSupportUrl(AppConfig.SUPPORT_URL)
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         screenStates.SaveableStateProvider(screen.name) {
@@ -157,12 +160,16 @@ fun App(
                 Screen.About -> SecondaryLayout(stringResource(R.string.about_title), back) { padding ->
                     AboutScreen(
                         about = about,
-                        contact = if (AppConfig.DEVELOPER_EMAIL.isBlank()) null else
-                            ContactState(AppConfig.DEVELOPER_EMAIL, emailAvailable, contactCopied),
+                        contact = contact,
                         onContact = { if (!openContactEmail(context, AppConfig.CONTACT_SUBJECT)) emailAvailable = false },
                         onCopyEmail = { copyDeveloperEmail(context); contactCopied = true },
+                        onPage = { screen = when (it) { AboutPage.Privacy -> Screen.AboutPrivacy; AboutPage.Terms -> Screen.AboutTerms; AboutPage.Licenses -> Screen.AboutLicenses } },
                         contentPadding = padding,
                     )
+                }
+                Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> {
+                    val page = when (screen) { Screen.AboutPrivacy -> AboutPage.Privacy; Screen.AboutTerms -> AboutPage.Terms; else -> AboutPage.Licenses }
+                    AboutPageScreen(page, about, contact, onBack = back)
                 }
                 Screen.TipJar -> SecondaryLayout(stringResource(R.string.about_tip_jar), back) { padding ->
                     TipJarScreen(AppConfig.SUPPORT_URL, padding)

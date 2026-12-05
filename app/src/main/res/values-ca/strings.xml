@@ -9,6 +9,7 @@
     <string name="settings_about">Quant a</string>
     <string name="settings_section_app">Aplicació</string>
     <string name="back">Enrere</string>
+    <string name="cancel">Cancel·la</string>
     <string name="settings_language">Idioma</string>
     <string name="language_system_default">Idioma del sistema</string>
     <string name="language_more">Més idiomes</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">En la mesura que ho permeti la llei, el desenvolupador (%1$s, %2$s) no és responsable dels danys causats per l\'ús de l\'app. Els teus drets legals com a consumidor no es veuen afectats.</string>
     <string name="licenses_intro">%1$s està fet amb aquests components de codi obert:</string>
     <string name="license_text">Text de la llicència: %1$s</string>
+    <string name="runtime_libraries">Biblioteques d\'execució</string>
     <string name="tip_jar_text">T\'agrada %1$s? Escaneja el codi amb un altre telèfon per deixar una propina a %2$s. Les propines són voluntàries i no desbloquegen res.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Suma les tirades</string>

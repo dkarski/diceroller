@@ -9,6 +9,7 @@
     <string name="settings_about">Giới thiệu</string>
     <string name="settings_section_app">Ứng dụng</string>
     <string name="back">Quay lại</string>
+    <string name="cancel">Hủy</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="language_system_default">Mặc định hệ thống</string>
     <string name="language_more">Ngôn ngữ khác</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Trong phạm vi pháp luật cho phép, nhà phát triển (%1$s, %2$s) không chịu trách nhiệm về thiệt hại do việc sử dụng ứng dụng. Các quyền hợp pháp của người tiêu dùng không bị ảnh hưởng.</string>
     <string name="licenses_intro">%1$s được xây dựng với các thành phần nguồn mở sau:</string>
     <string name="license_text">Nội dung giấy phép: %1$s</string>
+    <string name="runtime_libraries">Thư viện thời gian chạy</string>
     <string name="tip_jar_text">Bạn thích %1$s? Quét mã bằng điện thoại khác để gửi tiền boa trên %2$s. Tiền boa là tự nguyện và không mở khóa gì.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Cộng các lần đổ</string>

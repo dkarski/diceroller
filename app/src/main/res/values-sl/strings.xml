@@ -9,6 +9,7 @@
     <string name="settings_about">O aplikaciji</string>
     <string name="settings_section_app">Aplikacija</string>
     <string name="back">Nazaj</string>
+    <string name="cancel">Prekliči</string>
     <string name="settings_language">Jezik</string>
     <string name="language_system_default">Sistemski jezik</string>
     <string name="language_more">Več jezikov</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">V obsegu, ki ga dovoljuje zakon, razvijalec (%1$s, %2$s) ne odgovarja za škodo, nastalo z uporabo aplikacije. To ne vpliva na vaše zakonske pravice potrošnika.</string>
     <string name="licenses_intro">%1$s je narejen s temi odprtokodnimi deli:</string>
     <string name="license_text">Besedilo licence: %1$s</string>
+    <string name="runtime_libraries">Knjižnice izvajalnega okolja</string>
     <string name="tip_jar_text">Vam je %1$s všeč? Skenirajte kodo z drugim telefonom in pustite napitnino na %2$s. Napitnine so prostovoljne in ničesar ne odklenejo.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Seštej mete</string>

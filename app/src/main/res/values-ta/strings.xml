@@ -9,6 +9,7 @@
     <string name="settings_about">அறிமுகம்</string>
     <string name="settings_section_app">ஆப்</string>
     <string name="back">பின்செல்</string>
+    <string name="cancel">ரத்துசெய்</string>
     <string name="settings_language">மொழி</string>
     <string name="language_system_default">சிஸ்டம் மொழி</string>
     <string name="language_more">மேலும் மொழிகள்</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">சட்டம் அனுமதிக்கும் அளவுக்கு, ஆப்பைப் பயன்படுத்துவதால் ஏற்படும் சேதத்துக்கு டெவலப்பர் (%1$s, %2$s) பொறுப்பல்ல. நுகர்வோராக உங்கள் சட்ட உரிமைகள் பாதிக்கப்படாது.</string>
     <string name="licenses_intro">%1$s இந்த ஓப்பன் சோர்ஸ் பகுதிகளால் உருவானது:</string>
     <string name="license_text">உரிம உரை: %1$s</string>
+    <string name="runtime_libraries">இயக்க நேர நூலகங்கள்</string>
     <string name="tip_jar_text">%1$s பிடித்திருக்கிறதா? %2$s-இல் டிப்ஸ் தர வேறொரு ஃபோனால் குறியீட்டை ஸ்கேன் செய்யுங்கள். டிப்ஸ் விருப்பமானது, எதையும் திறக்காது.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">வீச்சுகளைக் கூட்டு</string>
@@ -48,7 +50,7 @@
     <string name="coin_heads">தலை</string>
     <string name="coin_tails">பூ</string>
     <string name="reroll_set">மீண்டும்</string>
-    <string name="combine_done">முடிந்தது</string>
+    <string name="combine_done">சரி</string>
     <string name="coin_as_numbers">நாணயம் எண்களாக</string>
     <string name="keep_screen_on">திரை எப்போதும் இயக்கத்தில்</string>
     <string name="dark_theme">இருண்ட தீம்</string>

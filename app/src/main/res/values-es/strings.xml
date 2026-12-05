@@ -9,6 +9,7 @@
     <string name="settings_about">Acerca de</string>
     <string name="settings_section_app">Aplicación</string>
     <string name="back">Atrás</string>
+    <string name="cancel">Cancelar</string>
     <string name="settings_language">Idioma</string>
     <string name="language_system_default">Idioma del sistema</string>
     <string name="language_more">Más idiomas</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">En la medida en que lo permita la ley, el desarrollador (%1$s, %2$s) no se hace responsable de los daños causados por el uso de la app. Tus derechos legales como consumidor no se ven afectados.</string>
     <string name="licenses_intro">%1$s está hecha con estos componentes de código abierto:</string>
     <string name="license_text">Texto de la licencia: %1$s</string>
+    <string name="runtime_libraries">Bibliotecas de ejecución</string>
     <string name="tip_jar_text">¿Te gusta %1$s? Escanea el código con otro teléfono para dejar una propina en %2$s. Las propinas son voluntarias y no desbloquean nada.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Sumar tiradas</string>

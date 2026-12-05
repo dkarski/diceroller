@@ -9,6 +9,7 @@
     <string name="settings_about">အကြောင်း</string>
     <string name="settings_section_app">အက်ပ်</string>
     <string name="back">နောက်သို့</string>
+    <string name="cancel">မလုပ်တော့ပါ</string>
     <string name="settings_language">ဘာသာစကား</string>
     <string name="language_system_default">စနစ်ဘာသာစကား</string>
     <string name="language_more">အခြားဘာသာစကားများ</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">ဥပဒေက ခွင့်ပြုသည့်အတိုင်းအတာအထိ ဖန်တီးသူ (%1$s, %2$s) သည် အက်ပ်အသုံးပြုမှုကြောင့် ဖြစ်ပေါ်သည့် ထိခိုက်မှုအတွက် တာဝန်မယူပါ။ စားသုံးသူအဖြစ် သင်၏ တရားဝင်အခွင့်အရေးများကို မထိခိုက်ပါ။</string>
     <string name="licenses_intro">%1$s ကို ဤအိုးပင်းဆို့စ် အစိတ်အပိုင်းများဖြင့် ဖန်တီးထားသည်-</string>
     <string name="license_text">လိုင်စင်စာသား- %1$s</string>
+    <string name="runtime_libraries">Runtime လိုက်ဘရီများ</string>
     <string name="tip_jar_text">%1$s ကို နှစ်သက်ပါသလား။ %2$s တွင် ဆုကြေးပေးရန် အခြားဖုန်းဖြင့် ကုဒ်ကို စကင်ဖတ်ပါ။ ဆုကြေးသည် ဆန္ဒအလျောက်ဖြစ်ပြီး မည်သည့်အရာကိုမျှ ဖွင့်မပေးပါ။</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">ပစ်ချက်များ ပေါင်းရန်</string>
@@ -52,7 +54,7 @@
     <string name="coin_as_numbers">အကြွေစေ့ကို ဂဏန်းဖြင့်</string>
     <string name="keep_screen_on">မျက်နှာပြင် အမြဲဖွင့်</string>
     <string name="dark_theme">အမှောင် အပြင်အဆင်</string>
-    <string name="custom_dialog_title">စိတ်ကြိုက် အန်စာတုံး</string>
+    <string name="custom_dialog_title">စိတ်ကြိုက်</string>
     <string name="custom_sides_label">မျက်နှာများ</string>
     <string name="custom_invalid">2 မှ 9999 အထိ ကိန်းပြည့်တစ်ခု ထည့်ပါ။</string>
     <string name="custom_range_hint">1 မှ ဤဂဏန်းအထိ ပစ်သည်။</string>

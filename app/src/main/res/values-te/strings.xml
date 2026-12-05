@@ -9,6 +9,7 @@
     <string name="settings_about">యాప్ గురించి</string>
     <string name="settings_section_app">యాప్</string>
     <string name="back">వెనుకకు</string>
+    <string name="cancel">రద్దు చేయి</string>
     <string name="settings_language">భాష</string>
     <string name="language_system_default">సిస్టమ్ భాష</string>
     <string name="language_more">మరిన్ని భాషలు</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">చట్టం అనుమతించిన మేరకు, యాప్ వినియోగం వల్ల కలిగే నష్టానికి డెవలపర్ (%1$s, %2$s) బాధ్యులు కారు. దీని వల్ల వినియోగదారుగా మీ చట్టపరమైన హక్కులు ప్రభావితం కావు.</string>
     <string name="licenses_intro">%1$s ఈ ఓపెన్ సోర్స్ భాగాలతో రూపొందింది:</string>
     <string name="license_text">లైసెన్స్ పాఠం: %1$s</string>
+    <string name="runtime_libraries">రన్‌టైమ్ లైబ్రరీలు</string>
     <string name="tip_jar_text">%1$s నచ్చిందా? %2$sలో టిప్ ఇవ్వడానికి వేరే ఫోన్‌తో కోడ్‌ను స్కాన్ చేయండి. టిప్‌లు స్వచ్ఛందం, ఏదీ అన్‌లాక్ చేయవు.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">విసరడాలను కూడండి</string>
