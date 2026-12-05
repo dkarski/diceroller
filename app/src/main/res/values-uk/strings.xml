@@ -35,6 +35,7 @@
     <string name="terms_liability">У межах, дозволених законом, розробник (%1$s, %2$s) не відповідає за шкоду від використання застосунку. Ваші законні права споживача при цьому не обмежуються.</string>
     <string name="licenses_intro">%1$s створено з використанням цих компонентів відкритого коду:</string>
     <string name="license_text">Текст ліцензії: %1$s</string>
+    <string name="runtime_libraries">Бібліотеки середовища виконання</string>
     <string name="tip_jar_text">Подобається %1$s? Відскануйте код іншим телефоном, щоб залишити чайові на %2$s. Чайові добровільні й нічого не відкривають.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Сумувати кидки</string>

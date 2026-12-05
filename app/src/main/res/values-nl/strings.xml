@@ -35,6 +35,7 @@
     <string name="terms_liability">Voor zover wettelijk toegestaan is de ontwikkelaar (%1$s, %2$s) niet aansprakelijk voor schade door het gebruik van de app. Je wettelijke consumentenrechten blijven onverlet.</string>
     <string name="licenses_intro">%1$s is gemaakt met deze opensourceonderdelen:</string>
     <string name="license_text">Licentietekst: %1$s</string>
+    <string name="runtime_libraries">Runtimebibliotheken</string>
     <string name="tip_jar_text">Vind je %1$s leuk? Scan de code met een andere telefoon om een fooi te geven op %2$s. Fooien zijn vrijwillig en ontgrendelen niets.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Worpen optellen</string>

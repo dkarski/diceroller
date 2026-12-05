@@ -35,6 +35,7 @@
     <string name="terms_liability">قانون کی اجازت کی حد تک ڈیولپر (%1$s، %2$s) ایپ کے استعمال سے ہونے والے نقصان کا ذمہ دار نہیں۔ اس سے آپ کے قانونی صارف حقوق متاثر نہیں ہوتے۔</string>
     <string name="licenses_intro">%1$s ان اوپن سورس حصوں سے بنی ہے:</string>
     <string name="license_text">لائسنس کا متن: %1$s</string>
+    <string name="runtime_libraries">رن ٹائم لائبریریاں</string>
     <string name="tip_jar_text">%1$s پسند آئی؟ %2$s پر ٹپ دینے کے لیے کوڈ کو دوسرے فون سے اسکین کریں۔ ٹپ اختیاری ہے اور کچھ بھی ان لاک نہیں کرتی۔</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">تھرو جمع کریں</string>

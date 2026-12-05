@@ -35,6 +35,7 @@
     <string name="terms_liability">I den grad loven tillater det, er utvikleren (%1$s, %2$s) ikke ansvarlig for skade som følge av bruk av appen. Dine lovfestede forbrukerrettigheter påvirkes ikke.</string>
     <string name="licenses_intro">%1$s er laget med disse delene med åpen kildekode:</string>
     <string name="license_text">Lisenstekst: %1$s</string>
+    <string name="runtime_libraries">Kjøretidsbiblioteker</string>
     <string name="tip_jar_text">Liker du %1$s? Skann koden med en annen telefon for å gi tips på %2$s. Tips er frivillig og låser ikke opp noe.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Legg sammen kast</string>

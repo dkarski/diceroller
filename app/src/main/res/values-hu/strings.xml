@@ -35,6 +35,7 @@
     <string name="terms_liability">A jogszabályok által megengedett mértékben a fejlesztő (%1$s, %2$s) nem felel az alkalmazás használatából eredő károkért. Ez nem érinti a törvényes fogyasztói jogaidat.</string>
     <string name="licenses_intro">A %1$s ezekkel a nyílt forráskódú összetevőkkel készült:</string>
     <string name="license_text">A licenc szövege: %1$s</string>
+    <string name="runtime_libraries">Futtatókörnyezeti könyvtárak</string>
     <string name="tip_jar_text">Tetszik a %1$s? Olvasd be a kódot egy másik telefonnal, és adj borravalót a %2$sn. A borravaló önkéntes, és nem old fel semmit.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Dobások összeadása</string>

@@ -35,6 +35,7 @@
     <string name="terms_liability">Kwa kadiri sheria inavyoruhusu, msanidi (%1$s, %2$s) hawajibiki kwa madhara yatokanayo na matumizi ya programu. Haki zako za kisheria kama mtumiaji haziathiriwi.</string>
     <string name="licenses_intro">%1$s imejengwa kwa sehemu hizi za programu huria:</string>
     <string name="license_text">Maandishi ya leseni: %1$s</string>
+    <string name="runtime_libraries">Maktaba za utekelezaji</string>
     <string name="tip_jar_text">Unapenda %1$s? Changanua msimbo kwa simu nyingine ili kuacha bakshishi kwenye %2$s. Bakshishi ni ya hiari na haifungui chochote.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Jumlisha mirusho</string>

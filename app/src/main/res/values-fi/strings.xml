@@ -35,6 +35,7 @@
     <string name="terms_liability">Lain sallimissa rajoissa kehittäjä (%1$s, %2$s) ei vastaa sovelluksen käytöstä aiheutuvista vahingoista. Tämä ei vaikuta lakisääteisiin kuluttajan oikeuksiisi.</string>
     <string name="licenses_intro">%1$s on tehty näillä avoimen lähdekoodin osilla:</string>
     <string name="license_text">Lisenssin teksti: %1$s</string>
+    <string name="runtime_libraries">Ajonaikaiset kirjastot</string>
     <string name="tip_jar_text">Pidätkö %1$sista? Skannaa koodi toisella puhelimella ja jätä juomaraha %2$shin. Juomarahat ovat vapaaehtoisia eivätkä avaa mitään.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Laske heitot yhteen</string>

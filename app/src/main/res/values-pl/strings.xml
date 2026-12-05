@@ -35,6 +35,7 @@
     <string name="terms_liability">W zakresie dozwolonym przez prawo twórca (%1$s, %2$s) nie odpowiada za szkody wynikłe z korzystania z aplikacji. Nie ogranicza to Twoich ustawowych praw konsumenta.</string>
     <string name="licenses_intro">%1$s korzysta z tych elementów open source:</string>
     <string name="license_text">Tekst licencji: %1$s</string>
+    <string name="runtime_libraries">Biblioteki aplikacji</string>
     <string name="tip_jar_text">Podoba Ci się %1$s? Zeskanuj kod innym telefonem, żeby zostawić napiwek na %2$s. Napiwki są dobrowolne i niczego nie odblokowują.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Sumuj rzuty</string>

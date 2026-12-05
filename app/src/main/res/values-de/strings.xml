@@ -35,6 +35,7 @@
     <string name="terms_liability">Soweit gesetzlich zulässig, haftet der Entwickler (%1$s, %2$s) nicht für Schäden durch die Nutzung der App. Deine gesetzlichen Verbraucherrechte bleiben unberührt.</string>
     <string name="licenses_intro">%1$s verwendet diese Open-Source-Bestandteile:</string>
     <string name="license_text">Lizenztext: %1$s</string>
+    <string name="runtime_libraries">Laufzeitbibliotheken</string>
     <string name="tip_jar_text">Gefällt dir %1$s? Scanne den Code mit einem anderen Telefon, um auf %2$s Trinkgeld zu geben. Trinkgeld ist freiwillig und schaltet nichts frei.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Würfe addieren</string>

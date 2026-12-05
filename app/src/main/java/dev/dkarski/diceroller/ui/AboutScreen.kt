@@ -1,23 +1,19 @@
 package dev.dkarski.diceroller.ui
 
 import android.content.Context
-import kotlinx.coroutines.delay
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.Image
+import androidx.activity.compose.BackHandler
+import dev.dkarski.diceroller.ui.components.SecondaryLayout
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -36,11 +32,17 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.mudita.mmd.components.lazy.LazyColumnMMD
 import com.mudita.mmd.components.text.TextMMD
+import androidx.compose.foundation.Image
+import dev.dkarski.diceroller.AboutHeader
+import dev.dkarski.diceroller.AppConfig
 import dev.dkarski.diceroller.R
+import dev.dkarski.diceroller.ui.components.Illustration
 import dev.dkarski.diceroller.ui.components.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
 /** Static facts shown at the top of About & Support. */
@@ -60,46 +62,114 @@ private val OPEN_SOURCE_PARTS = listOf(
     OpenSourcePart("Lato", "SIL Open Font License 1.1", "© Łukasz Dziedzic"),
 )
 
+/** The pages About links to; each is its own screen, so About itself never scrolls. */
+enum class AboutPage { Privacy, Terms, Licenses }
+
 @Composable
 fun AboutScreen(
     about: AboutInfo,
     contact: ContactState?,
     onContact: () -> Unit,
     onCopyEmail: () -> Unit,
+    onPage: (AboutPage) -> Unit,
     contentPadding: PaddingValues = PaddingValues(),
+    header: AboutHeader = AppConfig.ABOUT_HEADER,
 ) {
+    // One screen without scrolling (MMD shows a scroll bar for anything longer): who made it, then a row per page.
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp),
-        ) {
-            Header(about, contact, onCopy = onCopyEmail, onWrite = onContact)
+        Box(Modifier.padding(horizontal = 16.dp)) {
+            Header(about, contact, showIcon = header is AboutHeader.Icon, onCopy = onCopyEmail, onWrite = onContact)
+        }
+        if (header is AboutHeader.Illustration) {
+            // It takes the space the rows leave (smaller when an e-mail link is shown), so the rows always stay on the screen.
+            Illustration(header.drawable, Modifier.fillMaxWidth().weight(1f, fill = false).padding(horizontal = 16.dp, vertical = 8.dp))
+        }
+        Column(Modifier.padding(start = 16.dp)) {
+            AboutPage.entries.forEach { page ->
+                DottedDivider()
+                SettingsRow(stringResource(page.title), onClick = { onPage(page) })
+            }
             DottedDivider()
-            Section(stringResource(R.string.about_privacy)) {
-                Paragraph(R.string.privacy_offline_title, stringResource(R.string.privacy_offline, about.appName))
-                Paragraph(R.string.privacy_data_title, stringResource(R.string.privacy_data))
-                Paragraph(R.string.privacy_permissions_title, stringResource(R.string.privacy_permissions))
-                Paragraph(R.string.privacy_links_title, stringResource(R.string.privacy_links))
-            }
-            Section(stringResource(R.string.about_terms)) {
-                Paragraph(R.string.terms_free_title, stringResource(R.string.terms_free, about.appName))
-                if (about.developer.isNotBlank() && contact != null) {
-                    Paragraph(R.string.terms_liability_title, stringResource(R.string.terms_liability, about.developer, contact.email))
-                }
-            }
-            Section(stringResource(R.string.about_licenses)) { OpenSourceLicenses() }
-            Section(stringResource(R.string.about_legal)) {
-                TextMMD(stringResource(R.string.legal_notes, about.appName), style = MaterialTheme.typography.bodySmall)
-            }
-            Spacer(Modifier.height(16.dp))
         }
     }
 }
 
+val AboutPage.title: Int
+    get() = when (this) {
+        AboutPage.Privacy -> R.string.about_privacy
+        AboutPage.Terms -> R.string.about_terms
+        AboutPage.Licenses -> R.string.about_licenses
+    }
+
+/** One page of About. A list, so a long one (licences) scrolls with the MMD scroll bar; the short ones fit. */
+@Composable
+fun AboutPageScreen(page: AboutPage, about: AboutInfo, contact: ContactState?, contentPadding: PaddingValues = PaddingValues(), onBack: () -> Unit = {}) {
+    var document by rememberSaveable { mutableStateOf<String?>(null) }
+    // Held above the document switch, so closing a licence text returns to the same place in the list.
+    val listState = rememberLazyListState()
+    val context = LocalContext.current
+    val runtimeTitle = stringResource(R.string.runtime_libraries)
+    val licenseTexts = listOf(Triple(stringResource(R.string.license_text, runtimeTitle), runtimeTitle, R.raw.license_runtime)) +
+        Licenses.map { (name, raw) -> Triple(stringResource(R.string.license_text, name), name, raw) }
+    val selected = licenseTexts.find { it.second == document }
+    if (selected != null) {
+        var paragraphs by remember(selected.third) { mutableStateOf<List<String>>(emptyList()) }
+        LaunchedEffect(selected.third) { paragraphs = readRaw(context, selected.third).split(Regex("\\n\\s*\\n")) }
+        BackHandler { document = null }
+        SecondaryLayout(selected.second, { document = null }) {
+            LazyColumnMMD(Modifier.fillMaxSize(), scrollStep = 3) {
+                paragraphs.forEach { paragraph -> item {
+                    TextMMD(paragraph, Modifier.padding(16.dp), style = MaterialTheme.typography.bodyMedium)
+                } }
+            }
+        }
+        return
+    }
+    SecondaryLayout(stringResource(page.title), onBack) {
+    LazyColumnMMD(Modifier.fillMaxSize().padding(contentPadding), state = listState, scrollStep = 3) {
+        fun text(content: @Composable () -> Unit) = item { Box(Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp)) { content() } }
+        when (page) {
+            AboutPage.Privacy -> {
+                text { Paragraph(R.string.privacy_offline_title, stringResource(R.string.privacy_offline, about.appName)) }
+                text { Paragraph(R.string.privacy_data_title, stringResource(R.string.privacy_data)) }
+                text { Paragraph(R.string.privacy_permissions_title, stringResource(R.string.privacy_permissions)) }
+                text { Paragraph(R.string.privacy_links_title, stringResource(R.string.privacy_links)) }
+            }
+            AboutPage.Terms -> {
+                text { Paragraph(R.string.terms_free_title, stringResource(R.string.terms_free, about.appName)) }
+                if (about.developer.isNotBlank() && contact != null) {
+                    text { Paragraph(R.string.terms_liability_title, stringResource(R.string.terms_liability, about.developer, contact.email)) }
+                }
+                text { Paragraph(R.string.about_legal, stringResource(R.string.legal_notes, about.appName)) }
+            }
+            AboutPage.Licenses -> {
+                text { TextMMD(stringResource(R.string.licenses_intro, about.appName), style = MaterialTheme.typography.bodySmall) }
+                OPEN_SOURCE_PARTS.forEach { part ->
+                    text {
+                        Column {
+                            TextMMD(part.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                            TextMMD("${part.license} · ${part.copyright}", style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                }
+                item { Spacer(Modifier.height(12.dp)) }
+                licenseTexts.forEach { (title, name, _) ->
+                    // SettingsRow pads only its end; the start comes from the list, as on Settings and About.
+                    item { Column(Modifier.padding(start = 16.dp)) { DottedDivider(); SettingsRow(title, onClick = { document = name }) } }
+                }
+                item { DottedDivider(Modifier.padding(start = 16.dp)) }
+            }
+        }
+        item { Spacer(Modifier.height(16.dp)) }
+    }
+    }
+}
+
+/** Full licence texts after the generated runtime notices. Add the licence of every bundled asset (font, icon set). */
+private val Licenses = listOf("Apache 2.0" to R.raw.license_apache_2_0, "SIL OFL 1.1" to R.raw.license_ofl_1_1)
+
 /**
- * App icon, name and version, then "Made by", the author and the contact address.
+ * The app icon ([showIcon]), name and version, then "Made by", the author and the contact address.
  * Tapping the address always copies exactly the address (no label, no whitespace); the address then reads a bold
  * "Email copied" for [COPIED_MESSAGE_MILLIS]. When an e-mail app exists, a separate "Tap to write an email" link
  * opens it, so copying never disappears.
@@ -108,13 +178,15 @@ fun AboutScreen(
 private const val COPIED_MESSAGE_MILLIS = 3_000L
 
 @Composable
-private fun Header(about: AboutInfo, contact: ContactState?, onCopy: () -> Unit, onWrite: () -> Unit) {
+private fun Header(about: AboutInfo, contact: ContactState?, showIcon: Boolean, onCopy: () -> Unit, onWrite: () -> Unit) {
     Column(
         modifier = Modifier.fillMaxWidth().padding(vertical = 16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        // The launcher foreground has an 18-unit margin on each side: 84 dp shows the icon at 56 dp.
-        Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, modifier = Modifier.size(84.dp))
+        if (showIcon) {
+            // The launcher foreground has an 18-unit margin on each side: 84 dp shows the icon at 56 dp.
+            Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, modifier = Modifier.size(84.dp))
+        }
         TextMMD(about.appName, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
         TextMMD(stringResource(R.string.about_version, about.version), style = MaterialTheme.typography.bodyMedium)
         Spacer(Modifier.height(12.dp))
@@ -158,30 +230,6 @@ private fun Header(about: AboutInfo, contact: ContactState?, onCopy: () -> Unit,
     }
 }
 
-/** Collapsible section: title row with a chevron, content below when open, dotted divider. No animation (E Ink). */
-@Composable
-private fun Section(title: String, content: @Composable () -> Unit) {
-    var open by rememberSaveable(title) { mutableStateOf(false) }
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(onClick = { open = !open }, role = Role.Button, interactionSource = null, indication = null)
-            .padding(vertical = 14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        TextMMD(title, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        Icon(
-            painterResource(if (open) R.drawable.ic_chevron_up else R.drawable.ic_chevron_down),
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.onSurface,
-        )
-    }
-    if (open) {
-        Column(Modifier.padding(bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) { content() }
-    }
-    DottedDivider()
-}
-
 @Composable
 private fun Paragraph(titleRes: Int, text: String) {
     Column {
@@ -190,52 +238,26 @@ private fun Paragraph(titleRes: Int, text: String) {
     }
 }
 
-/** The parts and their licenses; the full license texts open on demand (read from res/raw off the main thread). */
-@Composable
-private fun OpenSourceLicenses() {
-    TextMMD(stringResource(R.string.licenses_intro, stringResource(R.string.app_name)), style = MaterialTheme.typography.bodySmall)
-    OPEN_SOURCE_PARTS.forEach { part ->
-        Column {
-            TextMMD(part.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-            TextMMD("${part.license} · ${part.copyright}", style = MaterialTheme.typography.bodySmall)
-        }
-    }
-    LicenseText("Apache 2.0", R.raw.license_apache_2_0)
-    LicenseText("SIL OFL 1.1", R.raw.license_ofl_1_1)
-}
-
-@Composable
-private fun LicenseText(name: String, rawRes: Int) {
-    var open by rememberSaveable(name) { mutableStateOf(false) }
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(onClick = { open = !open }, role = Role.Button, interactionSource = null, indication = null),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        TextMMD(stringResource(R.string.license_text, name), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-        Icon(painterResource(if (open) R.drawable.ic_chevron_up else R.drawable.ic_chevron_down), contentDescription = null, tint = MaterialTheme.colorScheme.onSurface)
-    }
-    if (open) {
-        val context = LocalContext.current
-        var text by remember(rawRes) { mutableStateOf("") }
-        LaunchedEffect(rawRes) { text = readRaw(context, rawRes) }
-        TextMMD(text, style = MaterialTheme.typography.labelSmall)
-    }
-}
-
 private suspend fun readRaw(context: Context, rawRes: Int): String = withContext(Dispatchers.IO) {
     context.resources.openRawResource(rawRes).bufferedReader().use { it.readText() }
 }
 
-@Preview(widthDp = 360, heightDp = 640, showBackground = true)
+@Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable
-private fun AboutPreview() {
+private fun AboutIconPreview() = AboutPreview(AboutHeader.Icon)
+
+/** The launcher foreground stands in for an app illustration; it only shows where one goes. */
+@Preview(widthDp = 360, heightDp = 600, showBackground = true)
+@Composable
+private fun AboutIllustrationPreview() = AboutPreview(AboutHeader.Illustration(R.drawable.ic_launcher_foreground))
+
+@Composable
+private fun AboutPreview(header: AboutHeader) {
     AppTheme {
         AboutScreen(
             about = AboutInfo(stringResource(R.string.app_name), "1.0.0", "Developer Name"),
-            contact = ContactState("dev@example.com", canOpenEmailApp = false, copied = false),
-            onContact = {}, onCopyEmail = {},
+            contact = ContactState("dev@example.com", canOpenEmailApp = true, copied = false),
+            onContact = {}, onCopyEmail = {}, onPage = {}, header = header,
         )
     }
 }

@@ -17,6 +17,11 @@ Done or system Back ends the set. Coin contributes 1 for Heads or 2 for Tails, r
 Compose saved state, not persistent preferences: navigation and Activity recreation can restore it, while a fresh
 launch after force-stop starts empty. Android task restoration after process reclamation may restore view state.
 
+About, its Privacy, Terms and Licenses screens, the Tip jar and Language follow the Kompakt app template
+(`dkarski/kompakt-app-template`). Licenses lists the bundled parts and opens full licence texts, including the
+release libraries' notices in `res/raw/license_runtime.txt`: run `python3 scripts/licenses.py` after every dependency
+change and commit its outputs (see `docs/licenses/README.md`).
+
 ## E Ink
 
 Use black and white, no transitions, ripples, loading animation or blinking cursor. Prefer MMD components.

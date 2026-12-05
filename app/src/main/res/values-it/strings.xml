@@ -35,6 +35,7 @@
     <string name="terms_liability">Nei limiti consentiti dalla legge, lo sviluppatore (%1$s, %2$s) non è responsabile dei danni derivanti dall\'uso dell\'app. I tuoi diritti di consumatore previsti dalla legge non sono pregiudicati.</string>
     <string name="licenses_intro">%1$s è realizzata con questi componenti open source:</string>
     <string name="license_text">Testo della licenza: %1$s</string>
+    <string name="runtime_libraries">Librerie di runtime</string>
     <string name="tip_jar_text">Ti piace %1$s? Scansiona il codice con un altro telefono per lasciare una mancia su %2$s. Le mance sono volontarie e non sbloccano nulla.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Somma i lanci</string>

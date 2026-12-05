@@ -35,6 +35,7 @@
     <string name="terms_liability">تا جایی که قانون اجازه می‌دهد، سازنده (%1$s، %2$s) مسئول خسارت ناشی از استفاده از برنامه نیست. حقوق قانونی شما به‌عنوان مصرف‌کننده تحت تأثیر قرار نمی‌گیرد.</string>
     <string name="licenses_intro">%1$s با این اجزای متن‌باز ساخته شده است:</string>
     <string name="license_text">متن مجوز: %1$s</string>
+    <string name="runtime_libraries">کتابخانه‌های زمان اجرا</string>
     <string name="tip_jar_text">از %1$s لذت می‌برید؟ کد را با تلفن دیگری اسکن کنید تا در %2$s انعام بدهید. انعام داوطلبانه است و چیزی را باز نمی‌کند.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">جمع پرتاب‌ها</string>

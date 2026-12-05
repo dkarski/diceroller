@@ -35,6 +35,7 @@
     <string name="terms_liability">कायद्याने परवानगी दिलेल्या मर्यादेपर्यंत डेव्हलपर (%1$s, %2$s) ॲपच्या वापरामुळे झालेल्या नुकसानीस जबाबदार नाही. यामुळे ग्राहक म्हणून तुमच्या कायदेशीर हक्कांवर परिणाम होत नाही.</string>
     <string name="licenses_intro">%1$s या ओपन सोर्स भागांनी बनले आहे:</string>
     <string name="license_text">परवान्याचा मजकूर: %1$s</string>
+    <string name="runtime_libraries">रनटाइम लायब्ररी</string>
     <string name="tip_jar_text">%1$s आवडले? %2$s वर टिप देण्यासाठी दुसऱ्या फोनने कोड स्कॅन करा. टिप ऐच्छिक आहे आणि काहीही अनलॉक करत नाही.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">फेके जोडा</string>

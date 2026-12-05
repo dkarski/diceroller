@@ -35,6 +35,7 @@
     <string name="terms_liability">Sejauh diizinkan oleh hukum, pengembang (%1$s, %2$s) tidak bertanggung jawab atas kerugian akibat penggunaan aplikasi. Hak konsumen Anda menurut hukum tidak terpengaruh.</string>
     <string name="licenses_intro">%1$s dibuat dengan komponen sumber terbuka berikut:</string>
     <string name="license_text">Teks lisensi: %1$s</string>
+    <string name="runtime_libraries">Pustaka runtime</string>
     <string name="tip_jar_text">Suka %1$s? Pindai kode dengan ponsel lain untuk memberi tip di %2$s. Tip bersifat sukarela dan tidak membuka apa pun.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Jumlahkan lemparan</string>

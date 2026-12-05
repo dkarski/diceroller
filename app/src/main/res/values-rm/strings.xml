@@ -35,6 +35,7 @@
     <string name="terms_liability">Uschenavant che la lescha lubescha, n\'è il sviluppader (%1$s, %2$s) betg responsabel per donns causads da l\'utilisaziun da l\'app. Tes dretgs legals da consument na vegnan betg pertutgads.</string>
     <string name="licenses_intro">%1$s è fatga cun questas parts open source:</string>
     <string name="license_text">Text da la licenza: %1$s</string>
+    <string name="runtime_libraries">Bibliotecas da runtime</string>
     <string name="tip_jar_text">Ta plascha %1$s? Scanna il code cun in auter telefon per laschar in bunamaun sin %2$s. Ils bunamauns èn voluntaris e na deblocheschan nagut.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Summar ils trairs</string>

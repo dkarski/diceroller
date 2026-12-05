@@ -35,6 +35,7 @@
     <string name="terms_liability">ພາຍໃນຂອບເຂດທີ່ກົດໝາຍອະນຸຍາດ, ຜູ້ພັດທະນາ (%1$s, %2$s) ບໍ່ຮັບຜິດຊອບຕໍ່ຄວາມເສຍຫາຍຈາກການໃຊ້ແອັບ. ສິດທາງກົດໝາຍຂອງທ່ານໃນຖານະຜູ້ບໍລິໂພກບໍ່ໄດ້ຮັບຜົນກະທົບ.</string>
     <string name="licenses_intro">%1$s ສ້າງຂຶ້ນດ້ວຍສ່ວນປະກອບໂອເພັນຊອດເຫຼົ່ານີ້:</string>
     <string name="license_text">ຂໍ້ຄວາມໃບອະນຸຍາດ: %1$s</string>
+    <string name="runtime_libraries">ຄັງໂປຣແກຣມຣັນທາມ</string>
     <string name="tip_jar_text">ມັກ %1$s ບໍ? ສະແກນລະຫັດດ້ວຍໂທລະສັບອື່ນເພື່ອໃຫ້ທິບໃນ %2$s. ທິບແມ່ນຕາມຄວາມສະໝັກໃຈ ແລະ ບໍ່ປົດລັອກຫຍັງ.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">ລວມການທອຍ</string>

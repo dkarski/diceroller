@@ -35,6 +35,7 @@
     <string name="terms_liability">У мери у којој то закон дозвољава, програмер (%1$s, %2$s) не одговара за штету насталу коришћењем апликације. То не утиче на ваша законска права потрошача.</string>
     <string name="licenses_intro">%1$s је направљен помоћу ових делова отвореног кода:</string>
     <string name="license_text">Текст лиценце: %1$s</string>
+    <string name="runtime_libraries">Библиотеке за извршавање</string>
     <string name="tip_jar_text">Свиђа вам се %1$s? Скенирајте кôд другим телефоном да бисте оставили напојницу на %2$s. Напојнице су добровољне и ништа не откључавају.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Сабери бацања</string>

@@ -35,6 +35,7 @@
     <string name="terms_liability">Хуулиар зөвшөөрөгдсөн хэмжээнд хөгжүүлэгч (%1$s, %2$s) аппыг ашигласнаас үүдсэн хохирлыг хариуцахгүй. Энэ нь таны хэрэглэгчийн хууль ёсны эрхэд нөлөөлөхгүй.</string>
     <string name="licenses_intro">%1$s нь эдгээр нээлттэй эхийн хэсгүүдээр бүтээгдсэн:</string>
     <string name="license_text">Лицензийн текст: %1$s</string>
+    <string name="runtime_libraries">Ажиллах орчны сангууд</string>
     <string name="tip_jar_text">%1$s таалагдаж байна уу? %2$s дээр цайны мөнгө үлдээхийн тулд кодыг өөр утсаар уншуулна уу. Цайны мөнгө сайн дурынх бөгөөд юуг ч нээхгүй.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Шидэлтийг нэмэх</string>

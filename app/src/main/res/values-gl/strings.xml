@@ -35,6 +35,7 @@
     <string name="terms_liability">Na medida en que o permita a lei, o programador (%1$s, %2$s) non é responsable dos danos causados polo uso da app. Os teus dereitos legais como consumidor non se ven afectados.</string>
     <string name="licenses_intro">%1$s está feito con estes compoñentes de código aberto:</string>
     <string name="license_text">Texto da licenza: %1$s</string>
+    <string name="runtime_libraries">Bibliotecas de execución</string>
     <string name="tip_jar_text">Gústache %1$s? Escanea o código con outro teléfono para deixar unha propina en %2$s. As propinas son voluntarias e non desbloquean nada.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Sumar tiradas</string>

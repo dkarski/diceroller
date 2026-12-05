@@ -35,6 +35,7 @@
     <string name="terms_liability">Во мера дозволена со закон, развивачот (%1$s, %2$s) не одговара за штета од користењето на апликацијата. Ова не влијае на вашите законски права како потрошувач.</string>
     <string name="licenses_intro">%1$s е изработена со овие делови со отворен код:</string>
     <string name="license_text">Текст на лиценцата: %1$s</string>
+    <string name="runtime_libraries">Библиотеки за извршување</string>
     <string name="tip_jar_text">Ви се допаѓа %1$s? Скенирајте го кодот со друг телефон за да оставите бакшиш на %2$s. Бакшишите се доброволни и не отклучуваат ништо.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Собирај фрлања</string>

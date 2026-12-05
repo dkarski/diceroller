@@ -35,6 +35,7 @@
     <string name="terms_liability">Seadusega lubatud ulatuses ei vastuta arendaja (%1$s, %2$s) rakenduse kasutamisest tekkinud kahju eest. See ei mõjuta sinu seadusjärgseid tarbijaõigusi.</string>
     <string name="licenses_intro">%1$s on loodud nende avatud lähtekoodiga osadega:</string>
     <string name="license_text">Litsentsi tekst: %1$s</string>
+    <string name="runtime_libraries">Käitusteegid</string>
     <string name="tip_jar_text">Meeldib %1$s? Skanni kood teise telefoniga, et jätta %2$ss jootraha. Jootraha on vabatahtlik ega ava midagi.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Liida viskeid</string>

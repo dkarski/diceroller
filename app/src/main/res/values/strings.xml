@@ -36,6 +36,7 @@
     <string name="terms_liability">To the extent permitted by law, the developer (%1$s, %2$s) is not liable for damage caused by using the app. Your statutory consumer rights are not affected.</string>
     <string name="licenses_intro">%1$s is built with these open source parts:</string>
     <string name="license_text">License text: %1$s</string>
+    <string name="runtime_libraries">Runtime libraries</string>
     <string name="tip_jar_text">Enjoying %1$s? Scan the code with another phone to leave a tip on %2$s. Tips are voluntary and unlock nothing.</string>
     <!-- English-only UX MVP domain strings; translate after the UX checkpoint. -->
     <string name="combine_rolls">Combine rolls</string>
