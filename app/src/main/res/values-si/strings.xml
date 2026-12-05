@@ -44,7 +44,7 @@
     <string name="custom_label">ස්වකීය</string>
     <string name="coin_label">කාසිය</string>
     <string name="flip_coin">කාසිය උඩ දමන්න</string>
-    <string name="roll_label">විසි කරන්න</string>
+    <string name="roll_label">විසි</string>
     <string name="coin_heads">හිස</string>
     <string name="coin_tails">පිට</string>
     <string name="reroll_set">නැවත</string>
@@ -52,7 +52,7 @@
     <string name="coin_as_numbers">කාසිය අංක ලෙස</string>
     <string name="keep_screen_on">තිරය සැමවිට ක්‍රියාත්මක</string>
     <string name="dark_theme">අඳුරු තේමාව</string>
-    <string name="custom_dialog_title">ස්වකීය දාදු කැටය</string>
+    <string name="custom_dialog_title">ස්වකීය</string>
     <string name="custom_sides_label">පැති</string>
     <string name="custom_invalid">2 සිට 9999 දක්වා පූර්ණ සංඛ්‍යාවක් ඇතුළු කරන්න.</string>
     <string name="custom_range_hint">1 සිට මෙම අංකය දක්වා විසි කරයි.</string>

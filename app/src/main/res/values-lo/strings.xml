@@ -52,7 +52,7 @@
     <string name="coin_as_numbers">ຫຼຽນເປັນຕົວເລກ</string>
     <string name="keep_screen_on">ໜ້າຈໍເປີດຕະຫຼອດ</string>
     <string name="dark_theme">ຮູບແບບມືດ</string>
-    <string name="custom_dialog_title">ໝາກລູກເຕົ໋າກຳນົດເອງ</string>
+    <string name="custom_dialog_title">ກຳນົດເອງ</string>
     <string name="custom_sides_label">ໜ້າ</string>
     <string name="custom_invalid">ໃສ່ຈຳນວນເຕັມແຕ່ 2 ຫາ 9999.</string>
     <string name="custom_range_hint">ທອຍແຕ່ 1 ຫາຕົວເລກນີ້.</string>

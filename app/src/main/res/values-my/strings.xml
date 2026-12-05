@@ -52,7 +52,7 @@
     <string name="coin_as_numbers">အကြွေစေ့ကို ဂဏန်းဖြင့်</string>
     <string name="keep_screen_on">မျက်နှာပြင် အမြဲဖွင့်</string>
     <string name="dark_theme">အမှောင် အပြင်အဆင်</string>
-    <string name="custom_dialog_title">စိတ်ကြိုက် အန်စာတုံး</string>
+    <string name="custom_dialog_title">စိတ်ကြိုက်</string>
     <string name="custom_sides_label">မျက်နှာများ</string>
     <string name="custom_invalid">2 မှ 9999 အထိ ကိန်းပြည့်တစ်ခု ထည့်ပါ။</string>
     <string name="custom_range_hint">1 မှ ဤဂဏန်းအထိ ပစ်သည်။</string>
