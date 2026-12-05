@@ -9,6 +9,7 @@
     <string name="settings_about">Quant a</string>
     <string name="settings_section_app">Aplicació</string>
     <string name="back">Enrere</string>
+    <string name="cancel">Cancel·la</string>
     <string name="settings_language">Idioma</string>
     <string name="language_system_default">Idioma del sistema</string>
     <string name="language_more">Més idiomes</string>

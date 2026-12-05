@@ -9,6 +9,7 @@
     <string name="settings_about">このアプリについて</string>
     <string name="settings_section_app">アプリ</string>
     <string name="back">戻る</string>
+    <string name="cancel">キャンセル</string>
     <string name="settings_language">言語</string>
     <string name="language_system_default">システムのデフォルト</string>
     <string name="language_more">その他の言語</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Tentang</string>
     <string name="settings_section_app">Aplikasi</string>
     <string name="back">Kembali</string>
+    <string name="cancel">Batal</string>
     <string name="settings_language">Bahasa</string>
     <string name="language_system_default">Bawaan sistem</string>
     <string name="language_more">Bahasa lainnya</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">அறிமுகம்</string>
     <string name="settings_section_app">ஆப்</string>
     <string name="back">பின்செல்</string>
+    <string name="cancel">ரத்துசெய்</string>
     <string name="settings_language">மொழி</string>
     <string name="language_system_default">சிஸ்டம் மொழி</string>
     <string name="language_more">மேலும் மொழிகள்</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">යෙදුම ගැන</string>
     <string name="settings_section_app">යෙදුම</string>
     <string name="back">ආපසු</string>
+    <string name="cancel">අවලංගු කරන්න</string>
     <string name="settings_language">භාෂාව</string>
     <string name="language_system_default">පද්ධති භාෂාව</string>
     <string name="language_more">තවත් භාෂා</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Perihal</string>
     <string name="settings_section_app">Aplikasi</string>
     <string name="back">Kembali</string>
+    <string name="cancel">Batal</string>
     <string name="settings_language">Bahasa</string>
     <string name="language_system_default">Lalai sistem</string>
     <string name="language_more">Lebih banyak bahasa</string>

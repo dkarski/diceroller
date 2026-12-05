@@ -9,6 +9,7 @@
     <string name="settings_about">O aplikaci</string>
     <string name="settings_section_app">Aplikace</string>
     <string name="back">Zpět</string>
+    <string name="cancel">Zrušit</string>
     <string name="settings_language">Jazyk</string>
     <string name="language_system_default">Jazyk systému</string>
     <string name="language_more">Další jazyky</string>

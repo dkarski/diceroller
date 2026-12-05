@@ -9,6 +9,7 @@
     <string name="settings_about">Over</string>
     <string name="settings_section_app">App</string>
     <string name="back">Terug</string>
+    <string name="cancel">Annuleren</string>
     <string name="settings_language">Taal</string>
     <string name="language_system_default">Systeemtaal</string>
     <string name="language_more">Meer talen</string>

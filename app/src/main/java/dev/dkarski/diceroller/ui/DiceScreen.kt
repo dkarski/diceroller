@@ -155,9 +155,7 @@ private fun CombineBar(session: RollSession, onCombiningChange: (Boolean) -> Uni
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         if (!session.combining) {
-            AppOutlinedButton({ onCombiningChange(true) }, Modifier.fillMaxWidth().height(48.dp)) {
-                TextMMD(stringResource(R.string.combine_rolls))
-            }
+            AppOutlinedButton(stringResource(R.string.combine_rolls), { onCombiningChange(true) })
         } else {
             Column(Modifier.weight(1f)) {
                 TextMMD(
@@ -171,12 +169,9 @@ private fun CombineBar(session: RollSession, onCombiningChange: (Boolean) -> Uni
                     maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis,
                 )
             }
-            AppOutlinedButton({ onCombiningChange(false) }, Modifier.height(48.dp)) {
-                TextMMD(stringResource(R.string.combine_done))
-            }
-            AppOutlinedButton(onReroll, Modifier.height(48.dp), enabled = session.canReroll) {
-                TextMMD(stringResource(R.string.reroll_set))
-            }
+            AppOutlinedButton(stringResource(R.string.combine_done), { onCombiningChange(false) }, Modifier)
+            // Nothing to reroll yet: dotted, not grey (E Ink).
+            AppOutlinedButton(stringResource(R.string.reroll_set), onReroll, Modifier, enabled = session.canReroll)
         }
     }
 }

@@ -9,6 +9,7 @@
     <string name="settings_about">Колдонмо жөнүндө</string>
     <string name="settings_section_app">Колдонмо</string>
     <string name="back">Артка</string>
+    <string name="cancel">Жокко чыгаруу</string>
     <string name="settings_language">Тил</string>
     <string name="language_system_default">Тутумдун тили</string>
     <string name="language_more">Башка тилдер</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">O aplikaciji</string>
     <string name="settings_section_app">Aplikacija</string>
     <string name="back">Nazaj</string>
+    <string name="cancel">Prekliči</string>
     <string name="settings_language">Jezik</string>
     <string name="language_system_default">Sistemski jezik</string>
     <string name="language_more">Več jezikov</string>

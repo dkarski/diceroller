@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.ui.text.style.TextOverflow
@@ -27,6 +29,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -35,13 +39,19 @@ import dev.dkarski.diceroller.R
 import dev.dkarski.diceroller.ui.components.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 
-/** Flat settings list: Vibration, app-specific rows, Language, About; actions stay below the scroll area. */
+/** Rows of every list. MMD draws 65 to 80 dp; 64 dp shows one more row per E Ink page. */
+val ListRowHeight = 64.dp
+
+/**
+ * Common settings in one flat list, without section headings (docs/DECISIONS.md): Vibration, the app's own switches,
+ * then rows that open screens. Actions stay below the scroll area.
+ */
 @Composable
 fun SettingsScreen(
     vibration: Boolean,
     onVibrationChange: (Boolean) -> Unit,
     languageName: String,
-    onLanguage: (() -> Unit)?,
+    onLanguage: () -> Unit,
     onAbout: () -> Unit,
     onTipJar: (() -> Unit)?,
     contentPadding: PaddingValues = PaddingValues(),
@@ -56,9 +66,9 @@ fun SettingsScreen(
                 .verticalScroll(rememberScrollState())
                 // Tapping empty space ends editing of the domain fields.
                 .pointerInput(Unit) { detectTapGestures { focusManager.clearFocus() } }
-                .padding(horizontal = 16.dp, vertical = 16.dp),
+                .padding(start = 16.dp),
         ) {
-            // One flat list: DiceRoller has no table/app split, so no section headers.
+            // Switches first, then rows that open screens, so the list reads as one block of chevrons.
             SettingsSwitchRow(stringResource(R.string.settings_vibration), checked = vibration, onCheckedChange = onVibrationChange)
             DottedDivider()
             appSettings?.let { content ->
@@ -91,7 +101,8 @@ fun SettingsSwitchRow(label: String, checked: Boolean, onCheckedChange: (Boolean
                 interactionSource = null,
                 indication = null,
             )
-            .padding(vertical = 8.dp),
+            .clearAndSetSemantics { contentDescription = label } // one node: the label with the switch state
+            .heightIn(min = ListRowHeight).padding(end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         TextMMD(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
@@ -110,18 +121,15 @@ fun SettingsSection(text: String) {
 @Composable
 fun SettingsRow(
     label: String,
-    onClick: (() -> Unit)?,
+    onClick: () -> Unit,
     @DrawableRes chevron: Int = R.drawable.ic_chevron_right,
     value: String? = null,
 ) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .then(
-                if (onClick == null) Modifier
-                else Modifier.clickable(onClick = onClick, role = Role.Button, interactionSource = null, indication = null),
-            )
-            .padding(vertical = 16.dp),
+            .clickable(onClick = onClick, role = Role.Button, interactionSource = null, indication = null)
+            .heightIn(min = ListRowHeight).padding(end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         TextMMD(label, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
@@ -135,8 +143,7 @@ fun SettingsRow(
                 modifier = Modifier.padding(start = 12.dp, end = 4.dp).widthIn(max = 170.dp),
             )
         }
-        // A row without an action shows only its value (e.g. Language: English), no chevron.
-        if (onClick != null) Icon(painterResource(chevron), contentDescription = null, tint = MaterialTheme.colorScheme.onSurface)
+        Icon(painterResource(chevron), contentDescription = null, modifier = Modifier.size(28.dp), tint = MaterialTheme.colorScheme.onSurface)
     }
 }
 

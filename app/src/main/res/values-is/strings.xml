@@ -9,6 +9,7 @@
     <string name="settings_about">Um forritið</string>
     <string name="settings_section_app">Forrit</string>
     <string name="back">Til baka</string>
+    <string name="cancel">Hætta við</string>
     <string name="settings_language">Tungumál</string>
     <string name="language_system_default">Tungumál kerfis</string>
     <string name="language_more">Fleiri tungumál</string>

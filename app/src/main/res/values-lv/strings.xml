@@ -9,6 +9,7 @@
     <string name="settings_about">Par lietotni</string>
     <string name="settings_section_app">Lietotne</string>
     <string name="back">Atpakaļ</string>
+    <string name="cancel">Atcelt</string>
     <string name="settings_language">Valoda</string>
     <string name="language_system_default">Sistēmas valoda</string>
     <string name="language_more">Citas valodas</string>

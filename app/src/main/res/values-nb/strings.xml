@@ -9,6 +9,7 @@
     <string name="settings_about">Om</string>
     <string name="settings_section_app">App</string>
     <string name="back">Tilbake</string>
+    <string name="cancel">Avbryt</string>
     <string name="settings_language">Språk</string>
     <string name="language_system_default">Systemspråk</string>
     <string name="language_more">Flere språk</string>

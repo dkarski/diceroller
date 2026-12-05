@@ -9,6 +9,7 @@
     <string name="settings_about">О приложении</string>
     <string name="settings_section_app">Приложение</string>
     <string name="back">Назад</string>
+    <string name="cancel">Отмена</string>
     <string name="settings_language">Язык</string>
     <string name="language_system_default">Как в системе</string>
     <string name="language_more">Другие языки</string>

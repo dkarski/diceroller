@@ -19,7 +19,8 @@ import com.mudita.mmd.white
 
 /**
  * Single source of the app's colours. Components read colours from [MaterialTheme.colorScheme] (plus the helpers
- * below), never from hard-coded values. Only pure black and white are used (E Ink).
+ * below), never from hard-coded values. Only pure black and white are used (E Ink): a control that
+ * cannot be used is drawn dotted (see components/AppButton.kt), not grey.
  */
 val AppColors: ColorScheme = eInkColorScheme
 
@@ -54,20 +55,13 @@ private fun Color.inverted(): Color = when (this) {
 
 fun appColors(dark: Boolean): ColorScheme = if (dark) DarkColors else AppColors
 
-/** Alpha for "not available yet" content. The only place where grey appears (E Ink rule). */
-private const val MUTED_ALPHA = 0.6f
-
-/** Content colour for disabled / coming-soon elements. */
-val ColorScheme.muted: Color get() = onSurface.copy(alpha = MUTED_ALPHA)
-
-/** Border width shared by tiles, outlined buttons and counter controls. */
+/** Border width shared by outlined buttons and other outlined controls. */
 val BorderWidth = 2.dp
 
 /** Outline in the scheme's colour (MMD's OutlinedButton border is hard-coded). */
 @Composable
 @ReadOnlyComposable
-fun outlineBorder(muted: Boolean = false): BorderStroke =
-    BorderStroke(BorderWidth, if (muted) MaterialTheme.colorScheme.muted else MaterialTheme.colorScheme.outline)
+fun outlineBorder(): BorderStroke = BorderStroke(BorderWidth, MaterialTheme.colorScheme.outline)
 
 @Composable
 fun AppTheme(dark: Boolean = false, content: @Composable () -> Unit) {

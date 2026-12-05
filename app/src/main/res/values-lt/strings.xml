@@ -9,6 +9,7 @@
     <string name="settings_about">Apie</string>
     <string name="settings_section_app">Programa</string>
     <string name="back">Atgal</string>
+    <string name="cancel">Atšaukti</string>
     <string name="settings_language">Kalba</string>
     <string name="language_system_default">Sistemos kalba</string>
     <string name="language_more">Daugiau kalbų</string>

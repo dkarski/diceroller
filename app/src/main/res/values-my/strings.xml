@@ -9,6 +9,7 @@
     <string name="settings_about">အကြောင်း</string>
     <string name="settings_section_app">အက်ပ်</string>
     <string name="back">နောက်သို့</string>
+    <string name="cancel">မလုပ်တော့ပါ</string>
     <string name="settings_language">ဘာသာစကား</string>
     <string name="language_system_default">စနစ်ဘာသာစကား</string>
     <string name="language_more">အခြားဘာသာစကားများ</string>

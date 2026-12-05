@@ -10,6 +10,7 @@
     <string name="settings_about">About</string>
     <string name="settings_section_app">App</string>
     <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
     <string name="settings_language">Language</string>
     <string name="language_system_default">System default</string>
     <string name="language_more">More languages</string>

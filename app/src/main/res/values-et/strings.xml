@@ -9,6 +9,7 @@
     <string name="settings_about">Teave</string>
     <string name="settings_section_app">Rakendus</string>
     <string name="back">Tagasi</string>
+    <string name="cancel">Tühista</string>
     <string name="settings_language">Keel</string>
     <string name="language_system_default">Süsteemi keel</string>
     <string name="language_more">Rohkem keeli</string>

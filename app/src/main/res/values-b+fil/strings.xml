@@ -9,6 +9,7 @@
     <string name="settings_about">Tungkol</string>
     <string name="settings_section_app">App</string>
     <string name="back">Bumalik</string>
+    <string name="cancel">Kanselahin</string>
     <string name="settings_language">Wika</string>
     <string name="language_system_default">Default ng system</string>
     <string name="language_more">Iba pang wika</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Informazioni</string>
     <string name="settings_section_app">App</string>
     <string name="back">Indietro</string>
+    <string name="cancel">Annulla</string>
     <string name="settings_language">Lingua</string>
     <string name="language_system_default">Lingua di sistema</string>
     <string name="language_more">Altre lingue</string>

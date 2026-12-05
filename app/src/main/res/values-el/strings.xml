@@ -9,6 +9,7 @@
     <string name="settings_about">Πληροφορίες</string>
     <string name="settings_section_app">Εφαρμογή</string>
     <string name="back">Πίσω</string>
+    <string name="cancel">Ακύρωση</string>
     <string name="settings_language">Γλώσσα</string>
     <string name="language_system_default">Γλώσσα συστήματος</string>
     <string name="language_more">Περισσότερες γλώσσες</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">ກ່ຽວກັບ</string>
     <string name="settings_section_app">ແອັບ</string>
     <string name="back">ກັບຄືນ</string>
+    <string name="cancel">ຍົກເລີກ</string>
     <string name="settings_language">ພາສາ</string>
     <string name="language_system_default">ພາສາຂອງລະບົບ</string>
     <string name="language_more">ພາສາອື່ນໆ</string>

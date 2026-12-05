@@ -9,6 +9,7 @@
     <string name="settings_about">Giới thiệu</string>
     <string name="settings_section_app">Ứng dụng</string>
     <string name="back">Quay lại</string>
+    <string name="cancel">Hủy</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="language_system_default">Mặc định hệ thống</string>
     <string name="language_more">Ngôn ngữ khác</string>

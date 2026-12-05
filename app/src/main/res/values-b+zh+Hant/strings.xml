@@ -9,6 +9,7 @@
     <string name="settings_about">關於</string>
     <string name="settings_section_app">應用程式</string>
     <string name="back">返回</string>
+    <string name="cancel">取消</string>
     <string name="settings_language">語言</string>
     <string name="language_system_default">跟隨系統</string>
     <string name="language_more">更多語言</string>

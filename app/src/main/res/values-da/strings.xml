@@ -9,6 +9,7 @@
     <string name="settings_about">Om</string>
     <string name="settings_section_app">App</string>
     <string name="back">Tilbage</string>
+    <string name="cancel">Annuller</string>
     <string name="settings_language">Sprog</string>
     <string name="language_system_default">Systemets sprog</string>
     <string name="language_more">Flere sprog</string>

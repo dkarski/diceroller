@@ -9,6 +9,7 @@
     <string name="settings_about">ایپ کے بارے میں</string>
     <string name="settings_section_app">ایپ</string>
     <string name="back">واپس</string>
+    <string name="cancel">منسوخ کریں</string>
     <string name="settings_language">زبان</string>
     <string name="language_system_default">سسٹم کی زبان</string>
     <string name="language_more">مزید زبانیں</string>

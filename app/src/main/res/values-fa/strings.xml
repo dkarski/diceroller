@@ -9,6 +9,7 @@
     <string name="settings_about">درباره</string>
     <string name="settings_section_app">برنامه</string>
     <string name="back">بازگشت</string>
+    <string name="cancel">لغو</string>
     <string name="settings_language">زبان</string>
     <string name="language_system_default">زبان سیستم</string>
     <string name="language_more">زبان‌های دیگر</string>

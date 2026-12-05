@@ -9,6 +9,7 @@
     <string name="settings_about">აპის შესახებ</string>
     <string name="settings_section_app">აპი</string>
     <string name="back">უკან</string>
+    <string name="cancel">გაუქმება</string>
     <string name="settings_language">ენა</string>
     <string name="language_system_default">სისტემის ენა</string>
     <string name="language_more">სხვა ენები</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Hakkında</string>
     <string name="settings_section_app">Uygulama</string>
     <string name="back">Geri</string>
+    <string name="cancel">İptal</string>
     <string name="settings_language">Dil</string>
     <string name="language_system_default">Sistem dili</string>
     <string name="language_more">Diğer diller</string>

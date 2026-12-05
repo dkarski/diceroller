@@ -9,6 +9,7 @@
     <string name="settings_about">Аппын тухай</string>
     <string name="settings_section_app">Апп</string>
     <string name="back">Буцах</string>
+    <string name="cancel">Цуцлах</string>
     <string name="settings_language">Хэл</string>
     <string name="language_system_default">Системийн хэл</string>
     <string name="language_more">Бусад хэл</string>

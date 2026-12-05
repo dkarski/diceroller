@@ -9,6 +9,7 @@
     <string name="settings_about">אודות</string>
     <string name="settings_section_app">אפליקציה</string>
     <string name="back">חזרה</string>
+    <string name="cancel">ביטול</string>
     <string name="settings_language">שפה</string>
     <string name="language_system_default">שפת המערכת</string>
     <string name="language_more">שפות נוספות</string>

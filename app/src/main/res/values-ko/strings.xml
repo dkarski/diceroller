@@ -9,6 +9,7 @@
     <string name="settings_about">정보</string>
     <string name="settings_section_app">앱</string>
     <string name="back">뒤로</string>
+    <string name="cancel">취소</string>
     <string name="settings_language">언어</string>
     <string name="language_system_default">시스템 기본값</string>
     <string name="language_more">더 많은 언어</string>

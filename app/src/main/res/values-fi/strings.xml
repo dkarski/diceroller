@@ -9,6 +9,7 @@
     <string name="settings_about">Tietoja</string>
     <string name="settings_section_app">Sovellus</string>
     <string name="back">Takaisin</string>
+    <string name="cancel">Peruuta</string>
     <string name="settings_language">Kieli</string>
     <string name="language_system_default">Järjestelmän kieli</string>
     <string name="language_more">Lisää kieliä</string>
