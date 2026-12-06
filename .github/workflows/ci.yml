@@ -46,7 +46,7 @@ jobs:
             for example: feat: Dice presets were added
 
   build:
-    name: Lint, test and unsigned builds
+    name: Build
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
