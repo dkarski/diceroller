@@ -18,7 +18,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.mudita.mmd.components.buttons.ButtonMMD
+import dev.dkarski.diceroller.ui.components.HeaderButton
 import com.mudita.mmd.components.text.TextMMD
 import com.mudita.mmd.components.text_field.TextFieldDefaultsMMD
 import com.mudita.mmd.components.text_field.TextFieldMMD
@@ -45,11 +45,8 @@ fun CustomDieScreen(sides: Int, onSave: (Int) -> Unit, onBack: () -> Unit) {
         title = stringResource(R.string.custom_dialog_title),
         onBack = { keyboard?.hide(); onBack() },
         actions = {
-            ButtonMMD(
-                onClick = { save() }, enabled = selected != null,
-                modifier = Modifier.padding(end = 8.dp).height(36.dp),
-                contentPadding = PaddingValues(horizontal = 16.dp),
-            ) { TextMMD(stringResource(R.string.save_custom)) }
+            // Stays visible above the keyboard; dotted while the value is not valid.
+            HeaderButton(stringResource(R.string.save_custom), { save() }, enabled = selected != null)
         },
     ) { padding ->
         Column(

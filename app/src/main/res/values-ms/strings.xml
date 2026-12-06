@@ -9,6 +9,7 @@
     <string name="settings_about">Perihal</string>
     <string name="settings_section_app">Aplikasi</string>
     <string name="back">Kembali</string>
+    <string name="cancel">Batal</string>
     <string name="settings_language">Bahasa</string>
     <string name="language_system_default">Lalai sistem</string>
     <string name="language_more">Lebih banyak bahasa</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Setakat yang dibenarkan oleh undang-undang, pembangun (%1$s, %2$s) tidak bertanggungjawab atas kerosakan akibat penggunaan aplikasi. Hak pengguna anda di sisi undang-undang tidak terjejas.</string>
     <string name="licenses_intro">%1$s dibina dengan komponen sumber terbuka ini:</string>
     <string name="license_text">Teks lesen: %1$s</string>
+    <string name="runtime_libraries">Pustaka masa jalan</string>
     <string name="tip_jar_text">Suka %1$s? Imbas kod dengan telefon lain untuk memberi tip di %2$s. Tip adalah sukarela dan tidak membuka apa-apa.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Jumlahkan balingan</string>

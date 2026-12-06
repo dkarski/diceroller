@@ -9,6 +9,7 @@
     <string name="settings_about">Πληροφορίες</string>
     <string name="settings_section_app">Εφαρμογή</string>
     <string name="back">Πίσω</string>
+    <string name="cancel">Ακύρωση</string>
     <string name="settings_language">Γλώσσα</string>
     <string name="language_system_default">Γλώσσα συστήματος</string>
     <string name="language_more">Περισσότερες γλώσσες</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Στον βαθμό που επιτρέπει ο νόμος, ο δημιουργός (%1$s, %2$s) δεν ευθύνεται για ζημίες από τη χρήση της εφαρμογής. Τα νόμιμα δικαιώματά σας ως καταναλωτή δεν επηρεάζονται.</string>
     <string name="licenses_intro">Το %1$s είναι φτιαγμένο με αυτά τα στοιχεία ανοιχτού κώδικα:</string>
     <string name="license_text">Κείμενο άδειας: %1$s</string>
+    <string name="runtime_libraries">Βιβλιοθήκες χρόνου εκτέλεσης</string>
     <string name="tip_jar_text">Σας αρέσει το %1$s; Σαρώστε τον κωδικό με άλλο τηλέφωνο για να αφήσετε φιλοδώρημα στο %2$s. Τα φιλοδωρήματα είναι προαιρετικά και δεν ξεκλειδώνουν τίποτα.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Άθροισμα ρίψεων</string>

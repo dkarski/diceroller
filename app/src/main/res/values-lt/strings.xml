@@ -9,6 +9,7 @@
     <string name="settings_about">Apie</string>
     <string name="settings_section_app">Programa</string>
     <string name="back">Atgal</string>
+    <string name="cancel">Atšaukti</string>
     <string name="settings_language">Kalba</string>
     <string name="language_system_default">Sistemos kalba</string>
     <string name="language_more">Daugiau kalbų</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Kiek leidžia įstatymai, kūrėjas (%1$s, %2$s) neatsako už žalą, patirtą naudojantis programėle. Tai neturi įtakos jūsų įstatyminėms vartotojo teisėms.</string>
     <string name="licenses_intro">%1$s sukurta naudojant šias atvirojo kodo dalis:</string>
     <string name="license_text">Licencijos tekstas: %1$s</string>
+    <string name="runtime_libraries">Vykdymo bibliotekos</string>
     <string name="tip_jar_text">Patinka %1$s? Nuskaitykite kodą kitu telefonu ir palikite arbatpinigių %2$s. Arbatpinigiai yra savanoriški ir nieko neatrakina.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Sudėti metimus</string>

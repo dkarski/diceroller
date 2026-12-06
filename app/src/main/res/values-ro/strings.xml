@@ -9,6 +9,7 @@
     <string name="settings_about">Despre</string>
     <string name="settings_section_app">Aplicație</string>
     <string name="back">Înapoi</string>
+    <string name="cancel">Anulează</string>
     <string name="settings_language">Limbă</string>
     <string name="language_system_default">Limba sistemului</string>
     <string name="language_more">Mai multe limbi</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">În măsura permisă de lege, dezvoltatorul (%1$s, %2$s) nu răspunde pentru daunele cauzate de utilizarea aplicației. Drepturile dvs. legale de consumator nu sunt afectate.</string>
     <string name="licenses_intro">%1$s este realizată cu aceste componente open source:</string>
     <string name="license_text">Textul licenței: %1$s</string>
+    <string name="runtime_libraries">Biblioteci de rulare</string>
     <string name="tip_jar_text">Vă place %1$s? Scanați codul cu alt telefon pentru a lăsa un bacșiș pe %2$s. Bacșișurile sunt voluntare și nu deblochează nimic.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Adună aruncările</string>

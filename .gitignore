@@ -21,3 +21,6 @@ docs/i18n/gallery.html
 
 *.apk
 *.idsig
+
+__pycache__/
+*.py[cod]

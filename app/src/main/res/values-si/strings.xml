@@ -9,6 +9,7 @@
     <string name="settings_about">යෙදුම ගැන</string>
     <string name="settings_section_app">යෙදුම</string>
     <string name="back">ආපසු</string>
+    <string name="cancel">අවලංගු කරන්න</string>
     <string name="settings_language">භාෂාව</string>
     <string name="language_system_default">පද්ධති භාෂාව</string>
     <string name="language_more">තවත් භාෂා</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">නීතියෙන් ඉඩ දෙන තරමට, යෙදුම භාවිතයෙන් වන හානියට සංවර්ධකයා (%1$s, %2$s) වගකියන්නේ නැත. පාරිභෝගිකයෙකු ලෙස ඔබේ නීත්‍යනුකූල අයිතිවාසිකම්වලට මෙය බලපාන්නේ නැත.</string>
     <string name="licenses_intro">%1$s මෙම විවෘත මූලාශ්‍ර කොටස් සමඟ සාදා ඇත:</string>
     <string name="license_text">බලපත්‍ර පාඨය: %1$s</string>
+    <string name="runtime_libraries">ධාවන කාල පුස්තකාල</string>
     <string name="tip_jar_text">%1$s ඔබට කැමතිද? %2$s හි ටිප් එකක් තැබීමට වෙනත් දුරකථනයකින් කේතය ස්කෑන් කරන්න. ටිප් ස්වේච්ඡාවෙන් වන අතර කිසිවක් අගුළු නොහරී.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">විසි කිරීම් එකතු කරන්න</string>
@@ -44,7 +46,7 @@
     <string name="custom_label">ස්වකීය</string>
     <string name="coin_label">කාසිය</string>
     <string name="flip_coin">කාසිය උඩ දමන්න</string>
-    <string name="roll_label">විසි කරන්න</string>
+    <string name="roll_label">විසි</string>
     <string name="coin_heads">හිස</string>
     <string name="coin_tails">පිට</string>
     <string name="reroll_set">නැවත</string>
@@ -52,7 +54,7 @@
     <string name="coin_as_numbers">කාසිය අංක ලෙස</string>
     <string name="keep_screen_on">තිරය සැමවිට ක්‍රියාත්මක</string>
     <string name="dark_theme">අඳුරු තේමාව</string>
-    <string name="custom_dialog_title">ස්වකීය දාදු කැටය</string>
+    <string name="custom_dialog_title">ස්වකීය</string>
     <string name="custom_sides_label">පැති</string>
     <string name="custom_invalid">2 සිට 9999 දක්වා පූර්ණ සංඛ්‍යාවක් ඇතුළු කරන්න.</string>
     <string name="custom_range_hint">1 සිට මෙම අංකය දක්වා විසි කරයි.</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">Пра праграму</string>
     <string name="settings_section_app">Праграма</string>
     <string name="back">Назад</string>
+    <string name="cancel">Скасаваць</string>
     <string name="settings_language">Мова</string>
     <string name="language_system_default">Як у сістэме</string>
     <string name="language_more">Іншыя мовы</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">У межах, дазволеных законам, распрацоўшчык (%1$s, %2$s) не адказвае за шкоду ад выкарыстання праграмы. Вашы законныя правы спажыўца пры гэтым не абмяжоўваюцца.</string>
     <string name="licenses_intro">%1$s створана з выкарыстаннем гэтых кампанентаў адкрытага кода:</string>
     <string name="license_text">Тэкст ліцэнзіі: %1$s</string>
+    <string name="runtime_libraries">Бібліятэкі асяроддзя выканання</string>
     <string name="tip_jar_text">Падабаецца %1$s? Адскануйце код іншым тэлефонам, каб пакінуць чаявыя на %2$s. Чаявыя добраахвотныя і нічога не адкрываюць.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Сумаваць кідкі</string>

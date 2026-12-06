@@ -9,6 +9,7 @@
     <string name="settings_about">À propos</string>
     <string name="settings_section_app">Application</string>
     <string name="back">Retour</string>
+    <string name="cancel">Annuler</string>
     <string name="settings_language">Langue</string>
     <string name="language_system_default">Langue du système</string>
     <string name="language_more">Autres langues</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Dans la mesure permise par la loi, le développeur (%1$s, %2$s) n\'est pas responsable des dommages causés par l\'utilisation de l\'app. Vos droits légaux de consommateur ne sont pas affectés.</string>
     <string name="licenses_intro">%1$s est conçu avec ces composants open source :</string>
     <string name="license_text">Texte de la licence : %1$s</string>
+    <string name="runtime_libraries">Bibliothèques d\'exécution</string>
     <string name="tip_jar_text">Vous aimez %1$s ? Scannez le code avec un autre téléphone pour laisser un pourboire sur %2$s. Les pourboires sont facultatifs et ne débloquent rien.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Additionner les lancers</string>

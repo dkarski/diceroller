@@ -9,6 +9,7 @@
     <string name="settings_about">O aplikaci</string>
     <string name="settings_section_app">Aplikace</string>
     <string name="back">Zpět</string>
+    <string name="cancel">Zrušit</string>
     <string name="settings_language">Jazyk</string>
     <string name="language_system_default">Jazyk systému</string>
     <string name="language_more">Další jazyky</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">V rozsahu povoleném zákonem vývojář (%1$s, %2$s) neodpovídá za škody způsobené používáním aplikace. Vaše zákonná práva spotřebitele tím nejsou dotčena.</string>
     <string name="licenses_intro">%1$s využívá tyto části open source:</string>
     <string name="license_text">Text licence: %1$s</string>
+    <string name="runtime_libraries">Běhové knihovny</string>
     <string name="tip_jar_text">Líbí se vám %1$s? Naskenujte kód jiným telefonem a nechte spropitné na %2$s. Spropitné je dobrovolné a nic neodemyká.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Sčítat hody</string>

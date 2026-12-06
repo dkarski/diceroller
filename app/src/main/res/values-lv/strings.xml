@@ -9,6 +9,7 @@
     <string name="settings_about">Par lietotni</string>
     <string name="settings_section_app">Lietotne</string>
     <string name="back">Atpakaļ</string>
+    <string name="cancel">Atcelt</string>
     <string name="settings_language">Valoda</string>
     <string name="language_system_default">Sistēmas valoda</string>
     <string name="language_more">Citas valodas</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">Ciktāl to pieļauj likums, izstrādātājs (%1$s, %2$s) neatbild par zaudējumiem, kas radušies, lietojot lietotni. Tas neietekmē jūsu likumīgās patērētāja tiesības.</string>
     <string name="licenses_intro">%1$s ir veidota ar šīm atvērtā koda daļām:</string>
     <string name="license_text">Licences teksts: %1$s</string>
+    <string name="runtime_libraries">Izpildlaika bibliotēkas</string>
     <string name="tip_jar_text">Patīk %1$s? Noskenējiet kodu ar citu tālruni, lai atstātu dzeramnaudu vietnē %2$s. Dzeramnauda ir brīvprātīga un neko neatbloķē.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Saskaitīt metienus</string>

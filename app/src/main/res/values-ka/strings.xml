@@ -9,6 +9,7 @@
     <string name="settings_about">აპის შესახებ</string>
     <string name="settings_section_app">აპი</string>
     <string name="back">უკან</string>
+    <string name="cancel">გაუქმება</string>
     <string name="settings_language">ენა</string>
     <string name="language_system_default">სისტემის ენა</string>
     <string name="language_more">სხვა ენები</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">კანონით დაშვებულ ფარგლებში დეველოპერი (%1$s, %2$s) არ აგებს პასუხს აპის გამოყენებით მიყენებულ ზიანზე. ეს არ ეხება მომხმარებლის თქვენს კანონიერ უფლებებს.</string>
     <string name="licenses_intro">%1$s შექმნილია ღია კოდის ამ ნაწილებით:</string>
     <string name="license_text">ლიცენზიის ტექსტი: %1$s</string>
+    <string name="runtime_libraries">გაშვების ბიბლიოთეკები</string>
     <string name="tip_jar_text">მოგწონთ %1$s? დაასკანერეთ კოდი სხვა ტელეფონით და დატოვეთ ჩაის ფული %2$s-ზე. ჩაის ფული ნებაყოფლობითია და არაფერს ხსნის.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">გაგორებების შეჯამება</string>
@@ -44,15 +46,15 @@
     <string name="custom_label">საკუთარი</string>
     <string name="coin_label">მონეტა</string>
     <string name="flip_coin">მონეტის აგდება</string>
-    <string name="roll_label">გაგორება</string>
+    <string name="roll_label">აგდე</string>
     <string name="coin_heads">ბორჯღალო</string>
     <string name="coin_tails">საფასური</string>
     <string name="reroll_set">თავიდან</string>
-    <string name="combine_done">მზადაა</string>
+    <string name="combine_done">კარგი</string>
     <string name="coin_as_numbers">მონეტა რიცხვებით</string>
     <string name="keep_screen_on">ეკრანი ყოველთვის ჩართული</string>
     <string name="dark_theme">მუქი თემა</string>
-    <string name="custom_dialog_title">საკუთარი კამათელი</string>
+    <string name="custom_dialog_title">საკუთარი</string>
     <string name="custom_sides_label">წახნაგები</string>
     <string name="custom_invalid">შეიყვანეთ მთელი რიცხვი 2-დან 9999-მდე.</string>
     <string name="custom_range_hint">აგორებს 1-დან ამ რიცხვამდე.</string>

@@ -9,6 +9,7 @@
     <string name="settings_about">关于</string>
     <string name="settings_section_app">应用</string>
     <string name="back">返回</string>
+    <string name="cancel">取消</string>
     <string name="settings_language">语言</string>
     <string name="language_system_default">跟随系统</string>
     <string name="language_more">更多语言</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">在法律允许的范围内，开发者（%1$s，%2$s）不对因使用本应用造成的损失承担责任。这不影响你作为消费者的法定权利。</string>
     <string name="licenses_intro">%1$s 使用了以下开源组件：</string>
     <string name="license_text">许可文本：%1$s</string>
+    <string name="runtime_libraries">运行时库</string>
     <string name="tip_jar_text">喜欢 %1$s 吗？用另一部手机扫描二维码，即可在 %2$s 上打赏。打赏完全自愿，不会解锁任何内容。</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">合计点数</string>

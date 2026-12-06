@@ -9,6 +9,7 @@
     <string name="settings_about">Om</string>
     <string name="settings_section_app">App</string>
     <string name="back">Tillbaka</string>
+    <string name="cancel">Avbryt</string>
     <string name="settings_language">Språk</string>
     <string name="language_system_default">Systemets språk</string>
     <string name="language_more">Fler språk</string>
@@ -35,6 +36,7 @@
     <string name="terms_liability">I den mån lagen tillåter ansvarar utvecklaren (%1$s, %2$s) inte för skador som uppstår vid användning av appen. Dina lagstadgade konsumenträttigheter påverkas inte.</string>
     <string name="licenses_intro">%1$s är byggd med dessa delar med öppen källkod:</string>
     <string name="license_text">Licenstext: %1$s</string>
+    <string name="runtime_libraries">Körtidsbibliotek</string>
     <string name="tip_jar_text">Gillar du %1$s? Skanna koden med en annan telefon för att ge dricks på %2$s. Dricks är frivillig och låser inte upp något.</string>
     <!-- DiceRoller -->
     <string name="combine_rolls">Lägg ihop slag</string>
