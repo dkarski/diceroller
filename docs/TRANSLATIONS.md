@@ -1,6 +1,6 @@
 # Translations
 
-DiceRoller ships in the 63 languages offered by InkApps. English in `app/src/main/res/values/strings.xml` is the
+DiceRoller ships in 63 languages. English in `app/src/main/res/values/strings.xml` is the
 source and the fallback. Each other language has its own `values-*/strings.xml`. All texts are in the APK and work
 offline.
 
