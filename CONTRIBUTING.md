@@ -21,6 +21,7 @@ Before opening a pull request, run the same checks as CI:
 
 ```sh
 python3 scripts/i18n_check.py
+python3 scripts/launcher_icon.py check   # themed icon: the monochrome layer must be the mark alone
 ./gradlew :app:lintDebug :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease
 ```
 

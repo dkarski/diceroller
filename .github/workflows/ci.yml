@@ -67,6 +67,8 @@ jobs:
 
       - name: Check store icon
         run: python3 scripts/store_icon.py check
+      - name: Check launcher icon
+        run: python3 scripts/launcher_icon.py check
 
       # .test installs beside the .debug and release builds and their data. The release build is unsigned here;
       # it checks that R8 shrinking still works.
