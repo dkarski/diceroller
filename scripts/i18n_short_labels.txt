@@ -1,0 +1,9 @@
+# DiceRoller's short labels for scripts/i18n_check.py: they stay on one line (docs/DECISIONS.md).
+roll_label
+combine_rolls
+combine_done
+reroll_set
+custom_dialog_title
+save_custom
+coin_label
+custom_label

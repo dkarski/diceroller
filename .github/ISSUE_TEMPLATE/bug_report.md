@@ -3,7 +3,7 @@ name: Bug report
 about: Report something that does not work as expected
 ---
 
-<!-- For security vulnerabilities, use https://github.com/dkarski/diceroller/security/advisories/new. -->
+<!-- For security vulnerabilities, follow SECURITY.md and report privately. -->
 
 ## What happened?
 
@@ -22,4 +22,3 @@ Describe the problem and what you expected instead.
 - App language (if relevant):
 
 <!-- Add a screenshot if useful. Remove personal information from screenshots and logs. -->
-

@@ -45,7 +45,7 @@ fun SecondaryLayout(
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         TopAppBarMMD(
             // Temporary: MMD 1.0.2 passes its 3 dp divider to width(), so it draws 1 px; native Mudita
-            // apps show 3 dp. Same workaround as DiceScreen; docs/DECISIONS.md says when to remove it.
+            // apps show 3 dp. Every top bar does the same; remove it when MMD draws the line correctly.
             showDivider = false,
             // One line: a long translated title is cut instead of growing the top bar.
             title = titleContent ?: { TextMMD(title, fontWeight = FontWeight.Black, maxLines = 1, overflow = TextOverflow.Ellipsis) },
