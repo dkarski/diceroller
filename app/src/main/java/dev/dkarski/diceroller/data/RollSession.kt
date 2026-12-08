@@ -1,7 +1,5 @@
 package dev.dkarski.diceroller.data
 
-import kotlin.random.Random
-
 enum class DieKind(val defaultSides: Int) {
     D4(4), D6(6), D8(8), D10(10), D12(12), D20(20), Coin(2), Custom(100),
 }
@@ -73,7 +71,7 @@ fun interface DiceRandom {
     /** Uniform integer in 1..sides. Injected sequences make session tests deterministic. */
     fun next(sides: Int): Int
     companion object {
-        val Default = DiceRandom { sides -> Random.Default.nextInt(1, sides + 1) }
+        val Default: DiceRandom = defaultDiceRandom()
     }
 }
 

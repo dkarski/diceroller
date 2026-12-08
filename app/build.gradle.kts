@@ -84,6 +84,9 @@ android {
         }
     }
 
+    // minifiedTest is release-like, so it gets the production dice (src/release), not the scriptable debug ones.
+    sourceSets.getByName("minifiedTest").java.srcDir("src/release/java")
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
