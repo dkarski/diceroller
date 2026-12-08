@@ -65,6 +65,9 @@ jobs:
         if: hashFiles('scripts/i18n_check.py') != ''
         run: python3 scripts/i18n_check.py --quiet
 
+      - name: Check store icon
+        run: python3 scripts/store_icon.py check
+
       # .test installs beside the .debug and release builds and their data. The release build is unsigned here;
       # it checks that R8 shrinking still works.
       - name: Lint, test and build
