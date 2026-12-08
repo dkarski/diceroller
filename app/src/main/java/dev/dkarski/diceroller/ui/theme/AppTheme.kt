@@ -24,7 +24,10 @@ import com.mudita.mmd.white
  */
 val AppColors: ColorScheme = eInkColorScheme
 
-/** MMD has no dark scheme: its E Ink scheme with black and white swapped (still pure 1-bit). From lifepoints 1.1. */
+/**
+ * MMD has no dark scheme: its E Ink scheme with black and white swapped (still pure 1-bit). An app that offers a dark
+ * theme passes `dark` to [AppTheme] and to `MainActivity.applySystemBars`, and stores the choice in its settings.
+ */
 val DarkColors: ColorScheme = eInkColorScheme.run {
     copy(
         primary = primary.inverted(), onPrimary = onPrimary.inverted(),

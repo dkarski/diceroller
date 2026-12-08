@@ -12,13 +12,13 @@ export PATH="$JAVA_HOME/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 export PROJECT_ROOT
 
-# App identity. The Kotlin namespace and package are dev.dkarski.diceroller.
+# App identity: application id and slug, set once when the app is created from the template.
 APP_ID="dev.dkarski.diceroller"
 export APP_SLUG="diceroller"
 export DEBUG_APP_ID="${DEBUG_APP_ID:-$APP_ID.debug}" # UI tests: DEBUG_APP_ID=$APP_ID.test leaves the .debug data alone
 export TEST_APP_ID="$APP_ID.test" # gradlew -PtestInstall and minifiedTest
 export RELEASE_APP_ID="$APP_ID"
-export MAIN_ACTIVITY="dev.dkarski.diceroller.MainActivity"
+export MAIN_ACTIVITY="$APP_ID.MainActivity"
 
 # With an emulator and a phone connected at once, target the physical Kompakt unless ANDROID_SERIAL is set.
 if [[ -z "${ANDROID_SERIAL:-}" ]]; then
@@ -33,4 +33,3 @@ require_device() {
     exit 1
   fi
 }
-

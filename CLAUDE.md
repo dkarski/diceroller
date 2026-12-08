@@ -1,3 +1,5 @@
 # DiceRoller
 
-Follow [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+The rules for coding agents are in [AGENTS.md](AGENTS.md), shared with Codex.
+
+@AGENTS.md

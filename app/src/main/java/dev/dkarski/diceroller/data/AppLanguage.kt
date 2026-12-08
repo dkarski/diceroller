@@ -30,7 +30,7 @@ object AppLanguages {
     )
 
     /**
-     * The other 54 languages of the InkApps list: grouped by script (Latin, Greek, Cyrillic, Georgian, Hebrew,
+     * The other 54 languages of the app: grouped by script (Latin, Greek, Cyrillic, Georgian, Hebrew,
      * Arabic, Indic, Southeast Asian, CJK) and alphabetical within each group.
      */
     val more: List<AppLanguage> = listOf(
