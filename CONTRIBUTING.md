@@ -84,10 +84,11 @@ Releases are made by GitHub Actions only. The version lives in `version.txt`. `v
 2. Review the version and the changelog. The section becomes the release notes.
 3. Check that CI passed, then squash-merge the release pull request. If the bot did not trigger CI, run
    *Actions > CI > Run workflow* on the release PR branch first.
-4. The workflow tags the commit, creates a draft release and builds the APK. After approval of the
-   `release` environment, it signs the APK and verifies the signing
+4. The workflow tags the commit, creates a draft release, builds the APK, signs it and verifies the signing
    certificate, package name, `versionName` and `versionCode`. It then attaches `diceroller-X.Y.Z.apk` with its
    `.sha256` file and publishes the release.
+
+Merging the release pull request is the only approval: nothing else waits for a click.
 
 The release title is the tag, `vX.Y.Z`. The release notes are the changelog section without commit links, followed
 by a link to the full comparison. A release with a notable change can get a short name after a colon. Use the same
@@ -99,7 +100,7 @@ gh release edit v1.1.0 --title "v1.1.0: Play in your language"
 
 If signing or infrastructure fails, the release stays a draft. Correct the configuration, then run
 *Actions > Release > Run workflow* on `main` with the tag, for example `v1.1.0`.
-It builds the same tagged commit, verifies it and publishes the draft after environment approval.
+It builds the same tagged commit, verifies it and publishes the draft.
 A published release is never rebuilt. If the app code has to change, delete the draft release and its tag, and
 release a new version.
 
@@ -114,9 +115,10 @@ release a new version.
 ### Signing
 
 The signing key is not in the repository. GitHub stores it in the `release` environment, which only `main` can
-use, so pull request builds cannot read it. The environment requires maintainer approval. The release APK is built without the key. A separate job, which runs
-no code from the repository, signs it with `apksigner` and only signs tags that are part of `main`. Workflow
-actions are pinned to commit SHAs and updated by Dependabot.
+use, so pull request builds cannot read it. It has no required reviewers: merging the release pull request is the
+only approval. The release APK is built without the key. A separate job, which runs no code from the repository,
+signs it with `apksigner` and only signs tags that are part of `main`. Workflow actions are pinned to commit SHAs
+and updated by Dependabot.
 
 | Name | Kind | Content |
 |---|---|---|
