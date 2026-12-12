@@ -2,11 +2,8 @@
 
 Dice results are scripted: prepare() writes the rolls the screen needs to files/store_rolls of the .test app, and the
 debug build (app/src/debug/.../DefaultDiceRandom.kt, absent from release) returns them in order. Values are those of
-the screenshots published with 1.0.0.
+the screenshots published so far.
 """
-import tempfile
-from pathlib import Path
-
 TIME = '2026-11-30 10:00'
 APP = 'dev.dkarski.diceroller.test'
 
@@ -17,26 +14,33 @@ def rolls(*values):
     return prepare
 
 
-def dark(ui):
-    """Dark theme in the settings of the .test app (data/SettingsStore.kt), then the rolls for this screen."""
-    with tempfile.TemporaryDirectory() as tmp:
-        path = Path(tmp) / 'settings.xml'
-        path.write_text("<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n"
-                        '    <string name="language">en</string>\n    <boolean name="dark_theme" value="true" />\n</map>\n')
-        ui._put(path, 'shared_prefs/settings.xml')
-    rolls(7)(ui)
-
-
 def combine(ui):
     ui.tap('Combine rolls')
     for die in ('D6', 'D4', 'D8'):
         ui.tap(f'Roll {die}')
 
 
+SELECTOR = 'DiceRoller, Select view'
+
+
+def d6_view(ui):
+    ui.tap(SELECTOR)
+    ui.tap('D6')
+
+
+def total(ui):
+    d6_view(ui)
+    ui.tap('More dice')
+    ui.tap('Add a die')
+    ui.tap('Add a die')
+    ui.tap('Roll D6')
+    ui.hold('Roll D6')
+
+
 SHOTS = [
     dict(name='01-roll', reset=dict(language='en'), prepare=rolls(17), steps=[lambda ui: ui.tap('Roll D20')]),
     dict(name='02-combine', reset=dict(language='en'), prepare=rolls(4, 4, 6), steps=[combine]),
-    dict(name='03-custom', reset=dict(language='en'), steps=[lambda ui: ui.tap('Change custom range*')]),
-    dict(name='04-settings', reset=dict(language='en'), steps=[lambda ui: ui.tap('Settings')]),
-    dict(name='05-dark', reset=dict(language='en'), prepare=dark, steps=[lambda ui: ui.tap('Roll D12')]),
+    dict(name='03-dice-view', reset=dict(language='en'), prepare=rolls(3), steps=[d6_view, lambda ui: ui.tap('Roll D6')]),
+    dict(name='04-total', reset=dict(language='en'), prepare=rolls(4, 3, 6, 6), steps=[total]),
+    dict(name='05-select-view', reset=dict(language='en'), steps=[lambda ui: ui.tap(SELECTOR)]),
 ]
