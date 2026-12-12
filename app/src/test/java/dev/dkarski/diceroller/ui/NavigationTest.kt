@@ -11,11 +11,11 @@ class NavigationTest {
     }
 
     @Test fun `settings screens return to settings`() {
-        listOf(Screen.Language, Screen.About, Screen.TipJar).forEach { assertEquals(Screen.Settings, it.parent()) }
+        listOf(Screen.Language, Screen.HowToUse, Screen.About).forEach { assertEquals(Screen.Settings, it.parent()) }
     }
 
-    @Test fun `about pages return to about`() {
-        listOf(Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses).forEach { assertEquals(Screen.About, it.parent()) }
+    @Test fun `about pages and the tip jar return to about`() {
+        listOf(Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses, Screen.TipJar).forEach { assertEquals(Screen.About, it.parent()) }
     }
 
     @Test fun `every screen reaches home`() {

@@ -71,4 +71,37 @@
     <string name="privacy_data">Ustawienia są zapisane tylko w tym telefonie i znikają po odinstalowaniu aplikacji. Nic nie jest zbierane, wysyłane ani udostępniane innym. Rzuty nie są zapisywane.</string>
     <string name="about_legal">Informacje prawne</string>
     <string name="legal_notes">%1$s to niezależna aplikacja. Nie zawiera cudzych znaków towarowych.</string>
+    <string name="select_view">Wybierz widok</string>
+    <string name="all_dice">Wszystkie kości</string>
+    <string name="more_dice">Więcej kości</string>
+    <string name="add_die">Dodaj kość</string>
+    <string name="remove_die">Usuń kość</string>
+    <string name="dice_edit">%1$s · Edytuj</string>
+    <string name="custom_range">Zakres 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nie rzucono</string>
+    <string name="roll_all_dice">Rzuć %1$s</string>
+    <string name="hold_to_focus">Otwórz widok kości</string>
+    <string name="hold_to_see_total">Pokaż sumę</string>
+    <string name="total_title">Suma</string>
+    <string name="tap_to_return">Dotknij, aby wrócić</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Jak używać</string>
+    <string name="how_gestures_heading">Gesty</string>
+    <string name="how_works_heading">Jak to działa</string>
+    <string name="how_tap_title">Dotknij, aby rzucić</string>
+    <string name="how_tap_text">Dotknij kości, aby nią rzucić. W widoku kości dotknij pola z kośćmi, aby rzucić wszystkimi naraz.</string>
+    <string name="how_switch_title">Zmiana widoku</string>
+    <string name="how_switch_text">Dotknij tytułu u góry ekranu, aby wybrać widok kości lub wrócić do „Wszystkie kości”.</string>
+    <string name="how_focus_title">Przytrzymaj, aby wybrać</string>
+    <string name="how_focus_text">Przytrzymaj kość w „Wszystkie kości”, aby otworzyć jej widok.</string>
+    <string name="how_more_title">Więcej kości</string>
+    <string name="how_more_text">Dotknij „Więcej kości”, aby dodać kość, a następnie ustaw ich liczbę przyciskami + i −. Wejście w „Więcej kości” lub „Edytuj” czyści wyniki: przygotowujesz nowy rzut. Dotknij pola z kośćmi, aby rzucić i wrócić do prostego widoku.</string>
+    <string name="how_total_title">Przytrzymaj, aby zobaczyć sumę</string>
+    <string name="how_total_text">Po rzucie kilkoma kośćmi przytrzymaj pole z kośćmi, aby zobaczyć sumę. Dotknij dowolnego miejsca lub „Dotknij, aby wrócić”, aby wrócić do kości.</string>
+    <string name="how_combine_title">Sumuj rzuty</string>
+    <string name="how_combine_text">Łącz różne kości i ich wyniki za pomocą funkcji „Sumuj rzuty”.</string>
+    <string name="how_custom_title">Rzut własny</string>
+    <string name="how_custom_text">Użyj „Własna”, aby wylosować liczbę z wybranego zakresu.</string>
+    <string name="how_coin_title">Moneta</string>
+    <string name="how_coin_text">Moneta to kość o dwóch stronach, 1 i 2. W Ustawieniach możesz pokazać je jako Orzeł i Reszka lub jako liczby. Przy kilku monetach przytrzymaj, aby zobaczyć sumę.</string>
 </resources>

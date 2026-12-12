@@ -70,4 +70,37 @@
     <string name="privacy_data">Los ajustes se guardan solo en este teléfono y se eliminan al desinstalar la app. No se recopila, envía ni comparte nada con terceros. Las tiradas no se guardan.</string>
     <string name="about_legal">Avisos legales</string>
     <string name="legal_notes">%1$s es una app independiente. No contiene marcas de terceros.</string>
+    <string name="select_view">Elegir vista</string>
+    <string name="all_dice">Todos los dados</string>
+    <string name="more_dice">Más dados</string>
+    <string name="add_die">Añadir un dado</string>
+    <string name="remove_die">Quitar un dado</string>
+    <string name="dice_edit">%1$s · Editar</string>
+    <string name="custom_range">Rango 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, sin tirar</string>
+    <string name="roll_all_dice">Tirar %1$s</string>
+    <string name="hold_to_focus">Abrir vista propia</string>
+    <string name="hold_to_see_total">Mostrar total</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Toca para volver</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Cómo usar</string>
+    <string name="how_gestures_heading">Gestos</string>
+    <string name="how_works_heading">Cómo funciona</string>
+    <string name="how_tap_title">Toca para tirar</string>
+    <string name="how_tap_text">Toca un dado para tirarlo. En una vista propia, toca la zona de los dados para tirarlos todos a la vez.</string>
+    <string name="how_switch_title">Cambiar de vista</string>
+    <string name="how_switch_text">Toca el título de la parte superior para elegir una vista de dados o volver a Todos los dados.</string>
+    <string name="how_focus_title">Mantén para enfocar</string>
+    <string name="how_focus_text">Mantén pulsado un dado en Todos los dados para abrir su vista propia.</string>
+    <string name="how_more_title">Más dados</string>
+    <string name="how_more_text">Toca Más dados para añadir otro dado y usa + y − para elegir cuántos. Al entrar en Más dados o Editar se borran los resultados: estás preparando una nueva tirada. Toca la zona de los dados para tirar y volver a la vista simple.</string>
+    <string name="how_total_title">Mantén para ver el total</string>
+    <string name="how_total_text">Mantén pulsada la zona de los dados tras tirar varios para ver el total. Toca en cualquier sitio o en «Toca para volver» para volver a tus dados.</string>
+    <string name="how_combine_title">Sumar tiradas</string>
+    <string name="how_combine_text">Combina distintos dados y sus resultados con la función «Sumar tiradas».</string>
+    <string name="how_custom_title">Tirada propia</string>
+    <string name="how_custom_text">Usa «Propio» para obtener un número dentro del rango que elijas.</string>
+    <string name="how_coin_title">Moneda</string>
+    <string name="how_coin_text">Una moneda es un dado de dos caras, 1 y 2. En Ajustes puedes mostrarlas como Cara y Cruz o como números. Con varias monedas, mantén pulsado para ver su total.</string>
 </resources>

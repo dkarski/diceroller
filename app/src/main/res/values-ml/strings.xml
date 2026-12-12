@@ -69,4 +69,37 @@
     <string name="privacy_data">ക്രമീകരണങ്ങൾ ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു, ആപ്പ് നീക്കം ചെയ്യുമ്പോൾ മായുന്നു. ഒന്നും ശേഖരിക്കുകയോ അയയ്ക്കുകയോ മറ്റുള്ളവരുമായി പങ്കിടുകയോ ചെയ്യുന്നില്ല. എറിയലുകൾ സംരക്ഷിക്കുന്നില്ല.</string>
     <string name="about_legal">നിയമപരമായ വിവരം</string>
     <string name="legal_notes">%1$s ഒരു സ്വതന്ത്ര ആപ്പാണ്. മൂന്നാം കക്ഷികളുടെ ട്രേഡ്‌മാർക്കുകൾ ഇതിലില്ല.</string>
+    <string name="select_view">കാഴ്ച തിരഞ്ഞെടുക്കുക</string>
+    <string name="all_dice">എല്ലാ പകിടകളും</string>
+    <string name="more_dice">കൂടുതൽ പകിടകൾ</string>
+    <string name="add_die">പകിട ചേർക്കുക</string>
+    <string name="remove_die">പകിട നീക്കുക</string>
+    <string name="dice_edit">%1$s · എഡിറ്റ് ചെയ്യുക</string>
+    <string name="custom_range">പരിധി 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, എറിഞ്ഞിട്ടില്ല</string>
+    <string name="roll_all_dice">%1$s എറിയുക</string>
+    <string name="hold_to_focus">പ്രത്യേക കാഴ്ച തുറക്കുക</string>
+    <string name="hold_to_see_total">ആകെ കാണിക്കുക</string>
+    <string name="total_title">ആകെ</string>
+    <string name="tap_to_return">മടങ്ങാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ഉപയോഗ രീതി</string>
+    <string name="how_gestures_heading">ആംഗ്യങ്ങൾ</string>
+    <string name="how_works_heading">ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു</string>
+    <string name="how_tap_title">എറിയാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="how_tap_text">പകിട എറിയാൻ അതിൽ ടാപ്പ് ചെയ്യുക. പ്രത്യേക കാഴ്ചയിൽ പകിടകളുടെ ഭാഗത്ത് ടാപ്പ് ചെയ്താൽ എല്ലാം ഒരുമിച്ച് എറിയും.</string>
+    <string name="how_switch_title">കാഴ്ച മാറ്റുക</string>
+    <string name="how_switch_text">പകിടകളുടെ കാഴ്ച തിരഞ്ഞെടുക്കാനോ «എല്ലാ പകിടകളും» ലേക്ക് മടങ്ങാനോ സ്ക്രീനിന്റെ മുകളിലെ തലക്കെട്ടിൽ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="how_focus_title">തിരഞ്ഞെടുക്കാൻ അമർത്തിപ്പിടിക്കുക</string>
+    <string name="how_focus_text">«എല്ലാ പകിടകളും» ൽ ഒരു പകിട അമർത്തിപ്പിടിച്ചാൽ അതിന്റെ പ്രത്യേക കാഴ്ച തുറക്കും.</string>
+    <string name="how_more_title">കൂടുതൽ പകിടകൾ</string>
+    <string name="how_more_text">പകിട ചേർക്കാൻ «കൂടുതൽ പകിടകൾ» ടാപ്പ് ചെയ്യുക, തുടർന്ന് + , − ഉപയോഗിച്ച് എണ്ണം നിശ്ചയിക്കുക. «കൂടുതൽ പകിടകൾ» അല്ലെങ്കിൽ «എഡിറ്റ് ചെയ്യുക» തുറക്കുമ്പോൾ ഫലങ്ങൾ മായ്ക്കപ്പെടും: നിങ്ങൾ പുതിയ ഏറിനായി ഒരുങ്ങുകയാണ്. എറിയാനും ലളിതമായ കാഴ്ചയിലേക്ക് മടങ്ങാനും പകിടകളുടെ ഭാഗത്ത് ടാപ്പ് ചെയ്യുക.</string>
+    <string name="how_total_title">ആകെ കാണാൻ അമർത്തിപ്പിടിക്കുക</string>
+    <string name="how_total_text">പല പകിടകൾ എറിഞ്ഞ ശേഷം ആകെ കാണാൻ പകിടകളുടെ ഭാഗം അമർത്തിപ്പിടിക്കുക. പകിടകളിലേക്ക് മടങ്ങാൻ എവിടെയെങ്കിലും അല്ലെങ്കിൽ «മടങ്ങാൻ ടാപ്പ് ചെയ്യുക» ടാപ്പ് ചെയ്യുക.</string>
+    <string name="how_combine_title">എറിയലുകൾ കൂട്ടുക</string>
+    <string name="how_combine_text">«എറിയലുകൾ കൂട്ടുക» സവിശേഷത ഉപയോഗിച്ച് വ്യത്യസ്ത പകിടകളെയും അവയുടെ ഫലങ്ങളെയും സംയോജിപ്പിക്കുക.</string>
+    <string name="how_custom_title">സ്വന്തം ഏറ്</string>
+    <string name="how_custom_text">നിങ്ങൾ തിരഞ്ഞെടുത്ത പരിധിയിൽ ഒരു സംഖ്യ എറിയാൻ «സ്വന്തം» ഉപയോഗിക്കുക.</string>
+    <string name="how_coin_title">നാണയം</string>
+    <string name="how_coin_text">നാണയം രണ്ട് വശങ്ങളുള്ള ഒരു പകിടയാണ്: 1 ഉം 2 ഉം. ക്രമീകരണത്തിൽ അവയെ «തല», «വാൽ» ആയോ സംഖ്യകളായോ കാണിക്കാം. പല നാണയങ്ങളുണ്ടെങ്കിൽ ആകെ കാണാൻ അമർത്തിപ്പിടിക്കുക.</string>
 </resources>

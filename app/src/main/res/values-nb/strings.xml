@@ -69,4 +69,37 @@
     <string name="privacy_data">Innstillingene lagres bare på denne telefonen og slettes når du avinstallerer appen. Ingenting samles inn, sendes eller deles med tredjeparter. Kast lagres ikke.</string>
     <string name="about_legal">Juridisk informasjon</string>
     <string name="legal_notes">%1$s er en uavhengig app. Den inneholder ingen tredjeparts varemerker.</string>
+    <string name="select_view">Velg visning</string>
+    <string name="all_dice">Alle terninger</string>
+    <string name="more_dice">Flere terninger</string>
+    <string name="add_die">Legg til en terning</string>
+    <string name="remove_die">Fjern en terning</string>
+    <string name="dice_edit">%1$s · Rediger</string>
+    <string name="custom_range">Område 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ikke kastet</string>
+    <string name="roll_all_dice">Kast %1$s</string>
+    <string name="hold_to_focus">Åpne egen visning</string>
+    <string name="hold_to_see_total">Vis sum</string>
+    <string name="total_title">Sum</string>
+    <string name="tap_to_return">Trykk for å gå tilbake</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Slik bruker du den</string>
+    <string name="how_gestures_heading">Bevegelser</string>
+    <string name="how_works_heading">Slik fungerer det</string>
+    <string name="how_tap_title">Trykk for å kaste</string>
+    <string name="how_tap_text">Trykk på en terning for å kaste den. I en egen visning kaster du alle terningene samtidig ved å trykke på terningområdet.</string>
+    <string name="how_switch_title">Bytt visning</string>
+    <string name="how_switch_text">Trykk på tittelen øverst for å velge en terningvisning eller gå tilbake til Alle terninger.</string>
+    <string name="how_focus_title">Hold inne for å fokusere</string>
+    <string name="how_focus_text">Hold en terning inne i Alle terninger for å åpne dens egen visning.</string>
+    <string name="how_more_title">Flere terninger</string>
+    <string name="how_more_text">Trykk på Flere terninger for å legge til en terning, og bruk + og − for å velge antall. Når du åpner Flere terninger eller Rediger, nullstilles resultatene: du gjør klar til et nytt kast. Trykk på terningområdet for å kaste og gå tilbake til den enkle visningen.</string>
+    <string name="how_total_title">Hold inne for å se summen</string>
+    <string name="how_total_text">Etter at du har kastet flere terninger, kan du holde terningområdet inne for å se summen. Trykk hvor som helst eller på «Trykk for å gå tilbake» for å gå tilbake til terningene.</string>
+    <string name="how_combine_title">Legg sammen kast</string>
+    <string name="how_combine_text">Kombiner ulike terninger og resultatene deres med funksjonen «Legg sammen kast».</string>
+    <string name="how_custom_title">Eget kast</string>
+    <string name="how_custom_text">Bruk «Egen» for å kaste et tall innenfor området du velger.</string>
+    <string name="how_coin_title">Mynt</string>
+    <string name="how_coin_text">En mynt er en terning med to sider, 1 og 2. I Innstillinger kan du vise dem som Krone og Mynt eller som tall. Med flere mynter kan du holde inne for å se summen.</string>
 </resources>

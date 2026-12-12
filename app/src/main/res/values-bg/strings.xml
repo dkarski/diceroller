@@ -69,4 +69,37 @@
     <string name="privacy_data">Настройките се пазят само на този телефон и се изтриват, когато деинсталирате приложението. Нищо не се събира, изпраща или споделя с трети страни. Хвърлянията не се запазват.</string>
     <string name="about_legal">Правна информация</string>
     <string name="legal_notes">%1$s е независимо приложение. То не съдържа търговски марки на трети страни.</string>
+    <string name="select_view">Избери изглед</string>
+    <string name="all_dice">Всички зарове</string>
+    <string name="more_dice">Още зарове</string>
+    <string name="add_die">Добави зар</string>
+    <string name="remove_die">Премахни зар</string>
+    <string name="dice_edit">%1$s · Редактиране</string>
+    <string name="custom_range">Диапазон 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, не е хвърлен</string>
+    <string name="roll_all_dice">Хвърли %1$s</string>
+    <string name="hold_to_focus">Отвори отделен изглед</string>
+    <string name="hold_to_see_total">Покажи сбора</string>
+    <string name="total_title">Сбор</string>
+    <string name="tap_to_return">Докоснете, за да се върнете</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Как се използва</string>
+    <string name="how_gestures_heading">Жестове</string>
+    <string name="how_works_heading">Как работи</string>
+    <string name="how_tap_title">Докоснете, за да хвърлите</string>
+    <string name="how_tap_text">Докоснете зар, за да го хвърлите. В отделен изглед докоснете зоната със зарове, за да хвърлите всички наведнъж.</string>
+    <string name="how_switch_title">Смяна на изгледа</string>
+    <string name="how_switch_text">Докоснете заглавието в горната част на екрана, за да изберете изглед със зарове или да се върнете към „Всички зарове“.</string>
+    <string name="how_focus_title">Задръжте за избор</string>
+    <string name="how_focus_text">Задръжте зар в „Всички зарове“, за да отворите отделния му изглед.</string>
+    <string name="how_more_title">Още зарове</string>
+    <string name="how_more_text">Докоснете „Още зарове“, за да добавите зар, и задайте броя с + и −. При влизане в „Още зарове“ или „Редактиране“ резултатите се изчистват: подготвяте ново хвърляне. Докоснете зоната със зарове, за да хвърлите и да се върнете към простия изглед.</string>
+    <string name="how_total_title">Задръжте за сбора</string>
+    <string name="how_total_text">След хвърляне на няколко зара задръжте зоната със зарове, за да видите сбора. Докоснете където и да е или „Докоснете, за да се върнете“, за да се върнете към заровете.</string>
+    <string name="how_combine_title">Сумиране на хвърляния</string>
+    <string name="how_combine_text">Комбинирайте различни зарове и техните резултати с функцията „Сумиране на хвърляния“.</string>
+    <string name="how_custom_title">Собствено хвърляне</string>
+    <string name="how_custom_text">Използвайте „Собствен“, за да хвърлите число от избран диапазон.</string>
+    <string name="how_coin_title">Монета</string>
+    <string name="how_coin_text">Монетата е зар с две страни, 1 и 2. От Настройки можете да ги показвате като „Ези“ и „Тура“ или като числа. При няколко монети задръжте, за да видите сбора.</string>
 </resources>

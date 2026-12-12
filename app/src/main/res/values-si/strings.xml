@@ -69,4 +69,37 @@
     <string name="privacy_data">සැකසීම් මෙම දුරකථනයේ පමණක් සුරැකෙන අතර යෙදුම ඉවත් කළ විට මැකේ. කිසිවක් එකතු කිරීම, යැවීම හෝ අන් අය සමඟ බෙදා ගැනීම සිදු නොවේ. විසි කිරීම් සුරැකෙන්නේ නැත.</string>
     <string name="about_legal">නීතිමය තොරතුරු</string>
     <string name="legal_notes">%1$s ස්වාධීන යෙදුමකි. තෙවන පාර්ශ්ව වෙළඳ ලකුණු එහි නැත.</string>
+    <string name="select_view">දසුන තෝරන්න</string>
+    <string name="all_dice">සියලු දාදු</string>
+    <string name="more_dice">තවත් දාදු</string>
+    <string name="add_die">දාදුවක් එක් කරන්න</string>
+    <string name="remove_die">දාදුවක් ඉවත් කරන්න</string>
+    <string name="dice_edit">%1$s · සංස්කරණය</string>
+    <string name="custom_range">පරාසය 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, දමා නැත</string>
+    <string name="roll_all_dice">%1$s විසි කරන්න</string>
+    <string name="hold_to_focus">වෙනම දසුන විවෘත කරන්න</string>
+    <string name="hold_to_see_total">එකතුව පෙන්වන්න</string>
+    <string name="total_title">එකතුව</string>
+    <string name="tap_to_return">ආපසු යාමට තට්ටු කරන්න</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">භාවිත කරන ආකාරය</string>
+    <string name="how_gestures_heading">අභිනයන්</string>
+    <string name="how_works_heading">මෙය ක්‍රියා කරන ආකාරය</string>
+    <string name="how_tap_title">දැමීමට තට්ටු කරන්න</string>
+    <string name="how_tap_text">දාදුවක් දැමීමට එය තට්ටු කරන්න. වෙනම දසුනේ දාදු ප්‍රදේශය තට්ටු කළ විට සියල්ල එකවර දැමේ.</string>
+    <string name="how_switch_title">දසුන මාරු කරන්න</string>
+    <string name="how_switch_text">දාදු දසුනක් තේරීමට හෝ «සියලු දාදු» වෙත ආපසු යාමට තිරයේ ඉහළ ශීර්ෂය තට්ටු කරන්න.</string>
+    <string name="how_focus_title">තේරීමට ඔබාගෙන සිටින්න</string>
+    <string name="how_focus_text">«සියලු දාදු» හි දාදුවක් ඔබාගෙන සිටින්න, එහි වෙනම දසුන විවෘත වේ.</string>
+    <string name="how_more_title">තවත් දාදු</string>
+    <string name="how_more_text">දාදුවක් එක් කිරීමට «තවත් දාදු» තට්ටු කර, + සහ − මගින් ගණන සකසන්න. «තවත් දාදු» හෝ «සංස්කරණය» විවෘත කිරීමෙන් ප්‍රතිඵල මැකේ: ඔබ නව දැමීමක් සූදානම් කරයි. දැමීමට සහ සරල දසුනට ආපසු යාමට දාදු ප්‍රදේශය තට්ටු කරන්න.</string>
+    <string name="how_total_title">එකතුව බැලීමට ඔබාගෙන සිටින්න</string>
+    <string name="how_total_text">දාදු කිහිපයක් දැමූ පසු එකතුව බැලීමට දාදු ප්‍රදේශය ඔබාගෙන සිටින්න. ඔබේ දාදු වෙත ආපසු යාමට ඕනෑම තැනක් හෝ «ආපසු යාමට තට්ටු කරන්න» තට්ටු කරන්න.</string>
+    <string name="how_combine_title">විසි කිරීම් එකතු කරන්න</string>
+    <string name="how_combine_text">«විසි කිරීම් එකතු කරන්න» විශේෂාංගයෙන් විවිධ දාදු සහ ඒවායේ ප්‍රතිඵල ඒකාබද්ධ කරන්න.</string>
+    <string name="how_custom_title">මගේම දැමීම</string>
+    <string name="how_custom_text">ඔබ තෝරාගත් පරාසයේ අංකයක් දැමීමට «ස්වකීය» භාවිත කරන්න.</string>
+    <string name="how_coin_title">කාසිය</string>
+    <string name="how_coin_text">කාසිය යනු 1 සහ 2 යන පැති දෙකක් ඇති දාදුවකි. සැකසීම්වල ඒවා «හිස» සහ «පිට» ලෙස හෝ අංක ලෙස පෙන්විය හැක. කාසි කිහිපයක් ඇති විට එකතුව බැලීමට ඔබාගෙන සිටින්න.</string>
 </resources>

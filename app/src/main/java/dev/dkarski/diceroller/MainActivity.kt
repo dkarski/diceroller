@@ -12,6 +12,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.toArgb
 import dev.dkarski.diceroller.data.AppLocale
+import dev.dkarski.diceroller.data.DieKind
 import dev.dkarski.diceroller.data.SettingsStore
 import dev.dkarski.diceroller.ui.App
 import dev.dkarski.diceroller.ui.theme.AppTheme
@@ -53,6 +54,12 @@ class MainActivity : ComponentActivity() {
                         darkTheme = on
                         settingsStore.darkTheme = on
                         applySystemBars(on)
+                    },
+                    initialView = settingsStore.lastView?.let { DieKind.valueOf(it) },
+                    initialDiceCount = settingsStore.lastDiceCount,
+                    onViewChange = { kind, count ->
+                        settingsStore.lastView = kind?.name
+                        settingsStore.lastDiceCount = count
                     },
                     coinAsNumbers = coinAsNumbers,
                     onCoinAsNumbersChange = { numeric ->

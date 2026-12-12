@@ -72,6 +72,7 @@ fun AboutScreen(
     onContact: () -> Unit,
     onCopyEmail: () -> Unit,
     onPage: (AboutPage) -> Unit,
+    onTipJar: (() -> Unit)? = null,
     contentPadding: PaddingValues = PaddingValues(),
     header: AboutHeader = AppConfig.ABOUT_HEADER,
 ) {
@@ -90,6 +91,11 @@ fun AboutScreen(
                 SettingsRow(stringResource(page.title), onClick = { onPage(page) })
             }
             DottedDivider()
+            // Support lives here, not in Settings (Settings variant C): a rarely used row.
+            if (onTipJar != null) {
+                SettingsRow(stringResource(R.string.about_tip_jar), onClick = onTipJar)
+                DottedDivider()
+            }
         }
     }
 }
@@ -180,16 +186,16 @@ private const val COPIED_MESSAGE_MILLIS = 3_000L
 @Composable
 private fun Header(about: AboutInfo, contact: ContactState?, showIcon: Boolean, onCopy: () -> Unit, onWrite: () -> Unit) {
     Column(
-        modifier = Modifier.fillMaxWidth().padding(vertical = 16.dp),
+        modifier = Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         if (showIcon) {
-            // The launcher foreground has an 18-unit margin on each side: 84 dp shows the icon at 56 dp.
-            Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, modifier = Modifier.size(84.dp))
+            // The launcher foreground has an 18-unit margin on each side: 64 dp shows the icon at about 43 dp (compact, so the four rows below fit without scrolling).
+            Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, modifier = Modifier.size(64.dp))
         }
         TextMMD(about.appName, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
         TextMMD(stringResource(R.string.about_version, about.version), style = MaterialTheme.typography.bodyMedium)
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(8.dp))
         if (about.developer.isNotBlank()) {
             TextMMD(stringResource(R.string.about_made_by), style = MaterialTheme.typography.bodyMedium)
             TextMMD(about.developer, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)

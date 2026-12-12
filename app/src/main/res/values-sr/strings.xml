@@ -70,4 +70,37 @@
     <string name="privacy_data">Подешавања се чувају само на овом телефону и бришу се када деинсталирате апликацију. Ништа се не прикупља, не шаље нити дели са трећим лицима. Бацања се не чувају.</string>
     <string name="about_legal">Правне напомене</string>
     <string name="legal_notes">%1$s је независна апликација. Не садржи жигове трећих лица.</string>
+    <string name="select_view">Изабери приказ</string>
+    <string name="all_dice">Све коцкице</string>
+    <string name="more_dice">Више коцкица</string>
+    <string name="add_die">Додај коцкицу</string>
+    <string name="remove_die">Уклони коцкицу</string>
+    <string name="dice_edit">%1$s · Измени</string>
+    <string name="custom_range">Опсег 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, није бачена</string>
+    <string name="roll_all_dice">Баци %1$s</string>
+    <string name="hold_to_focus">Отвори посебан приказ</string>
+    <string name="hold_to_see_total">Прикажи збир</string>
+    <string name="total_title">Збир</string>
+    <string name="tap_to_return">Додирни за повратак</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Како се користи</string>
+    <string name="how_gestures_heading">Покрети</string>
+    <string name="how_works_heading">Како ради</string>
+    <string name="how_tap_title">Додирни за бацање</string>
+    <string name="how_tap_text">Додирни коцкицу да је бациш. У посебном приказу додирни област коцкица да бациш све одједном.</string>
+    <string name="how_switch_title">Промена приказа</string>
+    <string name="how_switch_text">Додирни наслов при врху екрана да изабереш приказ коцкица или да се вратиш на „Све коцкице”.</string>
+    <string name="how_focus_title">Држи за избор</string>
+    <string name="how_focus_text">Држи притиснуту коцкицу у приказу „Све коцкице” да отвориш њен посебан приказ.</string>
+    <string name="how_more_title">Више коцкица</string>
+    <string name="how_more_text">Додирни „Више коцкица” да додаш коцкицу, а затим дугмадима + и − одреди колико их је. Уласком у „Више коцкица” или „Измени” бришу се резултати: припремаш ново бацање. Додирни област коцкица да бациш и вратиш се на једноставан приказ.</string>
+    <string name="how_total_title">Држи за збир</string>
+    <string name="how_total_text">Након бацања више коцкица држи притиснуту област коцкица да видиш збир. Додирни било где или „Додирни за повратак” за повратак на коцкице.</string>
+    <string name="how_combine_title">Сабери бацања</string>
+    <string name="how_combine_text">Комбинуј различите коцкице и њихове резултате функцијом „Сабери бацања”.</string>
+    <string name="how_custom_title">Сопствено бацање</string>
+    <string name="how_custom_text">Користи „Своја” да бациш број из изабраног опсега.</string>
+    <string name="how_coin_title">Новчић</string>
+    <string name="how_coin_text">Новчић је коцкица са две стране, 1 и 2. У Подешавањима их можеш приказати као Глава и Писмо или као бројеве. Са више новчића држи притиснуто да видиш збир.</string>
 </resources>

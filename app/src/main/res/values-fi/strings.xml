@@ -69,4 +69,37 @@
     <string name="privacy_data">Asetukset tallennetaan vain tähän puhelimeen, ja ne poistetaan, kun poistat sovelluksen. Mitään ei kerätä, lähetetä eikä jaeta kolmansille osapuolille. Heittoja ei tallenneta.</string>
     <string name="about_legal">Oikeudelliset tiedot</string>
     <string name="legal_notes">%1$s on itsenäinen sovellus. Se ei sisällä kolmansien osapuolten tavaramerkkejä.</string>
+    <string name="select_view">Valitse näkymä</string>
+    <string name="all_dice">Kaikki nopat</string>
+    <string name="more_dice">Lisää noppia</string>
+    <string name="add_die">Lisää noppa</string>
+    <string name="remove_die">Poista noppa</string>
+    <string name="dice_edit">%1$s · Muokkaa</string>
+    <string name="custom_range">Väli 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ei heitetty</string>
+    <string name="roll_all_dice">Heitä %1$s</string>
+    <string name="hold_to_focus">Avaa oma näkymä</string>
+    <string name="hold_to_see_total">Näytä summa</string>
+    <string name="total_title">Summa</string>
+    <string name="tap_to_return">Palaa napauttamalla</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Käyttöohje</string>
+    <string name="how_gestures_heading">Eleet</string>
+    <string name="how_works_heading">Näin se toimii</string>
+    <string name="how_tap_title">Heitä napauttamalla</string>
+    <string name="how_tap_text">Heitä noppaa napauttamalla sitä. Omassa näkymässä napauta noppa-aluetta, niin kaikki nopat heitetään kerralla.</string>
+    <string name="how_switch_title">Vaihda näkymää</string>
+    <string name="how_switch_text">Napauta ylhäällä olevaa otsikkoa valitaksesi nopannäkymän tai palataksesi kohtaan ”Kaikki nopat”.</string>
+    <string name="how_focus_title">Kohdista pitämällä painettuna</string>
+    <string name="how_focus_text">Paina nopan päällä pitkään kohdassa ”Kaikki nopat” avataksesi sen oman näkymän.</string>
+    <string name="how_more_title">Lisää noppia</string>
+    <string name="how_more_text">Lisää noppa napauttamalla ”Lisää noppia” ja säädä määrää painikkeilla + ja −. ”Lisää noppia” tai ”Muokkaa” tyhjentää tulokset: valmistelet uutta heittoa. Heitä ja palaa yksinkertaiseen näkymään napauttamalla noppa-aluetta.</string>
+    <string name="how_total_title">Näytä summa pitämällä painettuna</string>
+    <string name="how_total_text">Kun olet heittänyt useita noppia, näet summan pitämällä noppa-aluetta painettuna. Palaa noppiin napauttamalla mitä tahansa kohtaa tai ”Palaa napauttamalla”.</string>
+    <string name="how_combine_title">Laske heitot yhteen</string>
+    <string name="how_combine_text">Yhdistä eri nopat ja niiden tulokset toiminnolla ”Laske heitot yhteen”.</string>
+    <string name="how_custom_title">Oma heitto</string>
+    <string name="how_custom_text">Heitä ”Oma”-nopalla luku valitsemaltasi väliltä.</string>
+    <string name="how_coin_title">Kolikko</string>
+    <string name="how_coin_text">Kolikko on kaksipuolinen noppa, jonka puolet ovat 1 ja 2. Asetuksissa voit näyttää ne muodossa Kruuna ja Klaava tai numeroina. Useilla kolikoilla näet summan pitämällä painettuna.</string>
 </resources>

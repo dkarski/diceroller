@@ -69,4 +69,37 @@
     <string name="privacy_data">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ ಮತ್ತು ಆ್ಯಪ್ ತೆಗೆದಾಗ ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ಯಾವುದನ್ನೂ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ, ಕಳುಹಿಸುವುದಿಲ್ಲ ಅಥವಾ ಬೇರೆಯವರೊಂದಿಗೆ ಹಂಚುವುದಿಲ್ಲ. ಎಸೆತಗಳನ್ನು ಉಳಿಸಲಾಗುವುದಿಲ್ಲ.</string>
     <string name="about_legal">ಕಾನೂನು ಮಾಹಿತಿ</string>
     <string name="legal_notes">%1$s ಒಂದು ಸ್ವತಂತ್ರ ಆ್ಯಪ್. ಇದು ಮೂರನೇ ಪಕ್ಷದ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳನ್ನು ಹೊಂದಿಲ್ಲ.</string>
+    <string name="select_view">ನೋಟ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="all_dice">ಎಲ್ಲಾ ದಾಳಗಳು</string>
+    <string name="more_dice">ಇನ್ನಷ್ಟು ದಾಳಗಳು</string>
+    <string name="add_die">ದಾಳ ಸೇರಿಸಿ</string>
+    <string name="remove_die">ದಾಳ ತೆಗೆಯಿರಿ</string>
+    <string name="dice_edit">%1$s · ಸಂಪಾದಿಸಿ</string>
+    <string name="custom_range">ವ್ಯಾಪ್ತಿ 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ಎಸೆಯಿಲ್ಲ</string>
+    <string name="roll_all_dice">%1$s ಎಸೆಯಿರಿ</string>
+    <string name="hold_to_focus">ಪ್ರತ್ಯೇಕ ನೋಟ ತೆರೆಯಿರಿ</string>
+    <string name="hold_to_see_total">ಒಟ್ಟು ತೋರಿಸಿ</string>
+    <string name="total_title">ಒಟ್ಟು</string>
+    <string name="tap_to_return">ಹಿಂತಿರುಗಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ಬಳಸುವ ವಿಧಾನ</string>
+    <string name="how_gestures_heading">ಸನ್ನೆಗಳು</string>
+    <string name="how_works_heading">ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ</string>
+    <string name="how_tap_title">ಎಸೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="how_tap_text">ದಾಳವನ್ನು ಎಸೆಯಲು ಅದರ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ. ಪ್ರತ್ಯೇಕ ನೋಟದಲ್ಲಿ ದಾಳಗಳ ಪ್ರದೇಶವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿದರೆ ಎಲ್ಲವೂ ಒಮ್ಮೆಲೇ ಎಸೆಯಲ್ಪಡುತ್ತವೆ.</string>
+    <string name="how_switch_title">ನೋಟ ಬದಲಿಸಿ</string>
+    <string name="how_switch_text">ದಾಳಗಳ ನೋಟ ಆಯ್ಕೆಮಾಡಲು ಅಥವಾ «ಎಲ್ಲಾ ದಾಳಗಳು» ಗೆ ಹಿಂತಿರುಗಲು ಪರದೆಯ ಮೇಲ್ಭಾಗದ ಶೀರ್ಷಿಕೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="how_focus_title">ಆಯ್ಕೆಗೆ ಒತ್ತಿ ಹಿಡಿಯಿರಿ</string>
+    <string name="how_focus_text">«ಎಲ್ಲಾ ದಾಳಗಳು» ನಲ್ಲಿ ದಾಳವನ್ನು ಒತ್ತಿ ಹಿಡಿದರೆ ಅದರ ಪ್ರತ್ಯೇಕ ನೋಟ ತೆರೆಯುತ್ತದೆ.</string>
+    <string name="how_more_title">ಇನ್ನಷ್ಟು ದಾಳಗಳು</string>
+    <string name="how_more_text">ದಾಳ ಸೇರಿಸಲು «ಇನ್ನಷ್ಟು ದಾಳಗಳು» ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ + ಮತ್ತು − ಬಳಸಿ ಸಂಖ್ಯೆ ಹೊಂದಿಸಿ. «ಇನ್ನಷ್ಟು ದಾಳಗಳು» ಅಥವಾ «ಸಂಪಾದಿಸಿ» ತೆರೆದಾಗ ಫಲಿತಾಂಶಗಳು ಅಳಿಸಲ್ಪಡುತ್ತವೆ: ನೀವು ಹೊಸ ಎಸೆತಕ್ಕೆ ಸಿದ್ಧರಾಗುತ್ತಿದ್ದೀರಿ. ಎಸೆಯಲು ಮತ್ತು ಸರಳ ನೋಟಕ್ಕೆ ಮರಳಲು ದಾಳಗಳ ಪ್ರದೇಶವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="how_total_title">ಒಟ್ಟು ನೋಡಲು ಒತ್ತಿ ಹಿಡಿಯಿರಿ</string>
+    <string name="how_total_text">ಹಲವು ದಾಳಗಳನ್ನು ಎಸೆದ ನಂತರ ಒಟ್ಟು ನೋಡಲು ದಾಳಗಳ ಪ್ರದೇಶವನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ. ನಿಮ್ಮ ದಾಳಗಳಿಗೆ ಹಿಂತಿರುಗಲು ಎಲ್ಲಿಯಾದರೂ ಅಥವಾ «ಹಿಂತಿರುಗಲು ಟ್ಯಾಪ್ ಮಾಡಿ» ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="how_combine_title">ಎಸೆತಗಳನ್ನು ಕೂಡಿಸಿ</string>
+    <string name="how_combine_text">«ಎಸೆತಗಳನ್ನು ಕೂಡಿಸಿ» ಸೌಲಭ್ಯದಿಂದ ವಿಭಿನ್ನ ದಾಳಗಳನ್ನು ಮತ್ತು ಅವುಗಳ ಫಲಿತಾಂಶಗಳನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="how_custom_title">ನನ್ನದೇ ಎಸೆತ</string>
+    <string name="how_custom_text">ನೀವು ಆಯ್ಕೆಮಾಡಿದ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಸಂಖ್ಯೆ ಎಸೆಯಲು «ಸ್ವಂತ» ಬಳಸಿ.</string>
+    <string name="how_coin_title">ನಾಣ್ಯ</string>
+    <string name="how_coin_text">ನಾಣ್ಯವು ಎರಡು ಬದಿಗಳ ದಾಳ: 1 ಮತ್ತು 2. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅವನ್ನು «ತಲೆ» ಮತ್ತು «ಪುಚ್ಚ» ಆಗಿ ಅಥವಾ ಸಂಖ್ಯೆಗಳಾಗಿ ತೋರಿಸಬಹುದು. ಹಲವು ನಾಣ್ಯಗಳಿದ್ದರೆ ಒಟ್ಟು ನೋಡಲು ಒತ್ತಿ ಹಿಡಿಯಿರಿ.</string>
 </resources>

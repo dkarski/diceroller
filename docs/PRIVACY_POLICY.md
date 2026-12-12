@@ -1,6 +1,6 @@
 # DiceRoller - Privacy Policy
 
-Effective date: 22 November 2026
+Effective date: 10 December 2026
 
 DiceRoller is a dice app for Mudita Kompakt, made by Daniel Karski (contact: daniel.karski5q@gmail.com).
 
@@ -8,7 +8,7 @@ DiceRoller is a dice app for Mudita Kompakt, made by Daniel Karski (contact: dan
 DiceRoller does not collect, send or share any personal data.
 
 ## What the app stores
-Your settings (language, vibration, keep screen on, dark theme and coin as numbers) are stored only on your phone.
+Your settings (language, vibration, keep screen on, dark theme, coin as numbers, and the last dice view with its number of dice) are stored only on your phone.
 Rolls and combined sets are not saved. Settings are deleted when you uninstall the app. They are not included in
 phone backups.
 

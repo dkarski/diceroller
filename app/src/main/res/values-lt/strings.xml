@@ -71,4 +71,37 @@
     <string name="privacy_data">Nustatymai saugomi tik šiame telefone ir ištrinami pašalinus programėlę. Niekas nerenkama, nesiunčiama ir nebendrinama su trečiosiomis šalimis. Metimai neišsaugomi.</string>
     <string name="about_legal">Teisinė informacija</string>
     <string name="legal_notes">%1$s yra nepriklausoma programėlė. Joje nėra trečiųjų šalių prekių ženklų.</string>
+    <string name="select_view">Pasirinkti rodinį</string>
+    <string name="all_dice">Visi kauliukai</string>
+    <string name="more_dice">Daugiau kauliukų</string>
+    <string name="add_die">Pridėti kauliuką</string>
+    <string name="remove_die">Pašalinti kauliuką</string>
+    <string name="dice_edit">%1$s · Redaguoti</string>
+    <string name="custom_range">Intervalas 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nemesta</string>
+    <string name="roll_all_dice">Mesti %1$s</string>
+    <string name="hold_to_focus">Atidaryti atskirą rodinį</string>
+    <string name="hold_to_see_total">Rodyti sumą</string>
+    <string name="total_title">Suma</string>
+    <string name="tap_to_return">Palieskite, kad grįžtumėte</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Kaip naudotis</string>
+    <string name="how_gestures_heading">Gestai</string>
+    <string name="how_works_heading">Kaip tai veikia</string>
+    <string name="how_tap_title">Palieskite, kad mestumėte</string>
+    <string name="how_tap_text">Palieskite kauliuką, kad jį mestumėte. Atskirame rodinyje palietę kauliukų sritį, metate visus kauliukus iš karto.</string>
+    <string name="how_switch_title">Rodinio keitimas</string>
+    <string name="how_switch_text">Palieskite pavadinimą ekrano viršuje, kad pasirinktumėte kauliukų rodinį arba grįžtumėte į „Visi kauliukai“.</string>
+    <string name="how_focus_title">Palaikykite, kad pasirinktumėte</string>
+    <string name="how_focus_text">Palaikykite kauliuką rodinyje „Visi kauliukai“, kad atidarytumėte jo atskirą rodinį.</string>
+    <string name="how_more_title">Daugiau kauliukų</string>
+    <string name="how_more_text">Palieskite „Daugiau kauliukų“, kad pridėtumėte kauliuką, ir mygtukais + bei − nustatykite jų skaičių. Atidarius „Daugiau kauliukų“ ar „Redaguoti“ rezultatai išvalomi: ruošiate naują metimą. Palieskite kauliukų sritį, kad mestumėte ir grįžtumėte į paprastą rodinį.</string>
+    <string name="how_total_title">Palaikykite sumai pamatyti</string>
+    <string name="how_total_text">Metę kelis kauliukus, palaikykite kauliukų sritį, kad pamatytumėte sumą. Palieskite bet kur arba „Palieskite, kad grįžtumėte“, kad grįžtumėte prie kauliukų.</string>
+    <string name="how_combine_title">Sudėti metimus</string>
+    <string name="how_combine_text">Funkcija „Sudėti metimus“ sujungia skirtingus kauliukus ir jų rezultatus.</string>
+    <string name="how_custom_title">Savas metimas</string>
+    <string name="how_custom_text">Naudokite „Savas“, kad mestumėte skaičių pasirinktame intervale.</string>
+    <string name="how_coin_title">Moneta</string>
+    <string name="how_coin_text">Moneta yra kauliukas su dviem pusėmis, 1 ir 2. Nustatymuose galite rodyti jas kaip Herbas ir Skaičius arba skaičiais. Su keliomis monetomis palaikykite, kad pamatytumėte sumą.</string>
 </resources>

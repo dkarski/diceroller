@@ -68,4 +68,37 @@
     <string name="privacy_data">设置仅保存在这部手机上，卸载应用时会一并删除。不会收集、发送或与第三方共享任何内容。掷骰结果不会保存。</string>
     <string name="about_legal">法律声明</string>
     <string name="legal_notes">%1$s 是一款独立应用，不包含任何第三方商标。</string>
+    <string name="select_view">选择视图</string>
+    <string name="all_dice">全部骰子</string>
+    <string name="more_dice">更多骰子</string>
+    <string name="add_die">添加骰子</string>
+    <string name="remove_die">移除骰子</string>
+    <string name="dice_edit">%1$s · 编辑</string>
+    <string name="custom_range">范围 1–%1$d</string>
+    <string name="die_not_rolled">%1$s，未掷</string>
+    <string name="roll_all_dice">掷 %1$s</string>
+    <string name="hold_to_focus">打开专属视图</string>
+    <string name="hold_to_see_total">显示总计</string>
+    <string name="total_title">总计</string>
+    <string name="tap_to_return">点按返回</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">使用方法</string>
+    <string name="how_gestures_heading">手势</string>
+    <string name="how_works_heading">工作原理</string>
+    <string name="how_tap_title">点按掷骰</string>
+    <string name="how_tap_text">点按骰子即可掷出。在专属视图中，点按骰子区域可一次掷出全部骰子。</string>
+    <string name="how_switch_title">切换视图</string>
+    <string name="how_switch_text">点按屏幕顶部的标题，可选择专属骰子视图或返回“全部骰子”。</string>
+    <string name="how_focus_title">长按以聚焦</string>
+    <string name="how_focus_text">在“全部骰子”中长按某个骰子，可打开它的专属视图。</string>
+    <string name="how_more_title">更多骰子</string>
+    <string name="how_more_text">点按“更多骰子”添加骰子，再用 + 和 − 设置数量。进入“更多骰子”或“编辑”会清除结果：你正在准备新的一轮掷骰。点按骰子区域即可掷骰并回到简洁视图。</string>
+    <string name="how_total_title">长按查看总计</string>
+    <string name="how_total_text">掷出多个骰子后，长按骰子区域即可查看总计。点按任意位置或“点按返回”可回到骰子。</string>
+    <string name="how_combine_title">合计点数</string>
+    <string name="how_combine_text">使用“合计点数”功能，可将不同的骰子及其结果合并计算。</string>
+    <string name="how_custom_title">自定义掷骰</string>
+    <string name="how_custom_text">使用“自定义”可在你选定的范围内掷出一个数字。</string>
+    <string name="how_coin_title">硬币</string>
+    <string name="how_coin_text">硬币是只有两面的骰子，点数为 1 和 2。你可以在设置中将它们显示为“正面”和“反面”或数字。有多枚硬币时，长按可查看总计。</string>
 </resources>

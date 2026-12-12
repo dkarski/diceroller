@@ -69,4 +69,37 @@
     <string name="privacy_data">सेटिङहरू यही फोनमा मात्र सुरक्षित हुन्छन् र एप हटाउँदा मेटिन्छन्। केही पनि सङ्कलन, पठाइँदैन वा अरूसँग साझा गरिँदैन। फ्याँकहरू सेभ हुँदैनन्।</string>
     <string name="about_legal">कानुनी जानकारी</string>
     <string name="legal_notes">%1$s एउटा स्वतन्त्र एप हो। यसमा तेस्रो पक्षका ट्रेडमार्कहरू छैनन्।</string>
+    <string name="select_view">दृश्य छान्नुहोस्</string>
+    <string name="all_dice">सबै पासा</string>
+    <string name="more_dice">थप पासा</string>
+    <string name="add_die">पासा थप्नुहोस्</string>
+    <string name="remove_die">पासा हटाउनुहोस्</string>
+    <string name="dice_edit">%1$s · सम्पादन गर्नुहोस्</string>
+    <string name="custom_range">दायरा 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, फ्याँकिएको छैन</string>
+    <string name="roll_all_dice">%1$s फ्याँक्नुहोस्</string>
+    <string name="hold_to_focus">छुट्टै दृश्य खोल्नुहोस्</string>
+    <string name="hold_to_see_total">जोड देखाउनुहोस्</string>
+    <string name="total_title">जोड</string>
+    <string name="tap_to_return">फर्कन ट्याप गर्नुहोस्</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">प्रयोग कसरी गर्ने</string>
+    <string name="how_gestures_heading">इसाराहरू</string>
+    <string name="how_works_heading">यो कसरी काम गर्छ</string>
+    <string name="how_tap_title">फ्याँक्न ट्याप गर्नुहोस्</string>
+    <string name="how_tap_text">पासा फ्याँक्न त्यसमा ट्याप गर्नुहोस्। छुट्टै दृश्यमा पासाको क्षेत्रमा ट्याप गर्दा सबै पासा एकैपटक फ्याँकिन्छन्।</string>
+    <string name="how_switch_title">दृश्य बदल्नुहोस्</string>
+    <string name="how_switch_text">पासाको दृश्य छान्न वा «सबै पासा» मा फर्कन स्क्रिनको माथिको शीर्षकमा ट्याप गर्नुहोस्।</string>
+    <string name="how_focus_title">छान्न थिचिराख्नुहोस्</string>
+    <string name="how_focus_text">«सबै पासा» मा कुनै पासा थिचिराख्नुहोस्, त्यसको छुट्टै दृश्य खुल्छ।</string>
+    <string name="how_more_title">थप पासा</string>
+    <string name="how_more_text">पासा थप्न «थप पासा» ट्याप गर्नुहोस्, त्यसपछि + र − ले संख्या मिलाउनुहोस्। «थप पासा» वा «सम्पादन गर्नुहोस्» खोल्दा नतिजा मेटिन्छ: तपाईं नयाँ फ्याँकाइ तयार गर्दै हुनुहुन्छ। फ्याँक्न र सरल दृश्यमा फर्कन पासाको क्षेत्रमा ट्याप गर्नुहोस्।</string>
+    <string name="how_total_title">जोड हेर्न थिचिराख्नुहोस्</string>
+    <string name="how_total_text">धेरै पासा फ्याँकेपछि जोड हेर्न पासाको क्षेत्र थिचिराख्नुहोस्। आफ्ना पासामा फर्कन जहीँ पनि वा «फर्कन ट्याप गर्नुहोस्» ट्याप गर्नुहोस्।</string>
+    <string name="how_combine_title">फ्याँकहरू जोड्नुहोस्</string>
+    <string name="how_combine_text">«फ्याँकहरू जोड्नुहोस्» सुविधाले फरक-फरक पासा र तिनका नतिजा जोड्नुहोस्।</string>
+    <string name="how_custom_title">आफ्नै फ्याँकाइ</string>
+    <string name="how_custom_text">तपाईंले छानेको दायराभित्र संख्या फ्याँक्न «आफ्नै» प्रयोग गर्नुहोस्।</string>
+    <string name="how_coin_title">सिक्का</string>
+    <string name="how_coin_text">सिक्का दुई पाटा भएको पासा हो: 1 र 2। सेटिङमा तिनलाई «टाउको» र «पुच्छर» वा संख्याका रूपमा देखाउन सकिन्छ। धेरै सिक्का हुँदा जोड हेर्न थिचिराख्नुहोस्।</string>
 </resources>

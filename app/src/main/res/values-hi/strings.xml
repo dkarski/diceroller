@@ -69,4 +69,37 @@
     <string name="privacy_data">सेटिंग्स सिर्फ़ इसी फ़ोन में सहेजी जाती हैं और ऐप हटाने पर मिट जाती हैं। कुछ भी इकट्ठा, भेजा या किसी और से साझा नहीं किया जाता। रोल सहेजे नहीं जाते।</string>
     <string name="about_legal">कानूनी जानकारी</string>
     <string name="legal_notes">%1$s एक स्वतंत्र ऐप है। इसमें किसी तीसरे पक्ष के ट्रेडमार्क नहीं हैं।</string>
+    <string name="select_view">दृश्य चुनें</string>
+    <string name="all_dice">सभी पासे</string>
+    <string name="more_dice">और पासे</string>
+    <string name="add_die">पासा जोड़ें</string>
+    <string name="remove_die">पासा हटाएं</string>
+    <string name="dice_edit">%1$s · संपादित करें</string>
+    <string name="custom_range">सीमा 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, फेंका नहीं गया</string>
+    <string name="roll_all_dice">%1$s रोल करें</string>
+    <string name="hold_to_focus">अलग दृश्य खोलें</string>
+    <string name="hold_to_see_total">कुल दिखाएं</string>
+    <string name="total_title">कुल</string>
+    <string name="tap_to_return">लौटने के लिए टैप करें</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">उपयोग कैसे करें</string>
+    <string name="how_gestures_heading">जेस्चर</string>
+    <string name="how_works_heading">यह कैसे काम करता है</string>
+    <string name="how_tap_title">फेंकने के लिए टैप करें</string>
+    <string name="how_tap_text">पासा फेंकने के लिए उस पर टैप करें। अलग दृश्य में पासों के क्षेत्र पर टैप करने से सभी पासे एक साथ फेंके जाते हैं।</string>
+    <string name="how_switch_title">दृश्य बदलें</string>
+    <string name="how_switch_text">पासों का दृश्य चुनने या «सभी पासे» पर लौटने के लिए स्क्रीन के ऊपर शीर्षक पर टैप करें।</string>
+    <string name="how_focus_title">चुनने के लिए दबाए रखें</string>
+    <string name="how_focus_text">«सभी पासे» में किसी पासे को दबाए रखें, उसका अलग दृश्य खुल जाएगा।</string>
+    <string name="how_more_title">और पासे</string>
+    <string name="how_more_text">पासा जोड़ने के लिए «और पासे» पर टैप करें, फिर + और − से संख्या तय करें। «और पासे» या «संपादित करें» में जाने पर नतीजे मिट जाते हैं: आप नया रोल तैयार कर रहे हैं। फेंकने और सरल दृश्य पर लौटने के लिए पासों के क्षेत्र पर टैप करें।</string>
+    <string name="how_total_title">कुल देखने के लिए दबाए रखें</string>
+    <string name="how_total_text">कई पासे फेंकने के बाद कुल देखने के लिए पासों के क्षेत्र को दबाए रखें। अपने पासों पर लौटने के लिए कहीं भी या «लौटने के लिए टैप करें» पर टैप करें।</string>
+    <string name="how_combine_title">रोल जोड़ें</string>
+    <string name="how_combine_text">«रोल जोड़ें» सुविधा से अलग-अलग पासों और उनके नतीजों को जोड़ें।</string>
+    <string name="how_custom_title">अपना रोल</string>
+    <string name="how_custom_text">अपनी चुनी सीमा में कोई संख्या पाने के लिए «अपना» का उपयोग करें।</string>
+    <string name="how_coin_title">सिक्का</string>
+    <string name="how_coin_text">सिक्का दो पहलुओं वाला पासा है: 1 और 2। सेटिंग्स में आप इन्हें «चित» और «पट» या संख्याओं के रूप में दिखा सकते हैं। कई सिक्कों के साथ कुल देखने के लिए दबाए रखें।</string>
 </resources>

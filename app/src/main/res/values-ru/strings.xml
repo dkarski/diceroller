@@ -71,4 +71,37 @@
     <string name="privacy_data">Настройки хранятся только на этом телефоне и удаляются вместе с приложением. Ничего не собирается, не отправляется и не передаётся третьим лицам. Броски не сохраняются.</string>
     <string name="about_legal">Правовая информация</string>
     <string name="legal_notes">%1$s — независимое приложение. Оно не содержит товарных знаков третьих лиц.</string>
+    <string name="select_view">Выбрать вид</string>
+    <string name="all_dice">Все кубики</string>
+    <string name="more_dice">Больше кубиков</string>
+    <string name="add_die">Добавить кубик</string>
+    <string name="remove_die">Убрать кубик</string>
+    <string name="dice_edit">%1$s · Изменить</string>
+    <string name="custom_range">Диапазон 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, не брошен</string>
+    <string name="roll_all_dice">Бросить %1$s</string>
+    <string name="hold_to_focus">Открыть отдельный вид</string>
+    <string name="hold_to_see_total">Показать сумму</string>
+    <string name="total_title">Сумма</string>
+    <string name="tap_to_return">Нажмите, чтобы вернуться</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Как пользоваться</string>
+    <string name="how_gestures_heading">Жесты</string>
+    <string name="how_works_heading">Как это работает</string>
+    <string name="how_tap_title">Нажмите, чтобы бросить</string>
+    <string name="how_tap_text">Нажмите на кубик, чтобы бросить его. В отдельном виде нажмите на область кубиков, чтобы бросить все сразу.</string>
+    <string name="how_switch_title">Смена вида</string>
+    <string name="how_switch_text">Нажмите на название вверху экрана, чтобы выбрать вид кубиков или вернуться к «Все кубики».</string>
+    <string name="how_focus_title">Удерживайте для выбора</string>
+    <string name="how_focus_text">Нажмите и удерживайте кубик в «Все кубики», чтобы открыть его отдельный вид.</string>
+    <string name="how_more_title">Больше кубиков</string>
+    <string name="how_more_text">Нажмите «Больше кубиков», чтобы добавить кубик, и задайте их число кнопками + и −. При входе в «Больше кубиков» или «Изменить» результаты стираются: вы готовите новый бросок. Нажмите на область кубиков, чтобы бросить и вернуться к простому виду.</string>
+    <string name="how_total_title">Удерживайте для суммы</string>
+    <string name="how_total_text">После броска нескольких кубиков удерживайте область кубиков, чтобы увидеть сумму. Нажмите в любом месте или «Нажмите, чтобы вернуться», чтобы вернуться к кубикам.</string>
+    <string name="how_combine_title">Суммировать броски</string>
+    <string name="how_combine_text">Объединяйте разные кубики и их результаты с помощью функции «Суммировать броски».</string>
+    <string name="how_custom_title">Свой бросок</string>
+    <string name="how_custom_text">Используйте «Свой», чтобы бросить число из выбранного диапазона.</string>
+    <string name="how_coin_title">Монета</string>
+    <string name="how_coin_text">Монета — это кубик с двумя сторонами, 1 и 2. В настройках их можно показывать как «Орёл» и «Решка» или как числа. Если монет несколько, удерживайте, чтобы увидеть сумму.</string>
 </resources>

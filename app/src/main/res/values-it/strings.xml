@@ -70,4 +70,37 @@
     <string name="privacy_data">Le impostazioni sono salvate solo su questo telefono e vengono eliminate quando disinstalli l\'app. Nulla viene raccolto, inviato o condiviso con terzi. I lanci non vengono salvati.</string>
     <string name="about_legal">Note legali</string>
     <string name="legal_notes">%1$s è un\'app indipendente. Non contiene marchi di terzi.</string>
+    <string name="select_view">Scegli la vista</string>
+    <string name="all_dice">Tutti i dadi</string>
+    <string name="more_dice">Più dadi</string>
+    <string name="add_die">Aggiungi un dado</string>
+    <string name="remove_die">Rimuovi un dado</string>
+    <string name="dice_edit">%1$s · Modifica</string>
+    <string name="custom_range">Intervallo 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, non lanciato</string>
+    <string name="roll_all_dice">Lancia %1$s</string>
+    <string name="hold_to_focus">Apri la vista dedicata</string>
+    <string name="hold_to_see_total">Mostra il totale</string>
+    <string name="total_title">Totale</string>
+    <string name="tap_to_return">Tocca per tornare</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Come si usa</string>
+    <string name="how_gestures_heading">Gesti</string>
+    <string name="how_works_heading">Come funziona</string>
+    <string name="how_tap_title">Tocca per lanciare</string>
+    <string name="how_tap_text">Tocca un dado per lanciarlo. In una vista dedicata, tocca l’area dei dadi per lanciarli tutti insieme.</string>
+    <string name="how_switch_title">Cambia vista</string>
+    <string name="how_switch_text">Tocca il titolo in alto per scegliere una vista dedicata o tornare a «Tutti i dadi».</string>
+    <string name="how_focus_title">Tieni premuto per mettere a fuoco</string>
+    <string name="how_focus_text">Tieni premuto un dado in «Tutti i dadi» per aprire la sua vista dedicata.</string>
+    <string name="how_more_title">Più dadi</string>
+    <string name="how_more_text">Tocca «Più dadi» per aggiungere un dado, poi usa + e − per scegliere quanti. Aprire «Più dadi» o «Modifica» cancella i risultati: stai preparando un nuovo lancio. Tocca l’area dei dadi per lanciare e tornare alla vista semplice.</string>
+    <string name="how_total_title">Tieni premuto per il totale</string>
+    <string name="how_total_text">Dopo aver lanciato più dadi, tieni premuta l’area dei dadi per vedere il totale. Tocca ovunque o «Tocca per tornare» per tornare ai tuoi dadi.</string>
+    <string name="how_combine_title">Somma i lanci</string>
+    <string name="how_combine_text">Combina dadi diversi e i loro risultati con la funzione «Somma i lanci».</string>
+    <string name="how_custom_title">Lancio personale</string>
+    <string name="how_custom_text">Usa «Personale» per ottenere un numero nell’intervallo che scegli.</string>
+    <string name="how_coin_title">Moneta</string>
+    <string name="how_coin_text">Una moneta è un dado a due facce, 1 e 2. Nelle Impostazioni puoi mostrarle come Testa e Croce o come numeri. Con più monete, tieni premuto per vedere il totale.</string>
 </resources>

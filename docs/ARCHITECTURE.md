@@ -13,7 +13,13 @@ older combined entries retain their original ranges. The icon edits and the sepa
 Leaving Home hides the latest result while retaining a combined set. Reroll repeats the existing specifications;
 Done or system Back ends the set. Coin contributes 1 for Heads or 2 for Tails, regardless of its display preference.
 
-`SettingsStore` saves language, vibration, theme, keep-screen-on and coin presentation. Roll session state uses
+`data/DedicatedDice.kt` is the pure Kotlin state of one dedicated view: dice of one kind with nullable results and the
+modes Single, Configuring and Playing. Transitions follow doc-1 7.8, an action that does not apply returns the same state.
+`ui/App.kt` keeps it (null = All dice) in saved state with `DedicatedDiceSaver`; `HomeFrame.kt` is the shared header with
+the view selector, work area and bottom bar of `DiceScreen` and `DedicatedDiceScreen`; `TapOrHold.kt` separates tap from
+hold. System Back leaves a dedicated view for All dice.
+
+`SettingsStore` saves language, vibration, theme, keep-screen-on and coin presentation and the last dedicated view with its dice count. Roll session state uses
 Compose saved state, not persistent preferences: navigation and Activity recreation can restore it, while a fresh
 launch after force-stop starts empty. Android task restoration after process reclamation may restore view state.
 

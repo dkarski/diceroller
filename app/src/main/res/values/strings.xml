@@ -66,6 +66,40 @@
     <string name="save_custom">Save</string>
     <string name="total_description">Total: %1$d</string>
     <string name="result_description">%1$s result: %2$s</string>
+    <!-- TASK-7: dedicated dice views, More dice, gestures and the guide. English first; other languages are a separate step. -->
+    <string name="select_view">Select view</string>
+    <string name="all_dice">All dice</string>
+    <string name="more_dice">More dice</string>
+    <string name="dice_edit">%1$s · Edit</string>
+    <string name="add_die">Add a die</string>
+    <string name="remove_die">Remove a die</string>
+    <string name="roll_all_dice">Roll %1$s</string>
+    <string name="die_not_rolled">%1$s, not rolled</string>
+    <string name="custom_range">Range 1–%1$d</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Tap to return</string>
+    <string name="hold_to_focus">Open dedicated view</string>
+    <string name="hold_to_see_total">Show total</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">How to use</string>
+    <string name="how_tap_title">Tap to roll</string>
+    <string name="how_tap_text">Tap a die to roll it. In a dedicated view, tap the dice area to roll all dice at once.</string>
+    <string name="how_switch_title">Switch views</string>
+    <string name="how_switch_text">Tap the title at the top of the screen to choose a dedicated dice view or return to All dice.</string>
+    <string name="how_focus_title">Hold to focus</string>
+    <string name="how_focus_text">Press and hold a die in All dice to open its dedicated view.</string>
+    <string name="how_more_title">More dice</string>
+    <string name="how_more_text">Tap More dice to add another die, then use + and − to set how many. Entering More dice or Edit clears the results: you are preparing a new roll. Tap the dice area to roll and return to the simplified view.</string>
+    <string name="how_total_title">Hold to see total</string>
+    <string name="how_total_text">Press and hold the dice area after rolling several dice to see their total. Tap anywhere or Tap to return to go back to your dice.</string>
+    <string name="how_combine_title">Combine rolls</string>
+    <string name="how_combine_text">Combine different dice and their results using the Combine rolls feature.</string>
+    <string name="how_gestures_heading">Gestures</string>
+    <string name="how_works_heading">How it works</string>
+    <string name="how_coin_title">Coin</string>
+    <string name="how_coin_text">A coin is a die with two sides, 1 and 2. Settings lets you show them as Heads and Tails or as numbers. With several coins, hold to see their total.</string>
+    <string name="how_custom_title">Custom roll</string>
+    <string name="how_custom_text">Use Custom to roll a number within your chosen range.</string>
     <!-- Legal texts from the starter; privacy_data adds that rolls are not saved. -->
     <string name="privacy_data_title">Your data</string>
     <string name="privacy_data">Your settings are stored only on this phone and are deleted when you uninstall the app. Rolls are not saved. Nothing is collected, sent anywhere or shared with third parties.</string>

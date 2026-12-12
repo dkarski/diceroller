@@ -71,4 +71,37 @@
     <string name="privacy_data">Nastavenia sú uložené iba v tomto telefóne a po odinštalovaní aplikácie sa vymažú. Nič sa nezhromažďuje, neodosiela ani nezdieľa s tretími stranami. Hody sa neukladajú.</string>
     <string name="about_legal">Právne informácie</string>
     <string name="legal_notes">%1$s je nezávislá aplikácia. Neobsahuje ochranné známky tretích strán.</string>
+    <string name="select_view">Vybrať zobrazenie</string>
+    <string name="all_dice">Všetky kocky</string>
+    <string name="more_dice">Viac kociek</string>
+    <string name="add_die">Pridať kocku</string>
+    <string name="remove_die">Odobrať kocku</string>
+    <string name="dice_edit">%1$s · Upraviť</string>
+    <string name="custom_range">Rozsah 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nehodené</string>
+    <string name="roll_all_dice">Hodiť %1$s</string>
+    <string name="hold_to_focus">Otvoriť vlastné zobrazenie</string>
+    <string name="hold_to_see_total">Zobraziť súčet</string>
+    <string name="total_title">Súčet</string>
+    <string name="tap_to_return">Ťuknutím sa vrátite</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Ako používať</string>
+    <string name="how_gestures_heading">Gestá</string>
+    <string name="how_works_heading">Ako to funguje</string>
+    <string name="how_tap_title">Ťuknutím hodíte</string>
+    <string name="how_tap_text">Ťuknutím na kocku s ňou hodíte. Vo vlastnom zobrazení ťuknutím na oblasť kociek hodíte všetkými naraz.</string>
+    <string name="how_switch_title">Prepnutie zobrazenia</string>
+    <string name="how_switch_text">Ťuknutím na názov hore vyberiete vlastné zobrazenie kociek alebo sa vrátite na „Všetky kocky“.</string>
+    <string name="how_focus_title">Podržaním vyberiete</string>
+    <string name="how_focus_text">Podržte kocku v zobrazení „Všetky kocky“ a otvorí sa jej vlastné zobrazenie.</string>
+    <string name="how_more_title">Viac kociek</string>
+    <string name="how_more_text">Ťuknutím na „Viac kociek“ pridáte kocku a tlačidlami + a − nastavíte ich počet. Vstup do „Viac kociek“ alebo „Upraviť“ vymaže výsledky: pripravujete nový hod. Ťuknutím na oblasť kociek hodíte a vrátite sa k jednoduchému zobrazeniu.</string>
+    <string name="how_total_title">Podržaním zobrazíte súčet</string>
+    <string name="how_total_text">Po hode viacerými kockami podržte oblasť kociek a uvidíte súčet. Ťuknutím kamkoľvek alebo na „Ťuknutím sa vrátite“ sa vrátite ku kockám.</string>
+    <string name="how_combine_title">Sčítať hody</string>
+    <string name="how_combine_text">Funkciou „Sčítať hody“ spojíte rôzne kocky a ich výsledky.</string>
+    <string name="how_custom_title">Vlastný hod</string>
+    <string name="how_custom_text">Pomocou „Vlastná“ hodíte číslo vo zvolenom rozsahu.</string>
+    <string name="how_coin_title">Minca</string>
+    <string name="how_coin_text">Minca je kocka s dvoma stranami, 1 a 2. V Nastaveniach ich môžete zobraziť ako Hlava a Znak alebo ako čísla. Pri viacerých minciach podržaním zobrazíte súčet.</string>
 </resources>

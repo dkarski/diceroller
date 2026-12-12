@@ -7,3 +7,8 @@ custom_dialog_title
 save_custom
 coin_label
 custom_label
+more_dice
+tap_to_return
+all_dice
+total_title
+select_view

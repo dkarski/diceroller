@@ -68,4 +68,37 @@
     <string name="privacy_data">การตั้งค่าจะเก็บไว้ในโทรศัพท์เครื่องนี้เท่านั้น และจะถูกลบเมื่อถอนการติดตั้งแอป ไม่มีการเก็บ ส่ง หรือแชร์ข้อมูลใดๆ กับบุคคลที่สาม ไม่มีการบันทึกผลการทอย</string>
     <string name="about_legal">ข้อมูลทางกฎหมาย</string>
     <string name="legal_notes">%1$s เป็นแอปอิสระ และไม่มีเครื่องหมายการค้าของบุคคลที่สาม</string>
+    <string name="select_view">เลือกมุมมอง</string>
+    <string name="all_dice">ลูกเต๋าทั้งหมด</string>
+    <string name="more_dice">ลูกเต๋าเพิ่ม</string>
+    <string name="add_die">เพิ่มลูกเต๋า</string>
+    <string name="remove_die">เอาลูกเต๋าออก</string>
+    <string name="dice_edit">%1$s · แก้ไข</string>
+    <string name="custom_range">ช่วง 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ยังไม่ได้ทอย</string>
+    <string name="roll_all_dice">ทอย %1$s</string>
+    <string name="hold_to_focus">เปิดมุมมองเฉพาะ</string>
+    <string name="hold_to_see_total">แสดงผลรวม</string>
+    <string name="total_title">ผลรวม</string>
+    <string name="tap_to_return">แตะเพื่อย้อนกลับ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">วิธีใช้</string>
+    <string name="how_gestures_heading">ท่าทาง</string>
+    <string name="how_works_heading">ทำงานอย่างไร</string>
+    <string name="how_tap_title">แตะเพื่อทอย</string>
+    <string name="how_tap_text">แตะลูกเต๋าเพื่อทอย ในมุมมองเฉพาะ แตะพื้นที่ลูกเต๋าเพื่อทอยทั้งหมดพร้อมกัน</string>
+    <string name="how_switch_title">สลับมุมมอง</string>
+    <string name="how_switch_text">แตะชื่อด้านบนของหน้าจอเพื่อเลือกมุมมองลูกเต๋าเฉพาะหรือกลับไปที่ “ลูกเต๋าทั้งหมด”</string>
+    <string name="how_focus_title">กดค้างเพื่อเลือก</string>
+    <string name="how_focus_text">กดลูกเต๋าค้างใน “ลูกเต๋าทั้งหมด” เพื่อเปิดมุมมองเฉพาะของลูกเต๋านั้น</string>
+    <string name="how_more_title">ลูกเต๋าเพิ่ม</string>
+    <string name="how_more_text">แตะ “ลูกเต๋าเพิ่ม” เพื่อเพิ่มลูกเต๋า แล้วใช้ + และ − เพื่อกำหนดจำนวน การเข้า “ลูกเต๋าเพิ่ม” หรือ “แก้ไข” จะล้างผลลัพธ์ เพราะคุณกำลังเตรียมการทอยใหม่ แตะพื้นที่ลูกเต๋าเพื่อทอยและกลับสู่มุมมองแบบง่าย</string>
+    <string name="how_total_title">กดค้างเพื่อดูผลรวม</string>
+    <string name="how_total_text">หลังทอยลูกเต๋าหลายลูก ให้กดพื้นที่ลูกเต๋าค้างเพื่อดูผลรวม แตะที่ใดก็ได้หรือ “แตะเพื่อย้อนกลับ” เพื่อกลับไปที่ลูกเต๋า</string>
+    <string name="how_combine_title">รวมผลทอย</string>
+    <string name="how_combine_text">รวมลูกเต๋าต่างชนิดและผลลัพธ์ด้วยฟีเจอร์ “รวมผลทอย”</string>
+    <string name="how_custom_title">ทอยแบบกำหนดเอง</string>
+    <string name="how_custom_text">ใช้ “กำหนดเอง” เพื่อทอยตัวเลขในช่วงที่คุณเลือก</string>
+    <string name="how_coin_title">เหรียญ</string>
+    <string name="how_coin_text">เหรียญคือลูกเต๋าสองด้าน คือ 1 และ 2 ในการตั้งค่า คุณสามารถแสดงเป็น “หัว” และ “ก้อย” หรือเป็นตัวเลขได้ เมื่อมีหลายเหรียญ ให้กดค้างเพื่อดูผลรวม</string>
 </resources>

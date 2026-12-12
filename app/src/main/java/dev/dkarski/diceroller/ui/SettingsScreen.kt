@@ -53,7 +53,7 @@ fun SettingsScreen(
     languageName: String,
     onLanguage: () -> Unit,
     onAbout: () -> Unit,
-    onTipJar: (() -> Unit)?,
+    onHowToUse: () -> Unit,
     contentPadding: PaddingValues = PaddingValues(),
     appSettings: (@Composable () -> Unit)? = null,
     bottomAction: (@Composable () -> Unit)? = null,
@@ -77,12 +77,10 @@ fun SettingsScreen(
             }
             SettingsRow(stringResource(R.string.settings_language), onClick = onLanguage, value = languageName)
             DottedDivider()
+            SettingsRow(stringResource(R.string.how_to_use), onClick = onHowToUse)
+            DottedDivider()
             SettingsRow(stringResource(R.string.settings_about), onClick = onAbout)
             DottedDivider()
-            if (onTipJar != null) {
-                SettingsRow(stringResource(R.string.about_tip_jar), onClick = onTipJar)
-                DottedDivider()
-            }
         }
         bottomAction?.invoke()
     }
@@ -150,5 +148,5 @@ fun SettingsRow(
 @Preview(widthDp = 360, heightDp = 600, showBackground = true)
 @Composable
 private fun SettingsPreview() {
-    AppTheme { SettingsScreen(true, {}, "English", {}, {}, null) }
+    AppTheme { SettingsScreen(true, {}, "English", {}, {}, {}) }
 }

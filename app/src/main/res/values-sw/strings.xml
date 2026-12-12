@@ -69,4 +69,37 @@
     <string name="privacy_data">Mipangilio huhifadhiwa kwenye simu hii pekee na hufutwa unapoondoa programu. Hakuna kinachokusanywa, kutumwa wala kushirikiwa na wengine. Mirusho haihifadhiwi.</string>
     <string name="about_legal">Maelezo ya kisheria</string>
     <string name="legal_notes">%1$s ni programu huru. Haina chapa za biashara za wengine.</string>
+    <string name="select_view">Chagua mwonekano</string>
+    <string name="all_dice">Dadu zote</string>
+    <string name="more_dice">Dadu zaidi</string>
+    <string name="add_die">Ongeza dadu</string>
+    <string name="remove_die">Ondoa dadu</string>
+    <string name="dice_edit">%1$s · Hariri</string>
+    <string name="custom_range">Masafa 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, haijarushwa</string>
+    <string name="roll_all_dice">Rusha %1$s</string>
+    <string name="hold_to_focus">Fungua mwonekano maalum</string>
+    <string name="hold_to_see_total">Onyesha jumla</string>
+    <string name="total_title">Jumla</string>
+    <string name="tap_to_return">Gusa kurudi</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Jinsi ya kutumia</string>
+    <string name="how_gestures_heading">Ishara</string>
+    <string name="how_works_heading">Jinsi inavyofanya kazi</string>
+    <string name="how_tap_title">Gusa ili kurusha</string>
+    <string name="how_tap_text">Gusa dadu ili kuirusha. Katika mwonekano maalum, gusa eneo la dadu ili kurusha dadu zote kwa wakati mmoja.</string>
+    <string name="how_switch_title">Badilisha mwonekano</string>
+    <string name="how_switch_text">Gusa kichwa juu ya skrini ili kuchagua mwonekano wa dadu au kurudi kwenye “Dadu zote”.</string>
+    <string name="how_focus_title">Shikilia ili kulenga</string>
+    <string name="how_focus_text">Shikilia dadu katika “Dadu zote” ili kufungua mwonekano wake maalum.</string>
+    <string name="how_more_title">Dadu zaidi</string>
+    <string name="how_more_text">Gusa “Dadu zaidi” ili kuongeza dadu, kisha tumia + na − kuweka idadi. Kuingia kwenye “Dadu zaidi” au “Hariri” hufuta matokeo: unaandaa mrusho mpya. Gusa eneo la dadu ili kurusha na kurudi kwenye mwonekano rahisi.</string>
+    <string name="how_total_title">Shikilia kuona jumla</string>
+    <string name="how_total_text">Baada ya kurusha dadu kadhaa, shikilia eneo la dadu ili kuona jumla. Gusa popote au “Gusa kurudi” ili kurudi kwenye dadu zako.</string>
+    <string name="how_combine_title">Jumlisha mirusho</string>
+    <string name="how_combine_text">Changanya dadu tofauti na matokeo yake kwa kipengele cha “Jumlisha mirusho”.</string>
+    <string name="how_custom_title">Rusha maalum</string>
+    <string name="how_custom_text">Tumia “Yako” kurusha nambari ndani ya masafa uliyochagua.</string>
+    <string name="how_coin_title">Sarafu</string>
+    <string name="how_coin_text">Sarafu ni dadu yenye pande mbili, 1 na 2. Katika Mipangilio unaweza kuzionyesha kama Kichwa na Mkia au kama nambari. Ukiwa na sarafu kadhaa, shikilia ili kuona jumla.</string>
 </resources>

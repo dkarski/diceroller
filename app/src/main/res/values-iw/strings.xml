@@ -70,4 +70,37 @@
     <string name="privacy_data">ההגדרות נשמרות רק בטלפון הזה ונמחקות כשמסירים את האפליקציה. שום דבר לא נאסף, נשלח או משותף עם צדדים שלישיים. ההטלות לא נשמרות.</string>
     <string name="about_legal">הערות משפטיות</string>
     <string name="legal_notes">%1$s היא אפליקציה עצמאית. היא אינה מכילה סימני מסחר של צדדים שלישיים.</string>
+    <string name="select_view">בחירת תצוגה</string>
+    <string name="all_dice">כל הקוביות</string>
+    <string name="more_dice">עוד קוביות</string>
+    <string name="add_die">הוספת קובייה</string>
+    <string name="remove_die">הסרת קובייה</string>
+    <string name="dice_edit">%1$s · עריכה</string>
+    <string name="custom_range">טווח 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, לא הוטלה</string>
+    <string name="roll_all_dice">הטלת %1$s</string>
+    <string name="hold_to_focus">פתיחת תצוגה ייעודית</string>
+    <string name="hold_to_see_total">הצגת סכום</string>
+    <string name="total_title">סכום</string>
+    <string name="tap_to_return">הקש כדי לחזור</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">הוראות שימוש</string>
+    <string name="how_gestures_heading">מחוות</string>
+    <string name="how_works_heading">איך זה עובד</string>
+    <string name="how_tap_title">הקש כדי להטיל</string>
+    <string name="how_tap_text">הקש על קובייה כדי להטיל אותה. בתצוגה ייעודית, הקש על אזור הקוביות כדי להטיל את כולן בבת אחת.</string>
+    <string name="how_switch_title">החלפת תצוגה</string>
+    <string name="how_switch_text">הקש על הכותרת בראש המסך כדי לבחור תצוגת קוביות או לחזור אל „כל הקוביות”.</string>
+    <string name="how_focus_title">החזק כדי למקד</string>
+    <string name="how_focus_text">החזק קובייה ב„כל הקוביות” כדי לפתוח את התצוגה הייעודית שלה.</string>
+    <string name="how_more_title">עוד קוביות</string>
+    <string name="how_more_text">הקש על „עוד קוביות” כדי להוסיף קובייה, והשתמש ב-+ וב-− כדי לקבוע כמה. כניסה אל „עוד קוביות” או „עריכה” מוחקת את התוצאות: אתה מכין הטלה חדשה. הקש על אזור הקוביות כדי להטיל ולחזור לתצוגה הפשוטה.</string>
+    <string name="how_total_title">החזק כדי לראות סכום</string>
+    <string name="how_total_text">אחרי הטלת כמה קוביות, החזק את אזור הקוביות כדי לראות את הסכום. הקש בכל מקום או על „הקש כדי לחזור” כדי לחזור לקוביות.</string>
+    <string name="how_combine_title">חיבור הטלות</string>
+    <string name="how_combine_text">שלב קוביות שונות ואת התוצאות שלהן באמצעות התכונה „חיבור הטלות”.</string>
+    <string name="how_custom_title">הטלה מותאמת</string>
+    <string name="how_custom_text">השתמש ב„מותאם” כדי להטיל מספר בטווח שבחרת.</string>
+    <string name="how_coin_title">מטבע</string>
+    <string name="how_coin_text">מטבע הוא קובייה עם שני צדדים, 1 ו-2. בהגדרות אפשר להציג אותם כ„עץ” ו„פלי” או כמספרים. עם כמה מטבעות, החזק כדי לראות את הסכום.</string>
 </resources>

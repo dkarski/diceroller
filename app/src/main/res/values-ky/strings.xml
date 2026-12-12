@@ -69,4 +69,37 @@
     <string name="privacy_data">Жөндөөлөр ушул телефондо гана сакталат жана колдонмону өчүргөндө жок кылынат. Эч нерсе чогултулбайт, жөнөтүлбөйт жана үчүнчү тараптарга берилбейт. Ыргытуулар сакталбайт.</string>
     <string name="about_legal">Укуктук маалымат</string>
     <string name="legal_notes">%1$s — көз карандысыз колдонмо. Ал үчүнчү тараптардын соода белгилерин камтыбайт.</string>
+    <string name="select_view">Көрүнүштү тандоо</string>
+    <string name="all_dice">Бардык кубиктер</string>
+    <string name="more_dice">Көбүрөөк кубик</string>
+    <string name="add_die">Кубик кошуу</string>
+    <string name="remove_die">Кубикти алып салуу</string>
+    <string name="dice_edit">%1$s · Өзгөртүү</string>
+    <string name="custom_range">Диапазон 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ыргытылган жок</string>
+    <string name="roll_all_dice">%1$s ыргытуу</string>
+    <string name="hold_to_focus">Өзүнчө көрүнүштү ачуу</string>
+    <string name="hold_to_see_total">Суммасын көрсөтүү</string>
+    <string name="total_title">Сумма</string>
+    <string name="tap_to_return">Кайтуу үчүн таптаңыз</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Кантип колдонулат</string>
+    <string name="how_gestures_heading">Жаңсоолор</string>
+    <string name="how_works_heading">Кантип иштейт</string>
+    <string name="how_tap_title">Ыргытуу үчүн таптаңыз</string>
+    <string name="how_tap_text">Кубикти ыргытуу үчүн аны таптаңыз. Өзүнчө көрүнүштө кубиктердин аймагын таптасаңыз, баары бир эле убакта ыргытылат.</string>
+    <string name="how_switch_title">Көрүнүштү алмаштыруу</string>
+    <string name="how_switch_text">Кубиктердин көрүнүшүн тандоо же «Бардык кубиктер» көрүнүшүнө кайтуу үчүн экрандын жогору жагындагы аталышты таптаңыз.</string>
+    <string name="how_focus_title">Тандоо үчүн кармап туруңуз</string>
+    <string name="how_focus_text">«Бардык кубиктер» ичинде кубикти кармап турсаңыз, анын өзүнчө көрүнүшү ачылат.</string>
+    <string name="how_more_title">Көбүрөөк кубик</string>
+    <string name="how_more_text">Кубик кошуу үчүн «Көбүрөөк кубик» баскычын таптап, санын + жана − менен коюңуз. «Көбүрөөк кубик» же «Өзгөртүү» ачылганда жыйынтыктар өчөт: жаңы ыргытууга даярданып жатасыз. Ыргытуу жана жөнөкөй көрүнүшкө кайтуу үчүн кубиктердин аймагын таптаңыз.</string>
+    <string name="how_total_title">Сумманы көрүү үчүн кармап туруңуз</string>
+    <string name="how_total_text">Бир нече кубикти ыргыткандан кийин сумманы көрүү үчүн кубиктердин аймагын кармап туруңуз. Кубиктерге кайтуу үчүн каалаган жерди же «Кайтуу үчүн таптаңыз» таптаңыз.</string>
+    <string name="how_combine_title">Ыргытууларды кошуу</string>
+    <string name="how_combine_text">«Ыргытууларды кошуу» функциясы менен ар түрдүү кубиктерди жана алардын жыйынтыктарын бириктириңиз.</string>
+    <string name="how_custom_title">Өз ыргытуум</string>
+    <string name="how_custom_text">Тандалган диапазондон сан ыргытуу үчүн «Өзүмдүкү» колдонуңуз.</string>
+    <string name="how_coin_title">Тыйын</string>
+    <string name="how_coin_text">Тыйын — эки жагы бар кубик: 1 жана 2. Жөндөөлөрдө аларды «Герб» жана «Сан» же сан катары көрсөтсө болот. Бир нече тыйын болсо, сумманы көрүү үчүн кармап туруңуз.</string>
 </resources>

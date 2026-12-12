@@ -69,4 +69,37 @@
     <string name="privacy_data">Stillingarnar eru aðeins vistaðar í þessum síma og þeim er eytt þegar þú fjarlægir forritið. Engu er safnað, það sent eða deilt með þriðja aðila. Köst eru ekki vistuð.</string>
     <string name="about_legal">Lagalegar upplýsingar</string>
     <string name="legal_notes">%1$s er sjálfstætt forrit. Það inniheldur engin vörumerki þriðja aðila.</string>
+    <string name="select_view">Velja sýn</string>
+    <string name="all_dice">Allir teningar</string>
+    <string name="more_dice">Fleiri teningar</string>
+    <string name="add_die">Bæta við teningi</string>
+    <string name="remove_die">Fjarlægja tening</string>
+    <string name="dice_edit">%1$s · Breyta</string>
+    <string name="custom_range">Bil 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ekki kastað</string>
+    <string name="roll_all_dice">Kasta %1$s</string>
+    <string name="hold_to_focus">Opna sérsýn</string>
+    <string name="hold_to_see_total">Sýna samtölu</string>
+    <string name="total_title">Samtala</string>
+    <string name="tap_to_return">Ýttu til að fara til baka</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Leiðbeiningar</string>
+    <string name="how_gestures_heading">Bendingar</string>
+    <string name="how_works_heading">Hvernig þetta virkar</string>
+    <string name="how_tap_title">Ýttu til að kasta</string>
+    <string name="how_tap_text">Ýttu á tening til að kasta honum. Í sérsýn kastar þú öllum teningunum í einu með því að ýta á teningasvæðið.</string>
+    <string name="how_switch_title">Skipta um sýn</string>
+    <string name="how_switch_text">Ýttu á titilinn efst á skjánum til að velja sýn fyrir teninga eða fara aftur í „Allir teningar“.</string>
+    <string name="how_focus_title">Haltu inni til að fókusera</string>
+    <string name="how_focus_text">Haltu tening inni í „Allir teningar“ til að opna sérsýn hans.</string>
+    <string name="how_more_title">Fleiri teningar</string>
+    <string name="how_more_text">Ýttu á „Fleiri teningar“ til að bæta við tening og notaðu + og − til að velja fjölda. Þegar þú opnar „Fleiri teningar“ eða „Breyta“ eyðast niðurstöðurnar: þú ert að undirbúa nýtt kast. Ýttu á teningasvæðið til að kasta og fara aftur í einföldu sýnina.</string>
+    <string name="how_total_title">Haltu inni til að sjá samtölu</string>
+    <string name="how_total_text">Eftir að þú hefur kastað fleiri teningum geturðu haldið teningasvæðinu inni til að sjá samtöluna. Ýttu hvar sem er eða á „Ýttu til að fara til baka“ til að fara aftur í teningana.</string>
+    <string name="how_combine_title">Leggja köst saman</string>
+    <string name="how_combine_text">Sameinaðu mismunandi teninga og niðurstöður þeirra með eiginleikanum „Leggja köst saman“.</string>
+    <string name="how_custom_title">Eigið kast</string>
+    <string name="how_custom_text">Notaðu „Eigin“ til að kasta tölu innan þess bils sem þú velur.</string>
+    <string name="how_coin_title">Mynt</string>
+    <string name="how_coin_text">Mynt er tening með tveimur hliðum, 1 og 2. Í Stillingum geturðu sýnt þær sem Fiskur og Skjaldarmerki eða sem tölur. Með mörgum myntum geturðu haldið inni til að sjá samtöluna.</string>
 </resources>

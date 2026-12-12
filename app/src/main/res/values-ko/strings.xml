@@ -68,4 +68,37 @@
     <string name="privacy_data">설정은 이 휴대폰에만 저장되며 앱을 삭제하면 함께 삭제됩니다. 어떤 정보도 수집, 전송하거나 제3자와 공유하지 않습니다. 굴린 결과는 저장되지 않습니다.</string>
     <string name="about_legal">법적 고지</string>
     <string name="legal_notes">%1$s은(는) 독립 앱입니다. 제3자 상표를 포함하지 않습니다.</string>
+    <string name="select_view">보기 선택</string>
+    <string name="all_dice">모든 주사위</string>
+    <string name="more_dice">주사위 더 보기</string>
+    <string name="add_die">주사위 추가</string>
+    <string name="remove_die">주사위 제거</string>
+    <string name="dice_edit">%1$s · 편집</string>
+    <string name="custom_range">범위 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, 아직 굴리지 않음</string>
+    <string name="roll_all_dice">%1$s 굴리기</string>
+    <string name="hold_to_focus">전용 보기 열기</string>
+    <string name="hold_to_see_total">합계 표시</string>
+    <string name="total_title">합계</string>
+    <string name="tap_to_return">탭하여 돌아가기</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">사용 방법</string>
+    <string name="how_gestures_heading">제스처</string>
+    <string name="how_works_heading">작동 방식</string>
+    <string name="how_tap_title">탭하여 굴리기</string>
+    <string name="how_tap_text">주사위를 탭하면 굴립니다. 전용 보기에서는 주사위 영역을 탭하여 모든 주사위를 한 번에 굴립니다.</string>
+    <string name="how_switch_title">보기 전환</string>
+    <string name="how_switch_text">화면 위쪽의 제목을 탭하여 전용 주사위 보기를 선택하거나 ‘모든 주사위’로 돌아갑니다.</string>
+    <string name="how_focus_title">길게 눌러 집중</string>
+    <string name="how_focus_text">‘모든 주사위’에서 주사위를 길게 누르면 해당 주사위의 전용 보기가 열립니다.</string>
+    <string name="how_more_title">주사위 더 보기</string>
+    <string name="how_more_text">‘주사위 더 보기’를 탭하여 주사위를 추가하고 + 와 − 로 개수를 정하세요. ‘주사위 더 보기’ 또는 ‘편집’에 들어가면 결과가 지워집니다. 새 굴리기를 준비하는 것입니다. 주사위 영역을 탭하면 굴리고 간단한 보기로 돌아갑니다.</string>
+    <string name="how_total_title">길게 눌러 합계 보기</string>
+    <string name="how_total_text">주사위 여러 개를 굴린 뒤 주사위 영역을 길게 누르면 합계를 볼 수 있습니다. 아무 곳이나 ‘탭하여 돌아가기’를 탭하면 주사위로 돌아갑니다.</string>
+    <string name="how_combine_title">합산하기</string>
+    <string name="how_combine_text">‘합산하기’ 기능으로 서로 다른 주사위와 결과를 합산하세요.</string>
+    <string name="how_custom_title">사용자 굴리기</string>
+    <string name="how_custom_text">‘사용자’를 사용하면 선택한 범위 안에서 숫자를 굴릴 수 있습니다.</string>
+    <string name="how_coin_title">동전</string>
+    <string name="how_coin_text">동전은 1과 2의 두 면을 가진 주사위입니다. 설정에서 ‘앞면’와 ‘뒷면’ 또는 숫자로 표시할 수 있습니다. 동전이 여러 개일 때는 길게 눌러 합계를 확인하세요.</string>
 </resources>

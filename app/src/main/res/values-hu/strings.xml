@@ -69,4 +69,37 @@
     <string name="privacy_data">A beállítások csak ezen a telefonon tárolódnak, és az alkalmazás eltávolításakor törlődnek. Semmit sem gyűjt, küld el vagy oszt meg harmadik féllel. A dobások nem mentődnek.</string>
     <string name="about_legal">Jogi információk</string>
     <string name="legal_notes">A(z) %1$s független alkalmazás. Nem tartalmaz harmadik féltől származó védjegyeket.</string>
+    <string name="select_view">Nézet kiválasztása</string>
+    <string name="all_dice">Minden kocka</string>
+    <string name="more_dice">Több kocka</string>
+    <string name="add_die">Kocka hozzáadása</string>
+    <string name="remove_die">Kocka eltávolítása</string>
+    <string name="dice_edit">%1$s · Szerkesztés</string>
+    <string name="custom_range">Tartomány: 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nincs eldobva</string>
+    <string name="roll_all_dice">%1$s dobása</string>
+    <string name="hold_to_focus">Saját nézet megnyitása</string>
+    <string name="hold_to_see_total">Összeg megjelenítése</string>
+    <string name="total_title">Összeg</string>
+    <string name="tap_to_return">Érintse meg a visszalépéshez</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Használati útmutató</string>
+    <string name="how_gestures_heading">Mozdulatok</string>
+    <string name="how_works_heading">Hogyan működik</string>
+    <string name="how_tap_title">Érintse meg a dobáshoz</string>
+    <string name="how_tap_text">Érintsen meg egy kockát a dobáshoz. Saját nézetben a kockák területét megérintve az összes kockával egyszerre dob.</string>
+    <string name="how_switch_title">Nézetváltás</string>
+    <string name="how_switch_text">Érintse meg a képernyő tetején lévő címet, hogy saját kockanézetet válasszon, vagy visszatérjen ide: „Minden kocka”.</string>
+    <string name="how_focus_title">Tartsa nyomva a kiemeléshez</string>
+    <string name="how_focus_text">Tartson nyomva egy kockát itt: „Minden kocka”, hogy megnyissa a saját nézetét.</string>
+    <string name="how_more_title">Több kocka</string>
+    <string name="how_more_text">Érintse meg a(z) „Több kocka” gombot újabb kocka hozzáadásához, majd a + és − gombbal állítsa be a darabszámot. A(z) „Több kocka” vagy „Szerkesztés” megnyitása törli az eredményeket: új dobást készít elő. Érintse meg a kockák területét a dobáshoz és az egyszerű nézethez való visszatéréshez.</string>
+    <string name="how_total_title">Tartsa nyomva az összeghez</string>
+    <string name="how_total_text">Több kocka eldobása után tartsa nyomva a kockák területét az összeg megtekintéséhez. Érintse meg bárhol vagy a(z) „Érintse meg a visszalépéshez” gombot, hogy visszatérjen a kockákhoz.</string>
+    <string name="how_combine_title">Dobások összeadása</string>
+    <string name="how_combine_text">Különböző kockákat és eredményeiket kombinálhatja a(z) „Dobások összeadása” funkcióval.</string>
+    <string name="how_custom_title">Saját dobás</string>
+    <string name="how_custom_text">A(z) „Saját” kockával a választott tartományból dobhat számot.</string>
+    <string name="how_coin_title">Érme</string>
+    <string name="how_coin_text">Az érme kétoldalú kocka: 1 és 2. A Beállításokban megjeleníthetők Fej és Írás formában vagy számokként. Több érménél nyomva tartva láthatja az összeget.</string>
 </resources>

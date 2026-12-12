@@ -69,4 +69,37 @@
     <string name="privacy_data">تنظیمات فقط در همین تلفن ذخیره می‌شوند و با حذف برنامه پاک می‌شوند. هیچ چیزی جمع‌آوری، ارسال یا با دیگران به اشتراک گذاشته نمی‌شود. پرتاب‌ها ذخیره نمی‌شوند.</string>
     <string name="about_legal">نکات حقوقی</string>
     <string name="legal_notes">%1$s یک برنامه مستقل است و هیچ علامت تجاری شخص ثالثی ندارد.</string>
+    <string name="select_view">انتخاب نما</string>
+    <string name="all_dice">همه تاس‌ها</string>
+    <string name="more_dice">تاس‌های بیشتر</string>
+    <string name="add_die">افزودن تاس</string>
+    <string name="remove_die">حذف تاس</string>
+    <string name="dice_edit">%1$s · ویرایش</string>
+    <string name="custom_range">بازه ۱–%1$d</string>
+    <string name="die_not_rolled">%1$s، پرتاب نشده</string>
+    <string name="roll_all_dice">پرتاب %1$s</string>
+    <string name="hold_to_focus">باز کردن نمای اختصاصی</string>
+    <string name="hold_to_see_total">نمایش مجموع</string>
+    <string name="total_title">مجموع</string>
+    <string name="tap_to_return">برای بازگشت لمس کنید</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">راهنما</string>
+    <string name="how_gestures_heading">حرکات</string>
+    <string name="how_works_heading">طرز کار</string>
+    <string name="how_tap_title">برای پرتاب لمس کنید</string>
+    <string name="how_tap_text">برای پرتاب یک تاس روی آن بزنید. در نمای اختصاصی، با زدن روی ناحیهٔ تاس‌ها همه را یک‌جا پرتاب می‌کنید.</string>
+    <string name="how_switch_title">تغییر نما</string>
+    <string name="how_switch_text">برای انتخاب نمای تاس‌ها یا بازگشت به «همه تاس‌ها»، روی عنوان بالای صفحه بزنید.</string>
+    <string name="how_focus_title">برای انتخاب نگه دارید</string>
+    <string name="how_focus_text">در «همه تاس‌ها» روی یک تاس نگه دارید تا نمای اختصاصی آن باز شود.</string>
+    <string name="how_more_title">تاس‌های بیشتر</string>
+    <string name="how_more_text">برای افزودن تاس روی «تاس‌های بیشتر» بزنید و تعداد را با + و − تنظیم کنید. با ورود به «تاس‌های بیشتر» یا «ویرایش» نتیجه‌ها پاک می‌شوند: شما در حال آماده‌کردن پرتابی تازه هستید. برای پرتاب و بازگشت به نمای ساده روی ناحیهٔ تاس‌ها بزنید.</string>
+    <string name="how_total_title">برای دیدن مجموع نگه دارید</string>
+    <string name="how_total_text">پس از پرتاب چند تاس، ناحیهٔ تاس‌ها را نگه دارید تا مجموع را ببینید. برای بازگشت به تاس‌ها هرجا یا «برای بازگشت لمس کنید» را لمس کنید.</string>
+    <string name="how_combine_title">جمع پرتاب‌ها</string>
+    <string name="how_combine_text">با قابلیت «جمع پرتاب‌ها» تاس‌های مختلف و نتیجه‌هایشان را ترکیب کنید.</string>
+    <string name="how_custom_title">پرتاب سفارشی</string>
+    <string name="how_custom_text">با «سفارشی» عددی را در بازهٔ انتخابی خود پرتاب کنید.</string>
+    <string name="how_coin_title">سکه</string>
+    <string name="how_coin_text">سکه تاسی با دو وجه است: ۱ و ۲. در تنظیمات می‌توانید آن‌ها را به‌صورت «شیر» و «خط» یا عدد نشان دهید. با چند سکه، برای دیدن مجموع نگه دارید.</string>
 </resources>

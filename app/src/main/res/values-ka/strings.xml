@@ -69,4 +69,37 @@
     <string name="privacy_data">პარამეტრები ინახება მხოლოდ ამ ტელეფონზე და იშლება აპის წაშლისას. არაფერი გროვდება, იგზავნება ან ეზიარება მესამე პირებს. გაგორებები არ ინახება.</string>
     <string name="about_legal">იურიდიული ინფორმაცია</string>
     <string name="legal_notes">%1$s დამოუკიდებელი აპია. ის არ შეიცავს მესამე პირების სავაჭრო ნიშნებს.</string>
+    <string name="select_view">ხედის არჩევა</string>
+    <string name="all_dice">ყველა კამათელი</string>
+    <string name="more_dice">მეტი კამათელი</string>
+    <string name="add_die">კამათლის დამატება</string>
+    <string name="remove_die">კამათლის ამოღება</string>
+    <string name="dice_edit">%1$s · რედაქტირება</string>
+    <string name="custom_range">დიაპაზონი 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, არ გაგორებულა</string>
+    <string name="roll_all_dice">გააგორე %1$s</string>
+    <string name="hold_to_focus">ცალკე ხედის გახსნა</string>
+    <string name="hold_to_see_total">ჯამის ჩვენება</string>
+    <string name="total_title">ჯამი</string>
+    <string name="tap_to_return">დასაბრუნებლად შეეხეთ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ინსტრუქცია</string>
+    <string name="how_gestures_heading">ჟესტები</string>
+    <string name="how_works_heading">როგორ მუშაობს</string>
+    <string name="how_tap_title">შეეხეთ გასაგორებლად</string>
+    <string name="how_tap_text">კამათლის გასაგორებლად შეეხეთ მას. ცალკე ხედში კამათლების არეს შეხებით ყველა კამათელი ერთდროულად გაგორდება.</string>
+    <string name="how_switch_title">ხედის გადართვა</string>
+    <string name="how_switch_text">შეეხეთ სათაურს ეკრანის ზედა ნაწილში, რათა აირჩიოთ კამათლის ხედი ან დაბრუნდეთ „ყველა კამათელი“-ზე.</string>
+    <string name="how_focus_title">გეჭიროთ ფოკუსისთვის</string>
+    <string name="how_focus_text">„ყველა კამათელი“-ში კამათელზე თითის დაჭერით გაიხსნება მისი ცალკე ხედი.</string>
+    <string name="how_more_title">მეტი კამათელი</string>
+    <string name="how_more_text">შეეხეთ „მეტი კამათელი“-ს კამათლის დასამატებლად და + და −-ით აირჩიეთ რაოდენობა. „მეტი კამათელი“-ში ან „რედაქტირება“-ში შესვლა შედეგებს შლის: ახალ გაგორებას ამზადებთ. შეეხეთ კამათლების არეს, რომ გააგოროთ და მარტივ ხედს დაუბრუნდეთ.</string>
+    <string name="how_total_title">გეჭიროთ ჯამის სანახავად</string>
+    <string name="how_total_text">რამდენიმე კამათლის გაგორების შემდეგ დააჭირეთ კამათლების არეს და ჯამს იხილავთ. კამათლებთან დასაბრუნებლად შეეხეთ ნებისმიერ ადგილს ან „დასაბრუნებლად შეეხეთ“-ს.</string>
+    <string name="how_combine_title">გაგორებების შეჯამება</string>
+    <string name="how_combine_text">გააერთიანეთ სხვადასხვა კამათელი და მათი შედეგები ფუნქციით „გაგორებების შეჯამება“.</string>
+    <string name="how_custom_title">საკუთარი გაგორება</string>
+    <string name="how_custom_text">გამოიყენეთ „საკუთარი“, რომ აირჩეულ დიაპაზონში რიცხვი გააგოროთ.</string>
+    <string name="how_coin_title">მონეტა</string>
+    <string name="how_coin_text">მონეტა არის ორმხრივი კამათელი: 1 და 2. პარამეტრებში შეგიძლიათ აჩვენოთ ისინი როგორც „ბორჯღალო“ და „საფასური“ ან რიცხვებად. რამდენიმე მონეტისას დააჭირეთ ჯამის სანახავად.</string>
 </resources>

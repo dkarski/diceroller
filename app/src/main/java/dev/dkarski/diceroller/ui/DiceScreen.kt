@@ -66,31 +66,33 @@ fun DiceScreen(
     onEditCustom: () -> Unit,
     onReroll: () -> Unit,
     onSettings: () -> Unit,
+    selectorOpen: Boolean = false,
+    onSelectorToggle: () -> Unit = {},
+    onSelect: (DieKind?) -> Unit = {},
+    /** Hold to focus (doc-1 9.1). Ignored while Combine rolls is active, so a hold cannot disturb the set (9.4). */
+    onFocus: (DieKind) -> Unit = {},
 ) {
-    Column(Modifier.fillMaxSize()) {
-        TopAppBarMMD(
-            // MMD 1.0.2 passes its 3 dp divider to width(), so it draws 1 px; native Mudita apps show 3 dp.
-            showDivider = false,
-            title = { TextMMD(stringResource(R.string.app_name), fontWeight = FontWeight.Bold) },
-            actions = {
-                Box(
-                    Modifier.size(48.dp).noRippleClick(stringResource(R.string.settings_title), onSettings),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Icon(painterResource(R.drawable.ic_settings), contentDescription = null, modifier = Modifier.size(24.dp))
-                }
-            },
-        )
-        HorizontalDividerMMD()
-        BoxWithConstraints(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 16.dp, vertical = 8.dp)) {
+    val holdLabel = stringResource(R.string.hold_to_focus)
+    HomeFrame(
+        title = stringResource(R.string.app_name),
+        activeView = null,
+        selectorOpen = selectorOpen,
+        onSelectorToggle = onSelectorToggle,
+        onSelect = onSelect,
+        onSettings = onSettings,
+        bottomBar = { CombineBar(session, onCombiningChange, onReroll) },
+    ) {
+        BoxWithConstraints(Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 8.dp)) {
             val iconSize = ((maxHeight / 3.3f) - 52.dp).coerceIn(36.dp, 60.dp)
             Column(Modifier.fillMaxSize()) {
                 rows.forEach { kinds ->
                     Row(Modifier.fillMaxWidth().weight(1f)) {
                         kinds.forEach { kind ->
                             Column(
-                                Modifier.weight(1f).fillMaxHeight().noRippleClick(
-                                    stringResource(R.string.roll_die, kind.name),
+                                Modifier.weight(1f).fillMaxHeight().tapOrHold(
+                                    label = stringResource(R.string.roll_die, kind.name),
+                                    onHold = if (session.combining) null else ({ onFocus(kind) }),
+                                    holdLabel = holdLabel,
                                 ) { onRoll(kind) },
                                 horizontalAlignment = Alignment.CenterHorizontally,
                                 verticalArrangement = Arrangement.Center,
@@ -112,8 +114,10 @@ fun DiceScreen(
                             CustomIcon(session.customSides, iconSize, onEditCustom)
                         }
                         Box(
-                            Modifier.widthIn(min = 96.dp).height(48.dp).noRippleClick(
-                                stringResource(R.string.roll_custom, session.customSides),
+                            Modifier.widthIn(min = 96.dp).height(48.dp).tapOrHold(
+                                label = stringResource(R.string.roll_custom, session.customSides),
+                                onHold = if (session.combining) null else ({ onFocus(DieKind.Custom) }),
+                                holdLabel = holdLabel,
                             ) { onRoll(DieKind.Custom) },
                             contentAlignment = Alignment.Center,
                         ) {
@@ -121,7 +125,11 @@ fun DiceScreen(
                         }
                     }
                     Column(
-                        Modifier.weight(1f).fillMaxHeight().noRippleClick(stringResource(R.string.flip_coin)) { onRoll(DieKind.Coin) },
+                        Modifier.weight(1f).fillMaxHeight().tapOrHold(
+                            label = stringResource(R.string.flip_coin),
+                            onHold = if (session.combining) null else ({ onFocus(DieKind.Coin) }),
+                            holdLabel = holdLabel,
+                        ) { onRoll(DieKind.Coin) },
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center,
                     ) {
@@ -135,7 +143,6 @@ fun DiceScreen(
                 }
             }
         }
-        CombineBar(session, onCombiningChange, onReroll)
     }
 }
 
@@ -235,7 +242,7 @@ private fun IconOrResult(
     }
 }
 
-private fun Modifier.noRippleClick(label: String, onClick: () -> Unit): Modifier =
+internal fun Modifier.noRippleClick(label: String, onClick: () -> Unit): Modifier =
     semantics { contentDescription = label }.clickable(
         role = Role.Button, interactionSource = null, indication = null, onClick = onClick,
     )

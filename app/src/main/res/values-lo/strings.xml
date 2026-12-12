@@ -68,4 +68,37 @@
     <string name="privacy_data">ການຕັ້ງຄ່າຖືກເກັບໄວ້ໃນໂທລະສັບນີ້ເທົ່ານັ້ນ ແລະ ຈະຖືກລຶບເມື່ອຖອນແອັບ. ບໍ່ມີຫຍັງຖືກເກັບກຳ, ສົ່ງ ຫຼື ແບ່ງປັນກັບບຸກຄົນທີສາມ. ການທອຍບໍ່ຖືກບັນທຶກ.</string>
     <string name="about_legal">ຂໍ້ມູນທາງກົດໝາຍ</string>
     <string name="legal_notes">%1$s ເປັນແອັບອິດສະຫຼະ. ມັນບໍ່ມີເຄື່ອງໝາຍການຄ້າຂອງບຸກຄົນທີສາມ.</string>
+    <string name="select_view">ເລືອກມຸມມອງ</string>
+    <string name="all_dice">ລູກເຕົ໋າທັງໝົດ</string>
+    <string name="more_dice">ລູກເຕົ໋າເພີ່ມ</string>
+    <string name="add_die">ເພີ່ມລູກເຕົ໋າ</string>
+    <string name="remove_die">ເອົາລູກເຕົ໋າອອກ</string>
+    <string name="dice_edit">%1$s · ແກ້ໄຂ</string>
+    <string name="custom_range">ຂອບເຂດ 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ຍັງບໍ່ໄດ້ທອຍ</string>
+    <string name="roll_all_dice">ທອຍ %1$s</string>
+    <string name="hold_to_focus">ເປີດມຸມມອງສະເພາະ</string>
+    <string name="hold_to_see_total">ສະແດງຜົນລວມ</string>
+    <string name="total_title">ຜົນລວມ</string>
+    <string name="tap_to_return">ແຕະເພື່ອກັບຄືນ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ວິທີໃຊ້</string>
+    <string name="how_gestures_heading">ທ່າທາງ</string>
+    <string name="how_works_heading">ມັນເຮັດວຽກແນວໃດ</string>
+    <string name="how_tap_title">ແຕະເພື່ອທອຍ</string>
+    <string name="how_tap_text">ແຕະລູກເຕົ໋າເພື່ອທອຍ. ໃນມຸມມອງສະເພາະ ແຕະພື້ນທີ່ລູກເຕົ໋າເພື່ອທອຍທັງໝົດພ້ອມກັນ.</string>
+    <string name="how_switch_title">ປ່ຽນມຸມມອງ</string>
+    <string name="how_switch_text">ແຕະຫົວຂໍ້ເທິງສຸດຂອງໜ້າຈໍ ເພື່ອເລືອກມຸມມອງລູກເຕົ໋າ ຫຼື ກັບໄປ «ລູກເຕົ໋າທັງໝົດ».</string>
+    <string name="how_focus_title">ກົດຄ້າງເພື່ອເລືອກ</string>
+    <string name="how_focus_text">ກົດລູກເຕົ໋າຄ້າງໃນ «ລູກເຕົ໋າທັງໝົດ» ເພື່ອເປີດມຸມມອງສະເພາະຂອງມັນ.</string>
+    <string name="how_more_title">ລູກເຕົ໋າເພີ່ມ</string>
+    <string name="how_more_text">ແຕະ «ລູກເຕົ໋າເພີ່ມ» ເພື່ອເພີ່ມລູກເຕົ໋າ ແລ້ວໃຊ້ + ແລະ − ເພື່ອກຳນົດຈຳນວນ. ການເຂົ້າ «ລູກເຕົ໋າເພີ່ມ» ຫຼື «ແກ້ໄຂ» ຈະລຶບຜົນ: ທ່ານກຳລັງກະກຽມການທອຍໃໝ່. ແຕະພື້ນທີ່ລູກເຕົ໋າເພື່ອທອຍ ແລະ ກັບຄືນມຸມມອງງ່າຍ.</string>
+    <string name="how_total_title">ກົດຄ້າງເພື່ອເບິ່ງຜົນລວມ</string>
+    <string name="how_total_text">ຫຼັງທອຍລູກເຕົ໋າຫຼາຍລູກ ກົດພື້ນທີ່ລູກເຕົ໋າຄ້າງເພື່ອເບິ່ງຜົນລວມ. ແຕະບ່ອນໃດກໍໄດ້ ຫຼື «ແຕະເພື່ອກັບຄືນ» ເພື່ອກັບໄປລູກເຕົ໋າຂອງທ່ານ.</string>
+    <string name="how_combine_title">ລວມການທອຍ</string>
+    <string name="how_combine_text">ລວມລູກເຕົ໋າຕ່າງໆ ແລະ ຜົນຂອງມັນດ້ວຍຟີເຈີ «ລວມການທອຍ».</string>
+    <string name="how_custom_title">ການທອຍຂອງຕົນເອງ</string>
+    <string name="how_custom_text">ໃຊ້ «ກຳນົດເອງ» ເພື່ອທອຍເລກໃນຂອບເຂດທີ່ທ່ານເລືອກ.</string>
+    <string name="how_coin_title">ຫຼຽນ</string>
+    <string name="how_coin_text">ຫຼຽນແມ່ນລູກເຕົ໋າທີ່ມີສອງດ້ານ: 1 ແລະ 2. ໃນການຕັ້ງຄ່າ ທ່ານສາມາດສະແດງມັນເປັນ «ຫົວ» ແລະ «ກ້ອຍ» ຫຼື ເປັນຕົວເລກ. ມີຫຼາຍຫຼຽນ ກົດຄ້າງເພື່ອເບິ່ງຜົນລວມ.</string>
 </resources>

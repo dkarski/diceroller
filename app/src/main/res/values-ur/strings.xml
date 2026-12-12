@@ -69,4 +69,37 @@
     <string name="privacy_data">ترتیبات صرف اسی فون میں محفوظ ہوتی ہیں اور ایپ ہٹانے پر مٹ جاتی ہیں۔ کچھ بھی جمع، بھیجا یا کسی اور کے ساتھ شیئر نہیں کیا جاتا۔ تھرو محفوظ نہیں کیے جاتے۔</string>
     <string name="about_legal">قانونی نوٹس</string>
     <string name="legal_notes">%1$s ایک آزاد ایپ ہے۔ اس میں کسی تیسرے فریق کے ٹریڈ مارک شامل نہیں۔</string>
+    <string name="select_view">منظر منتخب کریں</string>
+    <string name="all_dice">تمام پانسے</string>
+    <string name="more_dice">مزید پانسے</string>
+    <string name="add_die">پانسہ شامل کریں</string>
+    <string name="remove_die">پانسہ ہٹائیں</string>
+    <string name="dice_edit">%1$s · ترمیم</string>
+    <string name="custom_range">حد 1–%1$d</string>
+    <string name="die_not_rolled">%1$s، پھینکا نہیں گیا</string>
+    <string name="roll_all_dice">%1$s پھینکیں</string>
+    <string name="hold_to_focus">علیحدہ منظر کھولیں</string>
+    <string name="hold_to_see_total">میزان دکھائیں</string>
+    <string name="total_title">میزان</string>
+    <string name="tap_to_return">واپس جانے کے لیے ٹیپ کریں</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">استعمال کا طریقہ</string>
+    <string name="how_gestures_heading">اشارے</string>
+    <string name="how_works_heading">یہ کیسے کام کرتا ہے</string>
+    <string name="how_tap_title">پھینکنے کے لیے ٹیپ کریں</string>
+    <string name="how_tap_text">پانسہ پھینکنے کے لیے اس پر ٹیپ کریں۔ علیحدہ منظر میں پانسوں کے علاقے پر ٹیپ کرنے سے سب ایک ساتھ پھینکے جاتے ہیں۔</string>
+    <string name="how_switch_title">منظر تبدیل کریں</string>
+    <string name="how_switch_text">پانسوں کا منظر منتخب کرنے یا «تمام پانسے» پر واپس جانے کے لیے اسکرین کے اوپر عنوان پر ٹیپ کریں۔</string>
+    <string name="how_focus_title">منتخب کرنے کے لیے دبائے رکھیں</string>
+    <string name="how_focus_text">«تمام پانسے» میں کسی پانسے کو دبائے رکھیں تاکہ اس کا علیحدہ منظر کھل جائے۔</string>
+    <string name="how_more_title">مزید پانسے</string>
+    <string name="how_more_text">پانسہ شامل کرنے کے لیے «مزید پانسے» پر ٹیپ کریں، پھر + اور − سے تعداد طے کریں۔ «مزید پانسے» یا «ترمیم» میں داخل ہونے سے نتائج مٹ جاتے ہیں: آپ نئی پھینک کی تیاری کر رہے ہیں۔ پھینکنے اور سادہ منظر پر واپس جانے کے لیے پانسوں کے علاقے پر ٹیپ کریں۔</string>
+    <string name="how_total_title">میزان دیکھنے کے لیے دبائے رکھیں</string>
+    <string name="how_total_text">کئی پانسے پھینکنے کے بعد میزان دیکھنے کے لیے پانسوں کے علاقے کو دبائے رکھیں۔ اپنے پانسوں پر واپس جانے کے لیے کہیں بھی یا «واپس جانے کے لیے ٹیپ کریں» پر ٹیپ کریں۔</string>
+    <string name="how_combine_title">تھرو جمع کریں</string>
+    <string name="how_combine_text">«تھرو جمع کریں» فیچر سے مختلف پانسوں اور ان کے نتائج کو یکجا کریں۔</string>
+    <string name="how_custom_title">اپنی پھینک</string>
+    <string name="how_custom_text">اپنی منتخب کردہ حد میں عدد پھینکنے کے لیے «اپنا» استعمال کریں۔</string>
+    <string name="how_coin_title">سکہ</string>
+    <string name="how_coin_text">سکہ دو رخوں والا پانسہ ہے: 1 اور 2۔ ترتیبات میں انہیں «چت» اور «پٹ» یا اعداد کے طور پر دکھایا جا سکتا ہے۔ کئی سکوں کے ساتھ، میزان دیکھنے کے لیے دبائے رکھیں۔</string>
 </resources>

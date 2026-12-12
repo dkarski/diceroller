@@ -69,4 +69,37 @@
     <string name="privacy_data">Поставките се зачувуваат само на овој телефон и се бришат кога ќе ја деинсталирате апликацијата. Ништо не се собира, испраќа или споделува со трети страни. Фрлањата не се зачувуваат.</string>
     <string name="about_legal">Правни информации</string>
     <string name="legal_notes">%1$s е независна апликација. Не содржи заштитни знаци на трети страни.</string>
+    <string name="select_view">Избери приказ</string>
+    <string name="all_dice">Сите коцки</string>
+    <string name="more_dice">Повеќе коцки</string>
+    <string name="add_die">Додај коцка</string>
+    <string name="remove_die">Отстрани коцка</string>
+    <string name="dice_edit">%1$s · Уреди</string>
+    <string name="custom_range">Опсег 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, не е фрлена</string>
+    <string name="roll_all_dice">Фрли %1$s</string>
+    <string name="hold_to_focus">Отвори посебен приказ</string>
+    <string name="hold_to_see_total">Прикажи збир</string>
+    <string name="total_title">Збир</string>
+    <string name="tap_to_return">Допрете за враќање</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Како се користи</string>
+    <string name="how_gestures_heading">Движења</string>
+    <string name="how_works_heading">Како работи</string>
+    <string name="how_tap_title">Допрете за фрлање</string>
+    <string name="how_tap_text">Допрете коцка за да ја фрлите. Во посебен приказ допрете го просторот со коцките за да ги фрлите сите одеднаш.</string>
+    <string name="how_switch_title">Промена на приказот</string>
+    <string name="how_switch_text">Допрете го насловот на врвот од екранот за да изберете приказ на коцки или да се вратите на „Сите коцки“.</string>
+    <string name="how_focus_title">Задржете за избор</string>
+    <string name="how_focus_text">Задржете коцка во „Сите коцки“ за да го отворите нејзиниот посебен приказ.</string>
+    <string name="how_more_title">Повеќе коцки</string>
+    <string name="how_more_text">Допрете „Повеќе коцки“ за да додадете коцка, а потоа со + и − одредете колку. Влезот во „Повеќе коцки“ или „Уреди“ ги брише резултатите: подготвувате ново фрлање. Допрете го просторот со коцките за да фрлите и да се вратите на едноставниот приказ.</string>
+    <string name="how_total_title">Задржете за збир</string>
+    <string name="how_total_text">По фрлањето на повеќе коцки задржете го просторот со коцките за да го видите збирот. Допрете каде било или „Допрете за враќање“ за да се вратите на коцките.</string>
+    <string name="how_combine_title">Собирај фрлања</string>
+    <string name="how_combine_text">Комбинирајте различни коцки и нивните резултати со функцијата „Собирај фрлања“.</string>
+    <string name="how_custom_title">Сопствено фрлање</string>
+    <string name="how_custom_text">Користете „Сопствена“ за да фрлите број од избраниот опсег.</string>
+    <string name="how_coin_title">Паричка</string>
+    <string name="how_coin_text">Паричката е коцка со две страни, 1 и 2. Во Поставки можете да ги прикажувате како „Глава“ и „Писмо“ или како броеви. Кај повеќе парички задржете за да го видите збирот.</string>
 </resources>

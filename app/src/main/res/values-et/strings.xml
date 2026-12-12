@@ -69,4 +69,37 @@
     <string name="privacy_data">Seaded salvestatakse ainult selles telefonis ning kustutatakse rakenduse eemaldamisel. Midagi ei koguta, saadeta ega jagata kolmandate osapooltega. Viskeid ei salvestata.</string>
     <string name="about_legal">Õiguslik teave</string>
     <string name="legal_notes">%1$s on sõltumatu rakendus. See ei sisalda kolmandate osapoolte kaubamärke.</string>
+    <string name="select_view">Vali vaade</string>
+    <string name="all_dice">Kõik täringud</string>
+    <string name="more_dice">Rohkem täringuid</string>
+    <string name="add_die">Lisa täring</string>
+    <string name="remove_die">Eemalda täring</string>
+    <string name="dice_edit">%1$s · Muuda</string>
+    <string name="custom_range">Vahemik 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, veel viskamata</string>
+    <string name="roll_all_dice">Viska %1$s</string>
+    <string name="hold_to_focus">Ava oma vaade</string>
+    <string name="hold_to_see_total">Näita summat</string>
+    <string name="total_title">Summa</string>
+    <string name="tap_to_return">Tagasi minemiseks puuduta</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Kasutusjuhend</string>
+    <string name="how_gestures_heading">Žestid</string>
+    <string name="how_works_heading">Kuidas see töötab</string>
+    <string name="how_tap_title">Puuduta viskamiseks</string>
+    <string name="how_tap_text">Täringu viskamiseks puuduta seda. Oma vaates puuduta täringuala, et visata kõiki täringuid korraga.</string>
+    <string name="how_switch_title">Vaate vahetamine</string>
+    <string name="how_switch_text">Puuduta ülal pealkirja, et valida täringuvaade või minna tagasi vaatesse „Kõik täringud”.</string>
+    <string name="how_focus_title">Fokuseerimiseks hoia all</string>
+    <string name="how_focus_text">Hoia vaates „Kõik täringud” täringut all, et avada selle oma vaade.</string>
+    <string name="how_more_title">Rohkem täringuid</string>
+    <string name="how_more_text">Puuduta „Rohkem täringuid”, et lisada täring, ja määra arv nuppudega + ja −. „Rohkem täringuid” või „Muuda” avamine kustutab tulemused: valmistad ette uut viset. Puuduta täringuala, et visata ja minna tagasi lihtsasse vaatesse.</string>
+    <string name="how_total_title">Summa nägemiseks hoia all</string>
+    <string name="how_total_text">Pärast mitme täringu viskamist hoia täringuala all, et näha summat. Täringute juurde naasmiseks puuduta suvalist kohta või „Tagasi minemiseks puuduta”.</string>
+    <string name="how_combine_title">Liida viskeid</string>
+    <string name="how_combine_text">Ühenda erinevad täringud ja nende tulemused funktsiooniga „Liida viskeid”.</string>
+    <string name="how_custom_title">Oma vise</string>
+    <string name="how_custom_text">Kasuta „Oma”, et visata arv valitud vahemikust.</string>
+    <string name="how_coin_title">Münt</string>
+    <string name="how_coin_text">Münt on kahe küljega täring: 1 ja 2. Seadetes saad need kuvada kujul Kull ja Kiri või numbritena. Mitme mündi puhul näed summat all hoides.</string>
 </resources>
