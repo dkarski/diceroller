@@ -2,6 +2,7 @@
 """Short UI checks on the device, only in the separate .test app (./gradlew :app:installDebug -PtestInstall).
 
     python3 scripts/uitest.py smoke        # Dice > Settings > Language/About pages/licence document and back
+    python3 scripts/uitest.py views        # View selector, More dice, Total, Hold to focus, How to use (doc-1 of TASK-7)
 
 As a library for your own checks:
 
@@ -175,7 +176,33 @@ def smoke():
     sys.exit(0 if all(RESULTS) else 1)
 
 
+def views():
+    """Dedicated views in English: selector, More dice states, Total, Hold to focus, Back and the guide."""
+    if "package:" not in adb("shell", "pm", "path", APP):
+        sys.exit(f"{APP} is not installed: ./gradlew :app:installDebug -PtestInstall")
+    selector = "DiceRoller, Select view"
+    wake(); reset(language="en"); start()
+    ok(find(selector) and find("Combine rolls"), "All dice with the title as selector"); shot("views-all")
+    tap(selector); ok(find("Select view") and find("All dice") and find("Coin") and find("Cancel") and not find("Combine rolls"), "selector lists every view; Cancel replaces Combine rolls"); shot("views-selector")
+    tap("Cancel"); ok(find("Combine rolls") and not find("Select view"), "Cancel closes the selector and restores the bar")
+    tap(selector); tap("Settings"); back(); ok(find("Combine rolls") and not find("Select view"), "Settings and back never restore an open selector")
+    tap(selector); tap("D6"); ok(find("D6, Select view") and find("More dice"), "D6 view with More dice (Single)"); shot("views-d6")
+    tap("Roll D6"); tap("More dice"); ok(find("2 dice") and find("Add a die") and find("Remove a die") and find("D6, not rolled"), "More dice opens +/- with unrolled dice, the old result is gone"); shot("views-configuring")
+    tap("Roll D6"); ok(find("2 dice · Edit"), "roll collapses the controls to N dice · Edit"); shot("views-playing")
+    hold("Roll D6"); ok(find("Total") and find("Tap to return") and not find("2 dice · Edit"), "hold shows Total; the bar only says Tap to return"); shot("views-total")
+    tap("Tap to return"); ok(find("2 dice · Edit") and not find("Total"), "Tap to return restores the dice without a new roll")
+    tap("2 dice · Edit"); ok(find("Add a die") and find("D6, not rolled"), "Edit reopens +/- and clears the results")
+    tap("Remove a die"); ok(find("More dice"), "minus to one die returns to Single")
+    back(); ok(find("Combine rolls"), "system Back from a dedicated view returns to All dice")
+    hold("Roll D8"); ok(find("D8, Select view") and find("More dice"), "hold on D8 opens its view without a roll"); back()
+    tap("Settings"); tap("How to use"); ok(find("Gestures") and find("Hold to focus") and find("Hold to see total"), "How to use starts with Gestures"); shot("views-how-to-use")
+    kill()
+    print(f"{sum(RESULTS)}/{len(RESULTS)} passed; screenshots in {SHOTS.relative_to(ROOT)}")
+    sys.exit(0 if all(RESULTS) else 1)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] != ["smoke"]:
+    scenario = {"smoke": smoke, "views": views}.get(sys.argv[1] if len(sys.argv) == 2 else "")
+    if scenario is None:
         sys.exit(__doc__)
-    smoke()
+    scenario()
