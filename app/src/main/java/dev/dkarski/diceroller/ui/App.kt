@@ -5,6 +5,8 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.platform.LocalView
 import kotlinx.coroutines.delay
+import dev.dkarski.diceroller.data.DedicatedDice
+import dev.dkarski.diceroller.data.DieKind
 import dev.dkarski.diceroller.data.RollSession
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
@@ -30,13 +32,14 @@ import dev.dkarski.diceroller.ui.components.SecondaryLayout
 /** Keep screen on releases the display after this long without a roll or other action. */
 private const val KEEP_AWAKE_MILLIS = 10 * 60 * 1000L
 
-enum class Screen { Home, CustomDie, Settings, Language, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
+enum class Screen { Home, CustomDie, Settings, Language, HowToUse, About, AboutPrivacy, AboutTerms, AboutLicenses, TipJar }
 
 /** Where Back goes from each screen; null = leave the app. */
 internal fun Screen.parent(): Screen? = when (this) {
     Screen.Home -> null
     Screen.CustomDie, Screen.Settings -> Screen.Home
-    Screen.Language, Screen.About, Screen.TipJar -> Screen.Settings
+    Screen.Language, Screen.HowToUse, Screen.About -> Screen.Settings
+    Screen.TipJar -> Screen.About
     Screen.AboutPrivacy, Screen.AboutTerms, Screen.AboutLicenses -> Screen.About
 }
 
@@ -53,10 +56,21 @@ fun App(
     onVibrationChange: (Boolean) -> Unit,
     coinAsNumbers: Boolean,
     onCoinAsNumbersChange: (Boolean) -> Unit,
+    initialView: DieKind? = null,
+    initialDiceCount: Int = 1,
+    onViewChange: (DieKind?, Int) -> Unit = { _, _ -> },
 ) {
     val context = LocalContext.current
     val view = LocalView.current
     var session by rememberSaveable(stateSaver = RollSessionSaver) { mutableStateOf(RollSession()) }
+    // Dedicated view (null = All dice). It is a peer mode of Home, not a deeper screen; the remembered view and count
+    // come from preferences, results, Configuring and Total never do.
+    var dedicated by rememberSaveable(stateSaver = DedicatedDiceSaver) {
+        mutableStateOf(initialView?.let { DedicatedDice(it, session.customSides).withCount(initialDiceCount) })
+    }
+    var selectorOpen by rememberSaveable { mutableStateOf(false) }
+    var showTotal by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(dedicated?.kind, dedicated?.count) { onViewChange(dedicated?.kind, dedicated?.count ?: 1) }
     // Every accepted action counts as activity for Keep screen on.
     var activity by remember { mutableIntStateOf(0) }
     fun feedback() {
@@ -84,9 +98,24 @@ fun App(
     val screenStates = rememberSaveableStateHolder()
     val back: () -> Unit = { screen.parent()?.let { screen = it } }
     BackHandler(enabled = screen.parent() != null, onBack = back)
+    fun openView(kind: DieKind?) {
+        selectorOpen = false
+        showTotal = false
+        session = session.dismissLatest()
+        dedicated = kind?.let { DedicatedDice(it, session.customSides) }
+        feedback()
+    }
     // On Home, system Back ends Combine (same as Done) instead of leaving the app.
     BackHandler(enabled = screen == Screen.Home && session.combining) {
         session = session.setCombining(false); feedback()
+    }
+    // Back closes the selector, then Total, then leaves the dedicated view for All dice (decision 10).
+    BackHandler(enabled = screen == Screen.Home && (selectorOpen || showTotal || dedicated != null)) {
+        when {
+            selectorOpen -> selectorOpen = false
+            showTotal -> showTotal = false
+            else -> dedicated = null
+        }
     }
     val about = remember(context) {
         AboutInfo(
@@ -102,7 +131,29 @@ fun App(
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         screenStates.SaveableStateProvider(screen.name) {
             when (screen) {
-                Screen.Home -> DiceScreen(
+                Screen.Home -> dedicated?.let { dice ->
+                    DedicatedDiceScreen(
+                        state = dice,
+                        showTotal = showTotal && dice.canShowTotal,
+                        coinAsNumbers = coinAsNumbers,
+                        selectorOpen = selectorOpen,
+                        onSelectorToggle = { selectorOpen = !selectorOpen },
+                        onSelect = ::openView,
+                        onSettings = { selectorOpen = false; showTotal = false; screen = Screen.Settings },
+                        onRoll = { dedicated = dice.roll(); feedback() },
+                        onShowTotal = { showTotal = true; feedback() },
+                        onHideTotal = { showTotal = false },
+                        onMore = { dedicated = dice.addMore(); feedback() },
+                        onPlus = { dedicated = dice.plus(); feedback() },
+                        onMinus = { dedicated = dice.minus(); feedback() },
+                        onEdit = { dedicated = dice.edit(); feedback() },
+                        onEditCustom = { screenStates.removeState(Screen.CustomDie.name); screen = Screen.CustomDie; feedback() },
+                    )
+                } ?: DiceScreen(
+                    selectorOpen = selectorOpen,
+                    onSelectorToggle = { selectorOpen = !selectorOpen },
+                    onSelect = ::openView,
+                    onFocus = { kind -> openView(kind) },
                     session = session,
                     coinAsNumbers = coinAsNumbers,
                     onRoll = { kind -> session = session.roll(kind, SystemClock.elapsedRealtime()); feedback() },
@@ -116,11 +167,15 @@ fun App(
                     },
                     onReroll = { if (session.canReroll) { session = session.reroll(); feedback() } },
                     // The single result is momentary: it does not wait on the dice screen while Settings is open.
-                    onSettings = { session = session.dismissLatest(); screen = Screen.Settings },
+                    onSettings = { selectorOpen = false; session = session.dismissLatest(); screen = Screen.Settings },
                 )
                 Screen.CustomDie -> CustomDieScreen(
                     sides = session.customSides,
-                    onSave = { sides -> session = session.editCustom(sides); screen = Screen.Home; feedback() },
+                    onSave = { sides ->
+                        session = session.editCustom(sides)
+                        dedicated = dedicated?.withCustomSides(sides)
+                        screen = Screen.Home; feedback()
+                    },
                     onBack = back,
                 )
                 Screen.Settings -> SecondaryLayout(stringResource(R.string.settings_title), back) { padding ->
@@ -129,8 +184,8 @@ fun App(
                         onVibrationChange = onVibrationChange,
                         languageName = AppLanguages.find(languageTag)?.nativeName ?: stringResource(R.string.language_system_default),
                         onLanguage = { screen = Screen.Language },
+                        onHowToUse = { screen = Screen.HowToUse },
                         onAbout = { contactCopied = false; screen = Screen.About },
-                        onTipJar = if (supportEnabled) { { screen = Screen.TipJar } } else null,
                         contentPadding = padding,
                         appSettings = {
                             SettingsSwitchRow(
@@ -157,6 +212,9 @@ fun App(
                     screen = Screen.Settings
                     onLanguageChange(tag)
                 }, onBack = back)
+                Screen.HowToUse -> SecondaryLayout(stringResource(R.string.how_to_use), back) { padding ->
+                    HowToUseScreen(padding)
+                }
                 Screen.About -> SecondaryLayout(stringResource(R.string.about_title), back) { padding ->
                     AboutScreen(
                         about = about,
@@ -164,6 +222,7 @@ fun App(
                         onContact = { if (!openContactEmail(context, AppConfig.CONTACT_SUBJECT)) emailAvailable = false },
                         onCopyEmail = { copyDeveloperEmail(context); contactCopied = true },
                         onPage = { screen = when (it) { AboutPage.Privacy -> Screen.AboutPrivacy; AboutPage.Terms -> Screen.AboutTerms; AboutPage.Licenses -> Screen.AboutLicenses } },
+                        onTipJar = if (supportEnabled) { { screen = Screen.TipJar } } else null,
                         contentPadding = padding,
                     )
                 }
