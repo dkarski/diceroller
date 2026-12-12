@@ -69,4 +69,37 @@
     <string name="privacy_data">Os axustes gárdanse só neste teléfono e elimínanse ao desinstalar a app. Non se recolle, envía nin comparte nada con terceiros. As tiradas non se gardan.</string>
     <string name="about_legal">Avisos legais</string>
     <string name="legal_notes">%1$s é unha app independente. Non contén marcas de terceiros.</string>
+    <string name="select_view">Escoller vista</string>
+    <string name="all_dice">Todos os dados</string>
+    <string name="more_dice">Máis dados</string>
+    <string name="add_die">Engadir un dado</string>
+    <string name="remove_die">Quitar un dado</string>
+    <string name="dice_edit">%1$s · Editar</string>
+    <string name="custom_range">Intervalo 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, sen tirar</string>
+    <string name="roll_all_dice">Tirar %1$s</string>
+    <string name="hold_to_focus">Abrir a vista propia</string>
+    <string name="hold_to_see_total">Amosar o total</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Toca para volver</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Como se usa</string>
+    <string name="how_gestures_heading">Xestos</string>
+    <string name="how_works_heading">Como funciona</string>
+    <string name="how_tap_title">Toca para tirar</string>
+    <string name="how_tap_text">Toca un dado para tiralo. Nunha vista propia, toca a zona dos dados para tiralos todos á vez.</string>
+    <string name="how_switch_title">Cambiar de vista</string>
+    <string name="how_switch_text">Toca o título da parte superior para escoller unha vista de dados ou volver a «Todos os dados».</string>
+    <string name="how_focus_title">Mantén para enfocar</string>
+    <string name="how_focus_text">Mantén premido un dado en «Todos os dados» para abrir a súa vista propia.</string>
+    <string name="how_more_title">Máis dados</string>
+    <string name="how_more_text">Toca «Máis dados» para engadir outro dado e usa + e − para escoller cantos. Ao entrar en «Máis dados» ou «Editar» bórranse os resultados: estás a preparar unha nova tirada. Toca a zona dos dados para tirar e volver á vista simple.</string>
+    <string name="how_total_title">Mantén para ver o total</string>
+    <string name="how_total_text">Despois de tirar varios dados, mantén premida a zona dos dados para ver o total. Toca en calquera lugar ou en «Toca para volver» para volver aos teus dados.</string>
+    <string name="how_combine_title">Sumar tiradas</string>
+    <string name="how_combine_text">Combina dados distintos e os seus resultados coa función «Sumar tiradas».</string>
+    <string name="how_custom_title">Tirada propia</string>
+    <string name="how_custom_text">Usa «Propio» para obter un número dentro do intervalo que escollas.</string>
+    <string name="how_coin_title">Moeda</string>
+    <string name="how_coin_text">Unha moeda é un dado de dúas caras, 1 e 2. En Axustes podes amosalas como Cara e Cruz ou como números. Con varias moedas, mantén premido para ver o total.</string>
 </resources>

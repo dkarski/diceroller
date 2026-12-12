@@ -71,4 +71,37 @@
     <string name="privacy_data">Nastavení jsou uložena pouze v tomto telefonu a po odinstalování aplikace se smažou. Nic se neshromažďuje, neodesílá ani nesdílí s třetími stranami. Hody se neukládají.</string>
     <string name="about_legal">Právní informace</string>
     <string name="legal_notes">%1$s je nezávislá aplikace. Neobsahuje ochranné známky třetích stran.</string>
+    <string name="select_view">Vybrat zobrazení</string>
+    <string name="all_dice">Všechny kostky</string>
+    <string name="more_dice">Více kostek</string>
+    <string name="add_die">Přidat kostku</string>
+    <string name="remove_die">Odebrat kostku</string>
+    <string name="dice_edit">%1$s · Upravit</string>
+    <string name="custom_range">Rozsah 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nehozeno</string>
+    <string name="roll_all_dice">Hodit %1$s</string>
+    <string name="hold_to_focus">Otevřít vlastní zobrazení</string>
+    <string name="hold_to_see_total">Zobrazit součet</string>
+    <string name="total_title">Součet</string>
+    <string name="tap_to_return">Klepnutím se vrátíte</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Jak používat</string>
+    <string name="how_gestures_heading">Gesta</string>
+    <string name="how_works_heading">Jak to funguje</string>
+    <string name="how_tap_title">Klepnutím hodíte</string>
+    <string name="how_tap_text">Klepnutím na kostku s ní hodíte. Ve vlastním zobrazení klepnutím na oblast kostek hodíte všemi najednou.</string>
+    <string name="how_switch_title">Přepínání zobrazení</string>
+    <string name="how_switch_text">Klepnutím na název nahoře vyberete vlastní zobrazení kostek nebo se vrátíte na „Všechny kostky“.</string>
+    <string name="how_focus_title">Podržením vyberete</string>
+    <string name="how_focus_text">Podržte kostku v zobrazení „Všechny kostky“ a otevře se její vlastní zobrazení.</string>
+    <string name="how_more_title">Více kostek</string>
+    <string name="how_more_text">Klepnutím na „Více kostek“ přidáte další kostku a tlačítky + a − nastavíte jejich počet. Vstup do „Více kostek“ nebo „Upravit“ vymaže výsledky: připravujete nový hod. Klepnutím na oblast kostek hodíte a vrátíte se k jednoduchému zobrazení.</string>
+    <string name="how_total_title">Podržením zobrazíte součet</string>
+    <string name="how_total_text">Po hodu více kostkami podržte oblast kostek a uvidíte součet. Klepnutím kamkoli nebo na „Klepnutím se vrátíte“ se vrátíte ke kostkám.</string>
+    <string name="how_combine_title">Sčítat hody</string>
+    <string name="how_combine_text">Funkcí „Sčítat hody“ spojíte různé kostky a jejich výsledky.</string>
+    <string name="how_custom_title">Vlastní hod</string>
+    <string name="how_custom_text">Pomocí „Vlastní“ hodíte číslo ve zvoleném rozsahu.</string>
+    <string name="how_coin_title">Mince</string>
+    <string name="how_coin_text">Mince je kostka se dvěma stranami, 1 a 2. V Nastavení je můžete zobrazit jako Panna a Orel nebo jako čísla. U více mincí podržením zobrazíte jejich součet.</string>
 </resources>

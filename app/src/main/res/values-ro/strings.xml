@@ -70,4 +70,37 @@
     <string name="privacy_data">Setările sunt salvate doar pe acest telefon și sunt șterse când dezinstalați aplicația. Nimic nu este colectat, trimis sau partajat cu terți. Aruncările nu sunt salvate.</string>
     <string name="about_legal">Mențiuni legale</string>
     <string name="legal_notes">%1$s este o aplicație independentă. Nu conține mărci comerciale ale terților.</string>
+    <string name="select_view">Alege vizualizarea</string>
+    <string name="all_dice">Toate zarurile</string>
+    <string name="more_dice">Mai multe zaruri</string>
+    <string name="add_die">Adaugă un zar</string>
+    <string name="remove_die">Elimină un zar</string>
+    <string name="dice_edit">%1$s · Editează</string>
+    <string name="custom_range">Interval 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nearuncat</string>
+    <string name="roll_all_dice">Aruncă %1$s</string>
+    <string name="hold_to_focus">Deschide vizualizarea dedicată</string>
+    <string name="hold_to_see_total">Arată totalul</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Atinge pentru a reveni</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Mod de utilizare</string>
+    <string name="how_gestures_heading">Gesturi</string>
+    <string name="how_works_heading">Cum funcționează</string>
+    <string name="how_tap_title">Atinge pentru a arunca</string>
+    <string name="how_tap_text">Atinge un zar ca să-l arunci. Într-o vizualizare dedicată, atinge zona zarurilor ca să le arunci pe toate odată.</string>
+    <string name="how_switch_title">Schimbă vizualizarea</string>
+    <string name="how_switch_text">Atinge titlul din partea de sus a ecranului pentru a alege o vizualizare dedicată sau pentru a reveni la „Toate zarurile”.</string>
+    <string name="how_focus_title">Ține apăsat pentru a selecta</string>
+    <string name="how_focus_text">Ține apăsat un zar în „Toate zarurile” ca să deschizi vizualizarea lui dedicată.</string>
+    <string name="how_more_title">Mai multe zaruri</string>
+    <string name="how_more_text">Atinge „Mai multe zaruri” ca să adaugi un zar, apoi folosește + și − pentru a alege câte. Intrarea în „Mai multe zaruri” sau „Editează” șterge rezultatele: pregătești o aruncare nouă. Atinge zona zarurilor ca să arunci și să revii la vizualizarea simplă.</string>
+    <string name="how_total_title">Ține apăsat pentru total</string>
+    <string name="how_total_text">După ce arunci mai multe zaruri, ține apăsată zona zarurilor ca să vezi totalul. Atinge oriunde sau „Atinge pentru a reveni” ca să revii la zaruri.</string>
+    <string name="how_combine_title">Adună aruncările</string>
+    <string name="how_combine_text">Combină zaruri diferite și rezultatele lor cu funcția „Adună aruncările”.</string>
+    <string name="how_custom_title">Aruncare proprie</string>
+    <string name="how_custom_text">Folosește „Propriu” ca să arunci un număr din intervalul ales.</string>
+    <string name="how_coin_title">Monedă</string>
+    <string name="how_coin_text">O monedă este un zar cu două fețe, 1 și 2. În Setări le poți afișa ca Cap și Pajură sau ca numere. Cu mai multe monede, ține apăsat ca să vezi totalul.</string>
 </resources>

@@ -69,4 +69,37 @@
     <string name="privacy_data">Οι ρυθμίσεις αποθηκεύονται μόνο σε αυτό το τηλέφωνο και διαγράφονται όταν απεγκαταστήσετε την εφαρμογή. Τίποτα δεν συλλέγεται, δεν αποστέλλεται και δεν κοινοποιείται σε τρίτους. Οι ρίψεις δεν αποθηκεύονται.</string>
     <string name="about_legal">Νομικές σημειώσεις</string>
     <string name="legal_notes">Το %1$s είναι ανεξάρτητη εφαρμογή. Δεν περιέχει εμπορικά σήματα τρίτων.</string>
+    <string name="select_view">Επιλογή προβολής</string>
+    <string name="all_dice">Όλα τα ζάρια</string>
+    <string name="more_dice">Περισσότερα ζάρια</string>
+    <string name="add_die">Προσθήκη ζαριού</string>
+    <string name="remove_die">Αφαίρεση ζαριού</string>
+    <string name="dice_edit">%1$s · Επεξεργασία</string>
+    <string name="custom_range">Εύρος 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, δεν ρίχτηκε</string>
+    <string name="roll_all_dice">Ρίξε %1$s</string>
+    <string name="hold_to_focus">Άνοιγμα ξεχωριστής προβολής</string>
+    <string name="hold_to_see_total">Εμφάνιση αθροίσματος</string>
+    <string name="total_title">Άθροισμα</string>
+    <string name="tap_to_return">Πατήστε για επιστροφή</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Οδηγίες χρήσης</string>
+    <string name="how_gestures_heading">Χειρονομίες</string>
+    <string name="how_works_heading">Πώς λειτουργεί</string>
+    <string name="how_tap_title">Πατήστε για ρίψη</string>
+    <string name="how_tap_text">Πατήστε ένα ζάρι για να το ρίξετε. Σε ξεχωριστή προβολή, πατήστε την περιοχή των ζαριών για να ρίξετε όλα μαζί.</string>
+    <string name="how_switch_title">Αλλαγή προβολής</string>
+    <string name="how_switch_text">Πατήστε τον τίτλο στο πάνω μέρος της οθόνης για να επιλέξετε προβολή ζαριών ή να επιστρέψετε στο «Όλα τα ζάρια».</string>
+    <string name="how_focus_title">Πατήστε παρατεταμένα για εστίαση</string>
+    <string name="how_focus_text">Πατήστε παρατεταμένα ένα ζάρι στο «Όλα τα ζάρια» για να ανοίξει η ξεχωριστή του προβολή.</string>
+    <string name="how_more_title">Περισσότερα ζάρια</string>
+    <string name="how_more_text">Πατήστε «Περισσότερα ζάρια» για να προσθέσετε ένα ζάρι και ορίστε πόσα με τα + και −. Η είσοδος στο «Περισσότερα ζάρια» ή στο «Επεξεργασία» διαγράφει τα αποτελέσματα: ετοιμάζετε νέα ρίψη. Πατήστε την περιοχή των ζαριών για να ρίξετε και να επιστρέψετε στην απλή προβολή.</string>
+    <string name="how_total_title">Πατήστε παρατεταμένα για το άθροισμα</string>
+    <string name="how_total_text">Αφού ρίξετε αρκετά ζάρια, πατήστε παρατεταμένα την περιοχή των ζαριών για να δείτε το άθροισμα. Πατήστε οπουδήποτε ή «Πατήστε για επιστροφή» για να επιστρέψετε στα ζάρια σας.</string>
+    <string name="how_combine_title">Άθροισμα ρίψεων</string>
+    <string name="how_combine_text">Συνδυάστε διαφορετικά ζάρια και τα αποτελέσματά τους με τη λειτουργία «Άθροισμα ρίψεων».</string>
+    <string name="how_custom_title">Δική σου ρίψη</string>
+    <string name="how_custom_text">Χρησιμοποιήστε το «Δικό σου» για να ρίξετε έναν αριθμό στο εύρος που επιλέξατε.</string>
+    <string name="how_coin_title">Κέρμα</string>
+    <string name="how_coin_text">Το κέρμα είναι ένα ζάρι με δύο πλευρές, 1 και 2. Στις Ρυθμίσεις μπορείτε να τις εμφανίζετε ως «Κορόνα» και «Γράμματα» ή ως αριθμούς. Με περισσότερα κέρματα, πατήστε παρατεταμένα για το άθροισμα.</string>
 </resources>

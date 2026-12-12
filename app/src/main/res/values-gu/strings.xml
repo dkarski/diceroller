@@ -69,4 +69,37 @@
     <string name="privacy_data">સેટિંગ્સ ફક્ત આ જ ફોનમાં સચવાય છે અને ઍપ દૂર કરતાં ભૂંસાઈ જાય છે. કંઈ પણ એકત્ર, મોકલવામાં કે બીજા સાથે શેર કરવામાં આવતું નથી. ફેંકો સાચવવામાં આવતા નથી.</string>
     <string name="about_legal">કાનૂની માહિતી</string>
     <string name="legal_notes">%1$s એક સ્વતંત્ર ઍપ છે. તેમાં ત્રીજા પક્ષના ટ્રેડમાર્ક નથી.</string>
+    <string name="select_view">દૃશ્ય પસંદ કરો</string>
+    <string name="all_dice">બધા પાસા</string>
+    <string name="more_dice">વધુ પાસા</string>
+    <string name="add_die">પાસો ઉમેરો</string>
+    <string name="remove_die">પાસો કાઢો</string>
+    <string name="dice_edit">%1$s · સંપાદિત કરો</string>
+    <string name="custom_range">શ્રેણી 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ફેંક્યો નથી</string>
+    <string name="roll_all_dice">%1$s ફેંકો</string>
+    <string name="hold_to_focus">અલગ દૃશ્ય ખોલો</string>
+    <string name="hold_to_see_total">કુલ બતાવો</string>
+    <string name="total_title">કુલ</string>
+    <string name="tap_to_return">પાછા જવા માટે ટૅપ કરો</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ઉપયોગ કેવી રીતે કરવો</string>
+    <string name="how_gestures_heading">હાવભાવ</string>
+    <string name="how_works_heading">આ કેવી રીતે કામ કરે છે</string>
+    <string name="how_tap_title">ફેંકવા માટે ટૅપ કરો</string>
+    <string name="how_tap_text">પાસો ફેંકવા માટે તેના પર ટૅપ કરો. અલગ દૃશ્યમાં પાસાના વિસ્તાર પર ટૅપ કરવાથી બધા પાસા એકસાથે ફેંકાય છે.</string>
+    <string name="how_switch_title">દૃશ્ય બદલો</string>
+    <string name="how_switch_text">પાસાનું દૃશ્ય પસંદ કરવા અથવા «બધા પાસા» પર પાછા જવા માટે સ્ક્રીનની ઉપરના શીર્ષક પર ટૅપ કરો.</string>
+    <string name="how_focus_title">પસંદ કરવા માટે દબાવી રાખો</string>
+    <string name="how_focus_text">«બધા પાસા» માં કોઈ પાસાને દબાવી રાખો, તેનું અલગ દૃશ્ય ખુલશે.</string>
+    <string name="how_more_title">વધુ પાસા</string>
+    <string name="how_more_text">પાસો ઉમેરવા માટે «વધુ પાસા» પર ટૅપ કરો, પછી + અને − થી સંખ્યા નક્કી કરો. «વધુ પાસા» અથવા «સંપાદિત કરો» માં જવાથી પરિણામો ભૂંસાઈ જાય છે: તમે નવો ફેંક તૈયાર કરી રહ્યા છો. ફેંકવા અને સરળ દૃશ્ય પર પાછા ફરવા માટે પાસાના વિસ્તાર પર ટૅપ કરો.</string>
+    <string name="how_total_title">કુલ જોવા માટે દબાવી રાખો</string>
+    <string name="how_total_text">ઘણા પાસા ફેંક્યા પછી કુલ જોવા માટે પાસાના વિસ્તારને દબાવી રાખો. તમારા પાસા પર પાછા જવા માટે ગમે ત્યાં અથવા «પાછા જવા માટે ટૅપ કરો» પર ટૅપ કરો.</string>
+    <string name="how_combine_title">ફેંકોનો સરવાળો</string>
+    <string name="how_combine_text">«ફેંકોનો સરવાળો» સુવિધાથી જુદા જુદા પાસા અને તેમના પરિણામોને ભેગા કરો.</string>
+    <string name="how_custom_title">પોતાનો ફેંક</string>
+    <string name="how_custom_text">તમે પસંદ કરેલી શ્રેણીમાં સંખ્યા ફેંકવા માટે «પોતાનો» નો ઉપયોગ કરો.</string>
+    <string name="how_coin_title">સિક્કો</string>
+    <string name="how_coin_text">સિક્કો બે બાજુવાળો પાસો છે: 1 અને 2. સેટિંગ્સમાં તમે તેમને «છાપ» અને «કાંટો» અથવા સંખ્યા તરીકે બતાવી શકો છો. ઘણા સિક્કા હોય ત્યારે કુલ જોવા માટે દબાવી રાખો.</string>
 </resources>

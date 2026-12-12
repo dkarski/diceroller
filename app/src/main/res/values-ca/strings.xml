@@ -70,4 +70,37 @@
     <string name="privacy_data">La configuració es desa només en aquest telèfon i s\'esborra quan desinstal·les l\'app. No es recull, no s\'envia ni es comparteix res amb tercers. Les tirades no es desen.</string>
     <string name="about_legal">Avisos legals</string>
     <string name="legal_notes">%1$s és una app independent. No conté marques de tercers.</string>
+    <string name="select_view">Tria la vista</string>
+    <string name="all_dice">Tots els daus</string>
+    <string name="more_dice">Més daus</string>
+    <string name="add_die">Afegeix un dau</string>
+    <string name="remove_die">Treu un dau</string>
+    <string name="dice_edit">%1$s · Edita</string>
+    <string name="custom_range">Interval 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, sense tirar</string>
+    <string name="roll_all_dice">Tira %1$s</string>
+    <string name="hold_to_focus">Obre la vista pròpia</string>
+    <string name="hold_to_see_total">Mostra el total</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Toca per tornar</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Com s’usa</string>
+    <string name="how_gestures_heading">Gestos</string>
+    <string name="how_works_heading">Com funciona</string>
+    <string name="how_tap_title">Toca per tirar</string>
+    <string name="how_tap_text">Toca un dau per tirar-lo. En una vista pròpia, toca la zona dels daus per tirar-los tots alhora.</string>
+    <string name="how_switch_title">Canvia de vista</string>
+    <string name="how_switch_text">Toca el títol de la part superior per triar una vista de daus o tornar a «Tots els daus».</string>
+    <string name="how_focus_title">Mantén per enfocar</string>
+    <string name="how_focus_text">Mantén premut un dau a «Tots els daus» per obrir la seva vista pròpia.</string>
+    <string name="how_more_title">Més daus</string>
+    <string name="how_more_text">Toca «Més daus» per afegir un dau i fes servir + i − per triar-ne la quantitat. En entrar a «Més daus» o «Edita» s’esborren els resultats: prepares una nova tirada. Toca la zona dels daus per tirar i tornar a la vista simple.</string>
+    <string name="how_total_title">Mantén per veure el total</string>
+    <string name="how_total_text">Després de tirar diversos daus, mantén premuda la zona dels daus per veure’n el total. Toca en qualsevol lloc o a «Toca per tornar» per tornar als teus daus.</string>
+    <string name="how_combine_title">Suma les tirades</string>
+    <string name="how_combine_text">Combina daus diferents i els seus resultats amb la funció «Suma les tirades».</string>
+    <string name="how_custom_title">Tirada pròpia</string>
+    <string name="how_custom_text">Fes servir «Propi» per obtenir un número dins l’interval que triïs.</string>
+    <string name="how_coin_title">Moneda</string>
+    <string name="how_coin_text">Una moneda és un dau de dues cares, 1 i 2. A Configuració pots mostrar-les com a Cara i Creu o com a números. Amb diverses monedes, mantén premut per veure’n el total.</string>
 </resources>

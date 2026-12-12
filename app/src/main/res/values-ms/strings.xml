@@ -68,4 +68,37 @@
     <string name="privacy_data">Tetapan disimpan hanya pada telefon ini dan dipadam apabila anda menyahpasang aplikasi. Tiada apa-apa yang dikumpul, dihantar atau dikongsi dengan pihak ketiga. Balingan tidak disimpan.</string>
     <string name="about_legal">Nota undang-undang</string>
     <string name="legal_notes">%1$s ialah aplikasi bebas. Ia tidak mengandungi tanda dagangan pihak ketiga.</string>
+    <string name="select_view">Pilih paparan</string>
+    <string name="all_dice">Semua dadu</string>
+    <string name="more_dice">Lebih banyak dadu</string>
+    <string name="add_die">Tambah dadu</string>
+    <string name="remove_die">Alih keluar dadu</string>
+    <string name="dice_edit">%1$s · Edit</string>
+    <string name="custom_range">Julat 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, belum dibaling</string>
+    <string name="roll_all_dice">Baling %1$s</string>
+    <string name="hold_to_focus">Buka paparan khusus</string>
+    <string name="hold_to_see_total">Tunjukkan jumlah</string>
+    <string name="total_title">Jumlah</string>
+    <string name="tap_to_return">Ketik untuk kembali</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Cara menggunakan</string>
+    <string name="how_gestures_heading">Gerak isyarat</string>
+    <string name="how_works_heading">Cara ia berfungsi</string>
+    <string name="how_tap_title">Ketik untuk membaling</string>
+    <string name="how_tap_text">Ketik dadu untuk membalingnya. Dalam paparan khusus, ketik kawasan dadu untuk membaling semua dadu serentak.</string>
+    <string name="how_switch_title">Tukar paparan</string>
+    <string name="how_switch_text">Ketik tajuk di bahagian atas skrin untuk memilih paparan dadu khusus atau kembali ke “Semua dadu”.</string>
+    <string name="how_focus_title">Tekan lama untuk fokus</string>
+    <string name="how_focus_text">Tekan lama sebiji dadu dalam “Semua dadu” untuk membuka paparan khususnya.</string>
+    <string name="how_more_title">Lebih banyak dadu</string>
+    <string name="how_more_text">Ketik “Lebih banyak dadu” untuk menambah dadu, kemudian gunakan + dan − untuk menetapkan bilangannya. Memasuki “Lebih banyak dadu” atau “Edit” akan memadam keputusan: anda sedang menyediakan balingan baharu. Ketik kawasan dadu untuk membaling dan kembali ke paparan ringkas.</string>
+    <string name="how_total_title">Tekan lama untuk lihat jumlah</string>
+    <string name="how_total_text">Selepas membaling beberapa dadu, tekan lama kawasan dadu untuk melihat jumlahnya. Ketik di mana-mana atau “Ketik untuk kembali” untuk kembali ke dadu anda.</string>
+    <string name="how_combine_title">Jumlahkan balingan</string>
+    <string name="how_combine_text">Gabungkan dadu berbeza dan keputusannya dengan ciri “Jumlahkan balingan”.</string>
+    <string name="how_custom_title">Balingan tersuai</string>
+    <string name="how_custom_text">Gunakan “Tersuai” untuk membaling nombor dalam julat pilihan anda.</string>
+    <string name="how_coin_title">Syiling</string>
+    <string name="how_coin_text">Syiling ialah dadu dua sisi, 1 dan 2. Dalam Tetapan, anda boleh menunjukkannya sebagai Kepala dan Bunga atau sebagai nombor. Dengan beberapa syiling, tekan lama untuk melihat jumlahnya.</string>
 </resources>

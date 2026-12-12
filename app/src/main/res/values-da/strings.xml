@@ -69,4 +69,37 @@
     <string name="privacy_data">Dine indstillinger gemmes kun på denne telefon og slettes, når du afinstallerer appen. Intet indsamles, sendes eller deles med tredjeparter. Slag gemmes ikke.</string>
     <string name="about_legal">Juridiske oplysninger</string>
     <string name="legal_notes">%1$s er en uafhængig app. Den indeholder ingen tredjepartsvaremærker.</string>
+    <string name="select_view">Vælg visning</string>
+    <string name="all_dice">Alle terninger</string>
+    <string name="more_dice">Flere terninger</string>
+    <string name="add_die">Tilføj en terning</string>
+    <string name="remove_die">Fjern en terning</string>
+    <string name="dice_edit">%1$s · Rediger</string>
+    <string name="custom_range">Interval 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ikke slået</string>
+    <string name="roll_all_dice">Slå %1$s</string>
+    <string name="hold_to_focus">Åbn egen visning</string>
+    <string name="hold_to_see_total">Vis sum</string>
+    <string name="total_title">Sum</string>
+    <string name="tap_to_return">Tryk for at vende tilbage</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Sådan bruger du den</string>
+    <string name="how_gestures_heading">Bevægelser</string>
+    <string name="how_works_heading">Sådan virker det</string>
+    <string name="how_tap_title">Tryk for at slå</string>
+    <string name="how_tap_text">Tryk på en terning for at slå med den. I en egen visning slår du med alle terninger på én gang ved at trykke på terningeområdet.</string>
+    <string name="how_switch_title">Skift visning</string>
+    <string name="how_switch_text">Tryk på titlen øverst for at vælge en terningevisning eller vende tilbage til Alle terninger.</string>
+    <string name="how_focus_title">Hold nede for at fokusere</string>
+    <string name="how_focus_text">Hold en terning nede i Alle terninger for at åbne dens egen visning.</string>
+    <string name="how_more_title">Flere terninger</string>
+    <string name="how_more_text">Tryk på Flere terninger for at tilføje en terning, og brug + og − til at vælge antallet. Når du åbner Flere terninger eller Rediger, nulstilles resultaterne: du gør klar til et nyt slag. Tryk på terningeområdet for at slå og vende tilbage til den enkle visning.</string>
+    <string name="how_total_title">Hold nede for at se summen</string>
+    <string name="how_total_text">Når du har slået med flere terninger, kan du holde terningeområdet nede for at se summen. Tryk et vilkårligt sted eller på „Tryk for at vende tilbage“ for at vende tilbage til dine terninger.</string>
+    <string name="how_combine_title">Læg slag sammen</string>
+    <string name="how_combine_text">Kombinér forskellige terninger og deres resultater med funktionen „Læg slag sammen“.</string>
+    <string name="how_custom_title">Eget slag</string>
+    <string name="how_custom_text">Brug „Egen“ til at slå et tal inden for det interval, du vælger.</string>
+    <string name="how_coin_title">Mønt</string>
+    <string name="how_coin_text">En mønt er en terning med to sider, 1 og 2. I Indstillinger kan du vise dem som Krone og Plat eller som tal. Med flere mønter kan du holde nede for at se summen.</string>
 </resources>

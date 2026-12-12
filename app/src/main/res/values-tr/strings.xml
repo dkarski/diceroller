@@ -69,4 +69,37 @@
     <string name="privacy_data">Ayarlarınız yalnızca bu telefonda saklanır ve uygulamayı kaldırdığınızda silinir. Hiçbir şey toplanmaz, gönderilmez veya üçüncü taraflarla paylaşılmaz. Atışlar kaydedilmez.</string>
     <string name="about_legal">Yasal bilgiler</string>
     <string name="legal_notes">%1$s bağımsız bir uygulamadır. Üçüncü taraf ticari markaları içermez.</string>
+    <string name="select_view">Görünümü seç</string>
+    <string name="all_dice">Tüm zarlar</string>
+    <string name="more_dice">Daha fazla zar</string>
+    <string name="add_die">Zar ekle</string>
+    <string name="remove_die">Zarı kaldır</string>
+    <string name="dice_edit">%1$s · Düzenle</string>
+    <string name="custom_range">Aralık 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, atılmadı</string>
+    <string name="roll_all_dice">%1$s at</string>
+    <string name="hold_to_focus">Özel görünümü aç</string>
+    <string name="hold_to_see_total">Toplamı göster</string>
+    <string name="total_title">Toplam</string>
+    <string name="tap_to_return">Dönmek için dokunun</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Nasıl kullanılır</string>
+    <string name="how_gestures_heading">Hareketler</string>
+    <string name="how_works_heading">Nasıl çalışır</string>
+    <string name="how_tap_title">Atmak için dokunun</string>
+    <string name="how_tap_text">Atmak için bir zara dokunun. Özel görünümde zar alanına dokunarak hepsini birden atarsınız.</string>
+    <string name="how_switch_title">Görünüm değiştir</string>
+    <string name="how_switch_text">Bir zar görünümü seçmek veya “Tüm zarlar” görünümüne dönmek için ekranın üstündeki başlığa dokunun.</string>
+    <string name="how_focus_title">Odaklamak için basılı tutun</string>
+    <string name="how_focus_text">Özel görünümünü açmak için “Tüm zarlar” içinde bir zara basılı tutun.</string>
+    <string name="how_more_title">Daha fazla zar</string>
+    <string name="how_more_text">Zar eklemek için “Daha fazla zar” düğmesine dokunun, sayıyı + ve − ile ayarlayın. “Daha fazla zar” veya “Düzenle” açıldığında sonuçlar silinir: yeni bir atışa hazırlanıyorsunuz. Atmak ve basit görünüme dönmek için zar alanına dokunun.</string>
+    <string name="how_total_title">Toplamı görmek için basılı tutun</string>
+    <string name="how_total_text">Birden fazla zar attıktan sonra toplamı görmek için zar alanına basılı tutun. Zarlarınıza dönmek için herhangi bir yere veya “Dönmek için dokunun” düğmesine dokunun.</string>
+    <string name="how_combine_title">Atışları topla</string>
+    <string name="how_combine_text">“Atışları topla” özelliğiyle farklı zarları ve sonuçlarını birleştirin.</string>
+    <string name="how_custom_title">Kendi atışın</string>
+    <string name="how_custom_text">Seçtiğiniz aralıkta bir sayı atmak için “Özel” seçeneğini kullanın.</string>
+    <string name="how_coin_title">Yazı tura</string>
+    <string name="how_coin_text">Yazı tura, iki yüzü olan bir zardır: 1 ve 2. Ayarlar’da bunları Tura ve Yazı olarak ya da sayı olarak gösterebilirsiniz. Birden fazla madeni parada toplamı görmek için basılı tutun.</string>
 </resources>

@@ -70,4 +70,37 @@
     <string name="privacy_data">As definições ficam guardadas apenas neste telefone e são eliminadas quando desinstala a app. Nada é recolhido, enviado ou partilhado com terceiros. Os lançamentos não são guardados.</string>
     <string name="about_legal">Notas legais</string>
     <string name="legal_notes">%1$s é uma app independente. Não contém marcas de terceiros.</string>
+    <string name="select_view">Escolher vista</string>
+    <string name="all_dice">Todos os dados</string>
+    <string name="more_dice">Mais dados</string>
+    <string name="add_die">Adicionar um dado</string>
+    <string name="remove_die">Remover um dado</string>
+    <string name="dice_edit">%1$s · Editar</string>
+    <string name="custom_range">Intervalo 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, não lançado</string>
+    <string name="roll_all_dice">Lançar %1$s</string>
+    <string name="hold_to_focus">Abrir vista dedicada</string>
+    <string name="hold_to_see_total">Mostrar total</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Toque para voltar</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Como usar</string>
+    <string name="how_gestures_heading">Gestos</string>
+    <string name="how_works_heading">Como funciona</string>
+    <string name="how_tap_title">Toque para lançar</string>
+    <string name="how_tap_text">Toque num dado para o lançar. Numa vista dedicada, toque na área dos dados para lançar todos de uma vez.</string>
+    <string name="how_switch_title">Mudar de vista</string>
+    <string name="how_switch_text">Toque no título no topo do ecrã para escolher uma vista dedicada ou voltar a «Todos os dados».</string>
+    <string name="how_focus_title">Mantenha para focar</string>
+    <string name="how_focus_text">Mantenha premido um dado em «Todos os dados» para abrir a sua vista dedicada.</string>
+    <string name="how_more_title">Mais dados</string>
+    <string name="how_more_text">Toque em «Mais dados» para adicionar outro dado e use + e − para definir quantos. Ao entrar em «Mais dados» ou «Editar», os resultados são apagados: está a preparar um novo lançamento. Toque na área dos dados para lançar e voltar à vista simples.</string>
+    <string name="how_total_title">Mantenha para ver o total</string>
+    <string name="how_total_text">Depois de lançar vários dados, mantenha premida a área dos dados para ver o total. Toque em qualquer lugar ou em «Toque para voltar» para voltar aos seus dados.</string>
+    <string name="how_combine_title">Somar lançamentos</string>
+    <string name="how_combine_text">Combine dados diferentes e os seus resultados com a função «Somar lançamentos».</string>
+    <string name="how_custom_title">Lançamento próprio</string>
+    <string name="how_custom_text">Use «Próprio» para obter um número no intervalo que escolher.</string>
+    <string name="how_coin_title">Moeda</string>
+    <string name="how_coin_text">Uma moeda é um dado de dois lados, 1 e 2. Nas Definições pode mostrá-las como Cara e Coroa ou como números. Com várias moedas, mantenha premido para ver o total.</string>
 </resources>

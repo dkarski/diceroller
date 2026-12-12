@@ -69,4 +69,37 @@
     <string name="privacy_data">Inställningarna sparas bara på den här telefonen och raderas när du avinstallerar appen. Inget samlas in, skickas eller delas med tredje part. Slag sparas inte.</string>
     <string name="about_legal">Juridisk information</string>
     <string name="legal_notes">%1$s är en oberoende app. Den innehåller inga varumärken från tredje part.</string>
+    <string name="select_view">Välj vy</string>
+    <string name="all_dice">Alla tärningar</string>
+    <string name="more_dice">Fler tärningar</string>
+    <string name="add_die">Lägg till en tärning</string>
+    <string name="remove_die">Ta bort en tärning</string>
+    <string name="dice_edit">%1$s · Redigera</string>
+    <string name="custom_range">Intervall 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, inte slagen</string>
+    <string name="roll_all_dice">Slå %1$s</string>
+    <string name="hold_to_focus">Öppna egen vy</string>
+    <string name="hold_to_see_total">Visa summa</string>
+    <string name="total_title">Summa</string>
+    <string name="tap_to_return">Tryck för att gå tillbaka</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Så använder du den</string>
+    <string name="how_gestures_heading">Gester</string>
+    <string name="how_works_heading">Så fungerar det</string>
+    <string name="how_tap_title">Tryck för att slå</string>
+    <string name="how_tap_text">Tryck på en tärning för att slå med den. I en egen vy slår du alla tärningar på en gång genom att trycka på tärningsytan.</string>
+    <string name="how_switch_title">Byt vy</string>
+    <string name="how_switch_text">Tryck på titeln högst upp för att välja en tärningsvy eller gå tillbaka till Alla tärningar.</string>
+    <string name="how_focus_title">Håll ned för att fokusera</string>
+    <string name="how_focus_text">Håll ned en tärning i Alla tärningar för att öppna dess egen vy.</string>
+    <string name="how_more_title">Fler tärningar</string>
+    <string name="how_more_text">Tryck på Fler tärningar för att lägga till en tärning och använd + och − för att välja antal. När du öppnar Fler tärningar eller Redigera rensas resultaten: du förbereder ett nytt slag. Tryck på tärningsytan för att slå och gå tillbaka till den enkla vyn.</string>
+    <string name="how_total_title">Håll ned för att se summan</string>
+    <string name="how_total_text">När du har slagit flera tärningar kan du hålla ned tärningsytan för att se summan. Tryck var som helst eller på ”Tryck för att gå tillbaka” för att gå tillbaka till tärningarna.</string>
+    <string name="how_combine_title">Lägg ihop slag</string>
+    <string name="how_combine_text">Kombinera olika tärningar och deras resultat med funktionen ”Lägg ihop slag”.</string>
+    <string name="how_custom_title">Eget slag</string>
+    <string name="how_custom_text">Använd ”Egen” för att slå ett tal inom det intervall du väljer.</string>
+    <string name="how_coin_title">Mynt</string>
+    <string name="how_coin_text">Ett mynt är en tärning med två sidor, 1 och 2. I Inställningar kan du visa dem som Krona och Klave eller som siffror. Med flera mynt kan du hålla ned för att se summan.</string>
 </resources>

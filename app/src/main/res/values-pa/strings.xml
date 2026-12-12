@@ -69,4 +69,37 @@
     <string name="privacy_data">ਸੈਟਿੰਗਾਂ ਸਿਰਫ਼ ਇਸੇ ਫ਼ੋਨ ਵਿੱਚ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਐਪ ਹਟਾਉਣ \'ਤੇ ਮਿਟ ਜਾਂਦੀਆਂ ਹਨ। ਕੁਝ ਵੀ ਇਕੱਠਾ, ਭੇਜਿਆ ਜਾਂ ਕਿਸੇ ਨਾਲ ਸਾਂਝਾ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ। ਸੁੱਟਾਂ ਸੰਭਾਲੀਆਂ ਨਹੀਂ ਜਾਂਦੀਆਂ।</string>
     <string name="about_legal">ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ</string>
     <string name="legal_notes">%1$s ਇੱਕ ਸੁਤੰਤਰ ਐਪ ਹੈ। ਇਸ ਵਿੱਚ ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦੇ ਟ੍ਰੇਡਮਾਰਕ ਨਹੀਂ ਹਨ।</string>
+    <string name="select_view">ਦ੍ਰਿਸ਼ ਚੁਣੋ</string>
+    <string name="all_dice">ਸਾਰੇ ਪਾਸੇ</string>
+    <string name="more_dice">ਹੋਰ ਪਾਸੇ</string>
+    <string name="add_die">ਪਾਸਾ ਜੋੜੋ</string>
+    <string name="remove_die">ਪਾਸਾ ਹਟਾਓ</string>
+    <string name="dice_edit">%1$s · ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="custom_range">ਹੱਦ 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ਸੁੱਟਿਆ ਨਹੀਂ</string>
+    <string name="roll_all_dice">%1$s ਸੁੱਟੋ</string>
+    <string name="hold_to_focus">ਵੱਖਰਾ ਦ੍ਰਿਸ਼ ਖੋਲ੍ਹੋ</string>
+    <string name="hold_to_see_total">ਜੋੜ ਦਿਖਾਓ</string>
+    <string name="total_title">ਜੋੜ</string>
+    <string name="tap_to_return">ਵਾਪਸ ਜਾਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ਵਰਤੋਂ ਕਿਵੇਂ ਕਰੀਏ</string>
+    <string name="how_gestures_heading">ਇਸ਼ਾਰੇ</string>
+    <string name="how_works_heading">ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ</string>
+    <string name="how_tap_title">ਸੁੱਟਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="how_tap_text">ਪਾਸਾ ਸੁੱਟਣ ਲਈ ਉਸ ਉੱਤੇ ਟੈਪ ਕਰੋ। ਵੱਖਰੇ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਪਾਸਿਆਂ ਦੇ ਖੇਤਰ ਉੱਤੇ ਟੈਪ ਕਰਨ ਨਾਲ ਸਾਰੇ ਇਕੱਠੇ ਸੁੱਟੇ ਜਾਂਦੇ ਹਨ।</string>
+    <string name="how_switch_title">ਦ੍ਰਿਸ਼ ਬਦਲੋ</string>
+    <string name="how_switch_text">ਪਾਸਿਆਂ ਦਾ ਦ੍ਰਿਸ਼ ਚੁਣਨ ਜਾਂ «ਸਾਰੇ ਪਾਸੇ» ਉੱਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਸਕ੍ਰੀਨ ਦੇ ਉੱਪਰਲੇ ਸਿਰਲੇਖ ਉੱਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="how_focus_title">ਚੁਣਨ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ</string>
+    <string name="how_focus_text">«ਸਾਰੇ ਪਾਸੇ» ਵਿੱਚ ਕਿਸੇ ਪਾਸੇ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ, ਉਸਦਾ ਵੱਖਰਾ ਦ੍ਰਿਸ਼ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ।</string>
+    <string name="how_more_title">ਹੋਰ ਪਾਸੇ</string>
+    <string name="how_more_text">ਪਾਸਾ ਜੋੜਨ ਲਈ «ਹੋਰ ਪਾਸੇ» ਉੱਤੇ ਟੈਪ ਕਰੋ, ਫਿਰ + ਅਤੇ − ਨਾਲ ਗਿਣਤੀ ਤੈਅ ਕਰੋ। «ਹੋਰ ਪਾਸੇ» ਜਾਂ «ਸੰਪਾਦਿਤ ਕਰੋ» ਵਿੱਚ ਜਾਣ ਨਾਲ ਨਤੀਜੇ ਮਿਟ ਜਾਂਦੇ ਹਨ: ਤੁਸੀਂ ਨਵੀਂ ਸੁੱਟ ਤਿਆਰ ਕਰ ਰਹੇ ਹੋ। ਸੁੱਟਣ ਅਤੇ ਸਧਾਰਨ ਦ੍ਰਿਸ਼ ਉੱਤੇ ਵਾਪਸ ਆਉਣ ਲਈ ਪਾਸਿਆਂ ਦੇ ਖੇਤਰ ਉੱਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="how_total_title">ਜੋੜ ਦੇਖਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ</string>
+    <string name="how_total_text">ਕਈ ਪਾਸੇ ਸੁੱਟਣ ਤੋਂ ਬਾਅਦ ਜੋੜ ਦੇਖਣ ਲਈ ਪਾਸਿਆਂ ਦੇ ਖੇਤਰ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ। ਆਪਣੇ ਪਾਸਿਆਂ ਉੱਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਕਿਤੇ ਵੀ ਜਾਂ «ਵਾਪਸ ਜਾਣ ਲਈ ਟੈਪ ਕਰੋ» ਉੱਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="how_combine_title">ਸੁੱਟਾਂ ਜੋੜੋ</string>
+    <string name="how_combine_text">«ਸੁੱਟਾਂ ਜੋੜੋ» ਵਿਸ਼ੇਸ਼ਤਾ ਨਾਲ ਵੱਖ-ਵੱਖ ਪਾਸਿਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਨਤੀਜਿਆਂ ਨੂੰ ਜੋੜੋ।</string>
+    <string name="how_custom_title">ਆਪਣੀ ਸੁੱਟ</string>
+    <string name="how_custom_text">ਆਪਣੀ ਚੁਣੀ ਹੱਦ ਵਿੱਚ ਅੰਕ ਸੁੱਟਣ ਲਈ «ਆਪਣਾ» ਵਰਤੋ।</string>
+    <string name="how_coin_title">ਸਿੱਕਾ</string>
+    <string name="how_coin_text">ਸਿੱਕਾ ਦੋ ਪਾਸਿਆਂ ਵਾਲਾ ਪਾਸਾ ਹੈ: 1 ਅਤੇ 2। ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤੁਸੀਂ ਇਨ੍ਹਾਂ ਨੂੰ «ਚਿੱਤ» ਅਤੇ «ਪੱਟ» ਜਾਂ ਅੰਕਾਂ ਵਜੋਂ ਦਿਖਾ ਸਕਦੇ ਹੋ। ਕਈ ਸਿੱਕਿਆਂ ਨਾਲ ਜੋੜ ਦੇਖਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ।</string>
 </resources>

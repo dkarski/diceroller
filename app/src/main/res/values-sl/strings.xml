@@ -71,4 +71,37 @@
     <string name="privacy_data">Nastavitve so shranjene samo v tem telefonu in se izbrišejo, ko odstranite aplikacijo. Nič se ne zbira, pošilja ali deli s tretjimi osebami. Meti se ne shranjujejo.</string>
     <string name="about_legal">Pravna obvestila</string>
     <string name="legal_notes">%1$s je neodvisna aplikacija. Ne vsebuje blagovnih znamk tretjih oseb.</string>
+    <string name="select_view">Izberi pogled</string>
+    <string name="all_dice">Vse kocke</string>
+    <string name="more_dice">Več kock</string>
+    <string name="add_die">Dodaj kocko</string>
+    <string name="remove_die">Odstrani kocko</string>
+    <string name="dice_edit">%1$s · Uredi</string>
+    <string name="custom_range">Obseg 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, ni vržena</string>
+    <string name="roll_all_dice">Vrzi %1$s</string>
+    <string name="hold_to_focus">Odpri poseben pogled</string>
+    <string name="hold_to_see_total">Pokaži vsoto</string>
+    <string name="total_title">Vsota</string>
+    <string name="tap_to_return">Tapnite za vrnitev</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Kako uporabljati</string>
+    <string name="how_gestures_heading">Kretnje</string>
+    <string name="how_works_heading">Kako deluje</string>
+    <string name="how_tap_title">Tapnite za met</string>
+    <string name="how_tap_text">Tapnite kocko, da jo vržete. V posebnem pogledu s tapom na območje kock vržete vse naenkrat.</string>
+    <string name="how_switch_title">Zamenjava pogleda</string>
+    <string name="how_switch_text">Tapnite naslov na vrhu zaslona, da izberete pogled kock ali se vrnete na »Vse kocke«.</string>
+    <string name="how_focus_title">Pridržite za izbiro</string>
+    <string name="how_focus_text">Pridržite kocko v pogledu »Vse kocke«, da odprete njen poseben pogled.</string>
+    <string name="how_more_title">Več kock</string>
+    <string name="how_more_text">Tapnite »Več kock«, da dodate kocko, nato s + in − nastavite število. Ob vstopu v »Več kock« ali »Uredi« se rezultati izbrišejo: pripravljate nov met. Tapnite območje kock, da vržete in se vrnete na preprost pogled.</string>
+    <string name="how_total_title">Pridržite za vsoto</string>
+    <string name="how_total_text">Po metu več kock pridržite območje kock, da vidite vsoto. Tapnite kamor koli ali »Tapnite za vrnitev«, da se vrnete h kockam.</string>
+    <string name="how_combine_title">Seštej mete</string>
+    <string name="how_combine_text">Z »Seštej mete« združite različne kocke in njihove rezultate.</string>
+    <string name="how_custom_title">Lasten met</string>
+    <string name="how_custom_text">Z »Svoja« vržete število v izbranem obsegu.</string>
+    <string name="how_coin_title">Kovanec</string>
+    <string name="how_coin_text">Kovanec je kocka z dvema stranema, 1 in 2. V Nastavitvah ju lahko prikažete kot Grb in Cifra ali kot števili. Pri več kovancih pridržite za ogled vsote.</string>
 </resources>

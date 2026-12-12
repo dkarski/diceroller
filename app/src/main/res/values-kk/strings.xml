@@ -69,4 +69,37 @@
     <string name="privacy_data">Параметрлер тек осы телефонда сақталады және қолданбаны жойғанда өшіріледі. Ешнәрсе жиналмайды, жіберілмейді және үшінші тұлғаларға берілмейді. Лақтырулар сақталмайды.</string>
     <string name="about_legal">Құқықтық ақпарат</string>
     <string name="legal_notes">%1$s — тәуелсіз қолданба. Ол үшінші тараптың сауда белгілерін қамтымайды.</string>
+    <string name="select_view">Көріністі таңдау</string>
+    <string name="all_dice">Барлық сүйек</string>
+    <string name="more_dice">Көбірек сүйек</string>
+    <string name="add_die">Сүйек қосу</string>
+    <string name="remove_die">Сүйекті алып тастау</string>
+    <string name="dice_edit">%1$s · Өзгерту</string>
+    <string name="custom_range">Ауқым 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, лақтырылмаған</string>
+    <string name="roll_all_dice">%1$s лақтыру</string>
+    <string name="hold_to_focus">Жеке көріністі ашу</string>
+    <string name="hold_to_see_total">Қосындыны көрсету</string>
+    <string name="total_title">Қосынды</string>
+    <string name="tap_to_return">Қайту үшін түртіңіз</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Қалай қолданылады</string>
+    <string name="how_gestures_heading">Ым-ишаралар</string>
+    <string name="how_works_heading">Қалай жұмыс істейді</string>
+    <string name="how_tap_title">Лақтыру үшін түртіңіз</string>
+    <string name="how_tap_text">Сүйекті лақтыру үшін оны түртіңіз. Жеке көріністе сүйектер аймағын түртсеңіз, барлығы бірден лақтырылады.</string>
+    <string name="how_switch_title">Көріністі ауыстыру</string>
+    <string name="how_switch_text">Сүйек көрінісін таңдау немесе «Барлық сүйек» көрінісіне оралу үшін экранның жоғарғы жағындағы атауды түртіңіз.</string>
+    <string name="how_focus_title">Таңдау үшін басып тұрыңыз</string>
+    <string name="how_focus_text">«Барлық сүйек» ішінде сүйекті басып тұрсаңыз, оның жеке көрінісі ашылады.</string>
+    <string name="how_more_title">Көбірек сүйек</string>
+    <string name="how_more_text">Сүйек қосу үшін «Көбірек сүйек» түймесін түртіп, санын + және − арқылы орнатыңыз. «Көбірек сүйек» немесе «Өзгерту» ашылғанда нәтижелер өшеді: сіз жаңа лақтыруға дайындалып жатырсыз. Лақтыру және қарапайым көрінімге оралу үшін сүйектер аймағын түртіңіз.</string>
+    <string name="how_total_title">Қосындыны көру үшін басып тұрыңыз</string>
+    <string name="how_total_text">Бірнеше сүйекті лақтырғаннан кейін қосындыны көру үшін сүйектер аймағын басып тұрыңыз. Сүйектерге оралу үшін кез келген жерді немесе «Қайту үшін түртіңіз» түртіңіз.</string>
+    <string name="how_combine_title">Лақтыруларды қосу</string>
+    <string name="how_combine_text">«Лақтыруларды қосу» функциясы арқылы әртүрлі сүйектерді және олардың нәтижелерін біріктіріңіз.</string>
+    <string name="how_custom_title">Өз лақтыруым</string>
+    <string name="how_custom_text">Таңдалған ауқымнан сан лақтыру үшін «Өзім» пайдаланыңыз.</string>
+    <string name="how_coin_title">Тиын</string>
+    <string name="how_coin_text">Тиын — екі жағы бар сүйек: 1 және 2. Параметрлерде оларды «Елтаңба» және «Сан» немесе сандар ретінде көрсетуге болады. Бірнеше тиын болса, қосындыны көру үшін басып тұрыңыз.</string>
 </resources>

@@ -68,4 +68,37 @@
     <string name="privacy_data">設定只會儲存在這支手機上，解除安裝 App 時會一併刪除。不會收集、傳送或與第三方分享任何內容。擲骰結果不會儲存。</string>
     <string name="about_legal">法律聲明</string>
     <string name="legal_notes">%1$s 是一款獨立 App，不含任何第三方商標。</string>
+    <string name="select_view">選擇檢視</string>
+    <string name="all_dice">全部骰子</string>
+    <string name="more_dice">更多骰子</string>
+    <string name="add_die">新增骰子</string>
+    <string name="remove_die">移除骰子</string>
+    <string name="dice_edit">%1$s · 編輯</string>
+    <string name="custom_range">範圍 1–%1$d</string>
+    <string name="die_not_rolled">%1$s，尚未擲出</string>
+    <string name="roll_all_dice">擲 %1$s</string>
+    <string name="hold_to_focus">開啟專屬檢視</string>
+    <string name="hold_to_see_total">顯示總計</string>
+    <string name="total_title">總計</string>
+    <string name="tap_to_return">點一下以返回</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">使用方式</string>
+    <string name="how_gestures_heading">手勢</string>
+    <string name="how_works_heading">運作方式</string>
+    <string name="how_tap_title">點一下以擲骰</string>
+    <string name="how_tap_text">點一下骰子即可擲出。在專屬檢視中，點一下骰子區域可一次擲出所有骰子。</string>
+    <string name="how_switch_title">切換檢視</string>
+    <string name="how_switch_text">點一下螢幕頂端的標題，可選擇專屬骰子檢視或返回「全部骰子」。</string>
+    <string name="how_focus_title">長按以聚焦</string>
+    <string name="how_focus_text">在「全部骰子」中長按某顆骰子，可開啟它的專屬檢視。</string>
+    <string name="how_more_title">更多骰子</string>
+    <string name="how_more_text">點一下「更多骰子」新增骰子，再用 + 和 − 設定數量。進入「更多骰子」或「編輯」會清除結果：你正在準備新的一輪擲骰。點一下骰子區域即可擲骰並回到簡易檢視。</string>
+    <string name="how_total_title">長按查看總計</string>
+    <string name="how_total_text">擲出多顆骰子後，長按骰子區域即可查看總計。點一下任意位置或「點一下以返回」可回到骰子。</string>
+    <string name="how_combine_title">合計點數</string>
+    <string name="how_combine_text">使用「合計點數」功能，可將不同的骰子及其結果合併計算。</string>
+    <string name="how_custom_title">自訂擲骰</string>
+    <string name="how_custom_text">使用「自訂」可在你選定的範圍內擲出一個數字。</string>
+    <string name="how_coin_title">硬幣</string>
+    <string name="how_coin_text">硬幣是只有兩面的骰子，點數為 1 和 2。你可以在設定中將它們顯示為「正面」和「反面」或數字。有多枚硬幣時，長按可查看總計。</string>
 </resources>

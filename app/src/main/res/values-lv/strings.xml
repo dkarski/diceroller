@@ -70,4 +70,37 @@
     <string name="privacy_data">Iestatījumi tiek saglabāti tikai šajā tālrunī un tiek dzēsti, kad atinstalējat lietotni. Nekas netiek vākts, sūtīts vai kopīgots ar trešajām personām. Metieni netiek saglabāti.</string>
     <string name="about_legal">Juridiskā informācija</string>
     <string name="legal_notes">%1$s ir neatkarīga lietotne. Tā nesatur trešo personu preču zīmes.</string>
+    <string name="select_view">Izvēlēties skatu</string>
+    <string name="all_dice">Visi kauliņi</string>
+    <string name="more_dice">Vairāk kauliņu</string>
+    <string name="add_die">Pievienot kauliņu</string>
+    <string name="remove_die">Noņemt kauliņu</string>
+    <string name="dice_edit">%1$s · Rediģēt</string>
+    <string name="custom_range">Diapazons 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nav mests</string>
+    <string name="roll_all_dice">Mest %1$s</string>
+    <string name="hold_to_focus">Atvērt atsevišķo skatu</string>
+    <string name="hold_to_see_total">Rādīt summu</string>
+    <string name="total_title">Summa</string>
+    <string name="tap_to_return">Pieskarieties, lai atgrieztos</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Lietošanas pamācība</string>
+    <string name="how_gestures_heading">Žesti</string>
+    <string name="how_works_heading">Kā tas darbojas</string>
+    <string name="how_tap_title">Pieskarieties, lai mestu</string>
+    <string name="how_tap_text">Pieskarieties kauliņam, lai to mestu. Atsevišķajā skatā, pieskaroties kauliņu laukumam, tiek mesti visi kauliņi reizē.</string>
+    <string name="how_switch_title">Skata maiņa</string>
+    <string name="how_switch_text">Pieskarieties virsrakstam ekrāna augšdaļā, lai izvēlētos kauliņu skatu vai atgrieztos pie „Visi kauliņi”.</string>
+    <string name="how_focus_title">Turiet, lai izvēlētos</string>
+    <string name="how_focus_text">Turiet kauliņu skatā „Visi kauliņi”, lai atvērtu tā atsevišķo skatu.</string>
+    <string name="how_more_title">Vairāk kauliņu</string>
+    <string name="how_more_text">Pieskarieties „Vairāk kauliņu”, lai pievienotu kauliņu, un ar + un − iestatiet to skaitu. Atverot „Vairāk kauliņu” vai „Rediģēt”, rezultāti tiek dzēsti: jūs gatavojat jaunu metienu. Pieskarieties kauliņu laukumam, lai mestu un atgrieztos vienkāršajā skatā.</string>
+    <string name="how_total_title">Turiet, lai redzētu summu</string>
+    <string name="how_total_text">Pēc vairāku kauliņu mešanas turiet kauliņu laukumu, lai redzētu summu. Pieskarieties jebkur vai „Pieskarieties, lai atgrieztos”, lai atgrieztos pie kauliņiem.</string>
+    <string name="how_combine_title">Saskaitīt metienus</string>
+    <string name="how_combine_text">Apvienojiet dažādus kauliņus un to rezultātus ar funkciju „Saskaitīt metienus”.</string>
+    <string name="how_custom_title">Savs metiens</string>
+    <string name="how_custom_text">Izmantojiet „Savs”, lai mestu skaitli izvēlētajā diapazonā.</string>
+    <string name="how_coin_title">Monēta</string>
+    <string name="how_coin_text">Monēta ir kauliņš ar divām pusēm — 1 un 2. Iestatījumos tās var rādīt kā Ģerbonis un Cipars vai kā skaitļus. Ar vairākām monētām turiet, lai redzētu summu.</string>
 </resources>

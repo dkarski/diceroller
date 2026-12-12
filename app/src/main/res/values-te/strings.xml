@@ -69,4 +69,37 @@
     <string name="privacy_data">సెట్టింగ్‌లు ఈ ఫోన్‌లో మాత్రమే సేవ్ అవుతాయి, యాప్‌ను తీసివేసినప్పుడు తొలగిపోతాయి. ఏదీ సేకరించబడదు, పంపబడదు లేదా ఇతరులతో షేర్ చేయబడదు. విసరడాలు సేవ్ చేయబడవు.</string>
     <string name="about_legal">చట్టపరమైన సమాచారం</string>
     <string name="legal_notes">%1$s ఒక స్వతంత్ర యాప్. ఇందులో మూడవ పక్ష ట్రేడ్‌మార్క్‌లు లేవు.</string>
+    <string name="select_view">వీక్షణం ఎంచుకోండి</string>
+    <string name="all_dice">అన్ని పాచికలు</string>
+    <string name="more_dice">మరిన్ని పాచికలు</string>
+    <string name="add_die">పాచిక జోడించు</string>
+    <string name="remove_die">పాచిక తీసివేయి</string>
+    <string name="dice_edit">%1$s · సవరించు</string>
+    <string name="custom_range">పరిధి 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, విసరలేదు</string>
+    <string name="roll_all_dice">%1$s విసరండి</string>
+    <string name="hold_to_focus">ప్రత్యేక వీక్షణం తెరువు</string>
+    <string name="hold_to_see_total">మొత్తం చూపించు</string>
+    <string name="total_title">మొత్తం</string>
+    <string name="tap_to_return">తిరిగి వెళ్లడానికి నొక్కండి</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">ఎలా ఉపయోగించాలి</string>
+    <string name="how_gestures_heading">సంజ్ఞలు</string>
+    <string name="how_works_heading">ఇది ఎలా పనిచేస్తుంది</string>
+    <string name="how_tap_title">విసరడానికి నొక్కండి</string>
+    <string name="how_tap_text">పాచికను విసరడానికి దాన్ని నొక్కండి. ప్రత్యేక వీక్షణంలో పాచికల ప్రాంతాన్ని నొక్కితే అన్నీ ఒకేసారి విసురుతాయి.</string>
+    <string name="how_switch_title">వీక్షణం మార్చు</string>
+    <string name="how_switch_text">పాచికల వీక్షణం ఎంచుకోవడానికి లేదా «అన్ని పాచికలు» కి తిరిగి వెళ్లడానికి స్క్రీన్ పైన ఉన్న శీర్షికను నొక్కండి.</string>
+    <string name="how_focus_title">ఎంచుకోవడానికి నొక్కి పట్టండి</string>
+    <string name="how_focus_text">«అన్ని పాచికలు» లో పాచికను నొక్కి పట్టితే దాని ప్రత్యేక వీక్షణం తెరుచుకుంటుంది.</string>
+    <string name="how_more_title">మరిన్ని పాచికలు</string>
+    <string name="how_more_text">పాచిక జోడించడానికి «మరిన్ని పాచికలు» నొక్కండి, తర్వాత + మరియు − తో సంఖ్యను సెట్ చేయండి. «మరిన్ని పాచికలు» లేదా «సవరించు» తెరిచినప్పుడు ఫలితాలు తొలగిపోతాయి: మీరు కొత్త విసురుకు సిద్ధమవుతున్నారు. విసరడానికి, సాధారణ వీక్షణానికి తిరిగి రావడానికి పాచికల ప్రాంతాన్ని నొక్కండి.</string>
+    <string name="how_total_title">మొత్తం చూడటానికి నొక్కి పట్టండి</string>
+    <string name="how_total_text">అనేక పాచికలు విసిరిన తర్వాత మొత్తం చూడటానికి పాచికల ప్రాంతాన్ని నొక్కి పట్టండి. మీ పాచికలకు తిరిగి వెళ్లడానికి ఎక్కడైనా లేదా «తిరిగి వెళ్లడానికి నొక్కండి» నొక్కండి.</string>
+    <string name="how_combine_title">విసరడాలను కూడండి</string>
+    <string name="how_combine_text">«విసరడాలను కూడండి» ఫీచర్‌తో వేర్వేరు పాచికలను, వాటి ఫలితాలను కలపండి.</string>
+    <string name="how_custom_title">సొంత విసురు</string>
+    <string name="how_custom_text">మీరు ఎంచుకున్న పరిధిలో సంఖ్యను విసరడానికి «సొంతం» ఉపయోగించండి.</string>
+    <string name="how_coin_title">నాణెం</string>
+    <string name="how_coin_text">నాణెం రెండు వైపులున్న పాచిక: 1 మరియు 2. సెట్టింగ్‌లలో వాటిని «బొమ్మ» మరియు «బొరుసు» గా లేదా సంఖ్యలుగా చూపవచ్చు. అనేక నాణేలు ఉన్నప్పుడు మొత్తం చూడటానికి నొక్కి పట్టండి.</string>
 </resources>

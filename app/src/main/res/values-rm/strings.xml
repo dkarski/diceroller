@@ -69,4 +69,37 @@
     <string name="privacy_data">Ils parameters vegnan memorisads mo sin quest telefon e vegnan stizzads cura che ti deinstalleschas l\'app. Nagut na vegn rimnà, tramess u partà cun terzas persunas. Ils trairs na vegnan betg memorisads.</string>
     <string name="about_legal">Indicaziuns giuridicas</string>
     <string name="legal_notes">%1$s è ina app independenta. Ella na cuntegna naginas marcas da terzas persunas.</string>
+    <string name="select_view">Tscherner la vista</string>
+    <string name="all_dice">Tut ils dads</string>
+    <string name="more_dice">Dapli dads</string>
+    <string name="add_die">Agiuntar in dad</string>
+    <string name="remove_die">Allontanar in dad</string>
+    <string name="dice_edit">%1$s · Modifitgar</string>
+    <string name="custom_range">Spazi 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, betg trà</string>
+    <string name="roll_all_dice">Trair %1$s</string>
+    <string name="hold_to_focus">Avrir la vista agena</string>
+    <string name="hold_to_see_total">Mussar la summa</string>
+    <string name="total_title">Summa</string>
+    <string name="tap_to_return">Tutgar per returnar</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Instrucziun</string>
+    <string name="how_gestures_heading">Gests</string>
+    <string name="how_works_heading">Co che funcziunescha</string>
+    <string name="how_tap_title">Tutgar per trair</string>
+    <string name="how_tap_text">Tutga in dad per al trair. En ina vista agena tutga la surfatscha dals dads per trair tuts ensemen.</string>
+    <string name="how_switch_title">Midar la vista</string>
+    <string name="how_switch_text">Tutga il titel survart sin la visur per tscherner ina vista da dads u per returnar a «Tut ils dads».</string>
+    <string name="how_focus_title">Tegnair smatgà per focussar</string>
+    <string name="how_focus_text">Tegna smatgà in dad en «Tut ils dads» per avrir sia vista agena.</string>
+    <string name="how_more_title">Dapli dads</string>
+    <string name="how_more_text">Tutga «Dapli dads» per agiuntar in dad e duvra + e − per fixar quants. Cura che ti entras en «Dapli dads» u «Modifitgar» vegnan ils resultats stizzads: ti preparas in nov trair. Tutga la surfatscha dals dads per trair e returnar a la vista simpla.</string>
+    <string name="how_total_title">Tegnair smatgà per la summa</string>
+    <string name="how_total_text">Suenter avair tratg plirs dads, tegna smatgada la surfatscha dals dads per vesair la summa. Tutga in lieu qualsevon u «Tutgar per returnar» per returnar tar tes dads.</string>
+    <string name="how_combine_title">Summar ils trairs</string>
+    <string name="how_combine_text">Cumbinescha differents dads e lur resultats cun la funcziun «Summar ils trairs».</string>
+    <string name="how_custom_title">Trair agen</string>
+    <string name="how_custom_text">Duvra «Agen» per trair in numer en il spazi tschernì.</string>
+    <string name="how_coin_title">Munaida</string>
+    <string name="how_coin_text">Ina munaida è in dad cun duas broscha: 1 e 2. En ils parameters pos ti als mussar sco Chau e Cua u sco numers. Cun plirs munaidas tegna smatgà per vesair la summa.</string>
 </resources>

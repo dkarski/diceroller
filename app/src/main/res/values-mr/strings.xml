@@ -69,4 +69,37 @@
     <string name="privacy_data">सेटिंग्ज फक्त याच फोनमध्ये जतन होतात आणि ॲप काढल्यावर हटतात. काहीही गोळा, पाठवले किंवा इतरांशी शेअर केले जात नाही. फेके जतन केले जात नाहीत.</string>
     <string name="about_legal">कायदेशीर माहिती</string>
     <string name="legal_notes">%1$s हे स्वतंत्र ॲप आहे. त्यात तृतीय पक्षाचे ट्रेडमार्क नाहीत.</string>
+    <string name="select_view">दृश्य निवडा</string>
+    <string name="all_dice">सर्व फासे</string>
+    <string name="more_dice">आणखी फासे</string>
+    <string name="add_die">फासा जोडा</string>
+    <string name="remove_die">फासा काढा</string>
+    <string name="dice_edit">%1$s · संपादित करा</string>
+    <string name="custom_range">श्रेणी 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, फेकलेला नाही</string>
+    <string name="roll_all_dice">%1$s फेका</string>
+    <string name="hold_to_focus">स्वतंत्र दृश्य उघडा</string>
+    <string name="hold_to_see_total">बेरीज दाखवा</string>
+    <string name="total_title">बेरीज</string>
+    <string name="tap_to_return">परत जाण्यासाठी टॅप करा</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">वापर कसा करायचा</string>
+    <string name="how_gestures_heading">जेश्चर</string>
+    <string name="how_works_heading">हे कसे चालते</string>
+    <string name="how_tap_title">फेकण्यासाठी टॅप करा</string>
+    <string name="how_tap_text">फासा फेकण्यासाठी त्यावर टॅप करा. स्वतंत्र दृश्यात फाशांच्या भागावर टॅप केल्यास सर्व फासे एकदम फेकले जातात.</string>
+    <string name="how_switch_title">दृश्य बदला</string>
+    <string name="how_switch_text">फाशांचे दृश्य निवडण्यासाठी किंवा «सर्व फासे» वर परत जाण्यासाठी स्क्रीनच्या वरच्या शीर्षकावर टॅप करा.</string>
+    <string name="how_focus_title">निवडण्यासाठी दाबून ठेवा</string>
+    <string name="how_focus_text">«सर्व फासे» मध्ये एखादा फासा दाबून ठेवा, त्याचे स्वतंत्र दृश्य उघडेल.</string>
+    <string name="how_more_title">आणखी फासे</string>
+    <string name="how_more_text">फासा जोडण्यासाठी «आणखी फासे» वर टॅप करा, मग + आणि − ने संख्या ठरवा. «आणखी फासे» किंवा «संपादित करा» मध्ये गेल्यावर निकाल पुसले जातात: तुम्ही नवा रोल तयार करत आहात. फेकण्यासाठी आणि साध्या दृश्यावर परतण्यासाठी फाशांच्या भागावर टॅप करा.</string>
+    <string name="how_total_title">बेरीज पाहण्यासाठी दाबून ठेवा</string>
+    <string name="how_total_text">अनेक फासे फेकल्यानंतर बेरीज पाहण्यासाठी फाशांचा भाग दाबून ठेवा. फाशांकडे परतण्यासाठी कुठेही किंवा «परत जाण्यासाठी टॅप करा» वर टॅप करा.</string>
+    <string name="how_combine_title">फेके जोडा</string>
+    <string name="how_combine_text">«फेके जोडा» सुविधेने वेगवेगळे फासे आणि त्यांचे निकाल एकत्र करा.</string>
+    <string name="how_custom_title">स्वतःचा रोल</string>
+    <string name="how_custom_text">तुम्ही निवडलेल्या श्रेणीतील संख्या फेकण्यासाठी «स्वतःचा» वापरा.</string>
+    <string name="how_coin_title">नाणे</string>
+    <string name="how_coin_text">नाणे म्हणजे दोन बाजू असलेला फासा: 1 आणि 2. सेटिंग्जमध्ये ते «छापा» आणि «काटा» किंवा संख्या म्हणून दाखवता येतात. अनेक नाण्यांसाठी बेरीज पाहण्यासाठी दाबून ठेवा.</string>
 </resources>

@@ -69,4 +69,37 @@
     <string name="privacy_data">Je instellingen worden alleen op deze telefoon opgeslagen en verwijderd als je de app verwijdert. Er wordt niets verzameld, verstuurd of met derden gedeeld. Worpen worden niet opgeslagen.</string>
     <string name="about_legal">Juridische informatie</string>
     <string name="legal_notes">%1$s is een onafhankelijke app. De app bevat geen handelsmerken van derden.</string>
+    <string name="select_view">Weergave kiezen</string>
+    <string name="all_dice">Alle dobbelstenen</string>
+    <string name="more_dice">Meer dobbelstenen</string>
+    <string name="add_die">Dobbelsteen toevoegen</string>
+    <string name="remove_die">Dobbelsteen verwijderen</string>
+    <string name="dice_edit">%1$s · Bewerken</string>
+    <string name="custom_range">Bereik 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, niet gegooid</string>
+    <string name="roll_all_dice">%1$s gooien</string>
+    <string name="hold_to_focus">Eigen weergave openen</string>
+    <string name="hold_to_see_total">Totaal tonen</string>
+    <string name="total_title">Totaal</string>
+    <string name="tap_to_return">Tik om terug te gaan</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Hoe werkt het</string>
+    <string name="how_gestures_heading">Gebaren</string>
+    <string name="how_works_heading">Hoe het werkt</string>
+    <string name="how_tap_title">Tik om te gooien</string>
+    <string name="how_tap_text">Tik op een dobbelsteen om te gooien. In een eigen weergave gooi je alle dobbelstenen tegelijk door op het dobbelgebied te tikken.</string>
+    <string name="how_switch_title">Van weergave wisselen</string>
+    <string name="how_switch_text">Tik bovenaan op de titel om een eigen weergave te kiezen of terug te gaan naar Alle dobbelstenen.</string>
+    <string name="how_focus_title">Ingedrukt houden om te focussen</string>
+    <string name="how_focus_text">Houd een dobbelsteen in Alle dobbelstenen ingedrukt om de eigen weergave te openen.</string>
+    <string name="how_more_title">Meer dobbelstenen</string>
+    <string name="how_more_text">Tik op Meer dobbelstenen om een dobbelsteen toe te voegen en stel het aantal in met + en −. Bij Meer dobbelstenen of Bewerken worden de resultaten gewist: je bereidt een nieuwe worp voor. Tik op het dobbelgebied om te gooien en terug te keren naar de eenvoudige weergave.</string>
+    <string name="how_total_title">Ingedrukt houden voor het totaal</string>
+    <string name="how_total_text">Houd na het gooien van meerdere dobbelstenen het dobbelgebied ingedrukt voor het totaal. Tik ergens of op ‘Tik om terug te gaan’ om terug te gaan naar je dobbelstenen.</string>
+    <string name="how_combine_title">Worpen optellen</string>
+    <string name="how_combine_text">Combineer verschillende dobbelstenen en hun resultaten met de functie ‘Worpen optellen’.</string>
+    <string name="how_custom_title">Eigen worp</string>
+    <string name="how_custom_text">Gebruik ‘Eigen’ om een getal in je gekozen bereik te gooien.</string>
+    <string name="how_coin_title">Munt</string>
+    <string name="how_coin_text">Een munt is een dobbelsteen met twee zijden, 1 en 2. In Instellingen toon je ze als Kop en Munt of als getallen. Houd bij meerdere munten ingedrukt om het totaal te zien.</string>
 </resources>

@@ -68,4 +68,37 @@
     <string name="privacy_data">設定はこのスマートフォンにのみ保存され、アプリをアンインストールすると削除されます。収集、送信、第三者との共有は一切ありません。出目は保存されません。</string>
     <string name="about_legal">法的情報</string>
     <string name="legal_notes">%1$s は独立したアプリです。第三者の商標は含みません。</string>
+    <string name="select_view">ビューを選択</string>
+    <string name="all_dice">すべてのダイス</string>
+    <string name="more_dice">ダイスを増やす</string>
+    <string name="add_die">ダイスを追加</string>
+    <string name="remove_die">ダイスを削除</string>
+    <string name="dice_edit">%1$s · 編集</string>
+    <string name="custom_range">範囲 1–%1$d</string>
+    <string name="die_not_rolled">%1$s、未投擲</string>
+    <string name="roll_all_dice">%1$s を振る</string>
+    <string name="hold_to_focus">専用ビューを開く</string>
+    <string name="hold_to_see_total">合計を表示</string>
+    <string name="total_title">合計</string>
+    <string name="tap_to_return">タップして戻る</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">使い方</string>
+    <string name="how_gestures_heading">ジェスチャー</string>
+    <string name="how_works_heading">しくみ</string>
+    <string name="how_tap_title">タップして振る</string>
+    <string name="how_tap_text">ダイスをタップすると振れます。専用ビューでは、ダイスの領域をタップするとすべてのダイスを一度に振ります。</string>
+    <string name="how_switch_title">ビューを切り替え</string>
+    <string name="how_switch_text">画面上部のタイトルをタップして、専用のダイスビューを選ぶか「すべてのダイス」に戻ります。</string>
+    <string name="how_focus_title">長押しでフォーカス</string>
+    <string name="how_focus_text">「すべてのダイス」でダイスを長押しすると、そのダイスの専用ビューが開きます。</string>
+    <string name="how_more_title">ダイスを増やす</string>
+    <string name="how_more_text">「ダイスを増やす」をタップしてダイスを追加し、+ と − で個数を設定します。「ダイスを増やす」や「編集」を開くと結果が消去されます。新しい投擲の準備になります。ダイスの領域をタップすると振って、シンプルなビューに戻ります。</string>
+    <string name="how_total_title">長押しで合計を表示</string>
+    <string name="how_total_text">複数のダイスを振ったあと、ダイスの領域を長押しすると合計が表示されます。どこかをタップするか「タップして戻る」でダイスに戻ります。</string>
+    <string name="how_combine_title">合計する</string>
+    <string name="how_combine_text">「合計する」機能で、異なるダイスとその結果を合算できます。</string>
+    <string name="how_custom_title">カスタムロール</string>
+    <string name="how_custom_text">「カスタム」を使うと、選んだ範囲内の数を振れます。</string>
+    <string name="how_coin_title">コイン</string>
+    <string name="how_coin_text">コインは 1 と 2 の二面を持つダイスです。設定で「表」「裏」または数字として表示できます。コインが複数あるときは、長押しで合計を表示します。</string>
 </resources>

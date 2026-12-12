@@ -69,4 +69,37 @@
     <string name="privacy_data">அமைப்புகள் இந்த ஃபோனில் மட்டுமே சேமிக்கப்படும், ஆப்பை நீக்கும்போது அழிக்கப்படும். எதுவும் சேகரிக்கப்படுவதோ அனுப்பப்படுவதோ பிறருடன் பகிரப்படுவதோ இல்லை. வீச்சுகள் சேமிக்கப்படுவதில்லை.</string>
     <string name="about_legal">சட்டக் குறிப்புகள்</string>
     <string name="legal_notes">%1$s ஒரு சுயாதீன ஆப். மூன்றாம் தரப்பு வர்த்தக முத்திரைகள் இதில் இல்லை.</string>
+    <string name="select_view">காட்சியைத் தேர்ந்தெடு</string>
+    <string name="all_dice">அனைத்துப் பகடைகள்</string>
+    <string name="more_dice">மேலும் பகடைகள்</string>
+    <string name="add_die">பகடையைச் சேர்</string>
+    <string name="remove_die">பகடையை நீக்கு</string>
+    <string name="dice_edit">%1$s · திருத்து</string>
+    <string name="custom_range">வரம்பு 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, உருட்டவில்லை</string>
+    <string name="roll_all_dice">%1$s உருட்டு</string>
+    <string name="hold_to_focus">தனிக் காட்சியைத் திற</string>
+    <string name="hold_to_see_total">மொத்தத்தைக் காட்டு</string>
+    <string name="total_title">மொத்தம்</string>
+    <string name="tap_to_return">திரும்ப தட்டவும்</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">பயன்படுத்தும் முறை</string>
+    <string name="how_gestures_heading">சைகைகள்</string>
+    <string name="how_works_heading">இது எப்படி வேலை செய்கிறது</string>
+    <string name="how_tap_title">உருட்டத் தட்டவும்</string>
+    <string name="how_tap_text">பகடையை உருட்ட அதைத் தட்டவும். தனிக் காட்சியில் பகடைகளின் பகுதியைத் தட்டினால் அனைத்தும் ஒரே நேரத்தில் உருட்டப்படும்.</string>
+    <string name="how_switch_title">காட்சியை மாற்று</string>
+    <string name="how_switch_text">பகடைக் காட்சியைத் தேர்ந்தெடுக்க அல்லது «அனைத்துப் பகடைகள்» க்குத் திரும்ப, திரையின் மேலுள்ள தலைப்பைத் தட்டவும்.</string>
+    <string name="how_focus_title">தேர்ந்தெடுக்க அழுத்திப் பிடிக்கவும்</string>
+    <string name="how_focus_text">«அனைத்துப் பகடைகள்» இல் ஒரு பகடையை அழுத்திப் பிடித்தால் அதன் தனிக் காட்சி திறக்கும்.</string>
+    <string name="how_more_title">மேலும் பகடைகள்</string>
+    <string name="how_more_text">பகடையைச் சேர்க்க «மேலும் பகடைகள்» ஐத் தட்டி, + மற்றும் − மூலம் எண்ணிக்கையை அமைக்கவும். «மேலும் பகடைகள்» அல்லது «திருத்து» ஐத் திறந்தால் முடிவுகள் அழிக்கப்படும்: நீங்கள் புதிய உருட்டலுக்குத் தயாராகிறீர்கள். உருட்டவும் எளிய காட்சிக்குத் திரும்பவும் பகடைகளின் பகுதியைத் தட்டவும்.</string>
+    <string name="how_total_title">மொத்தத்தைப் பார்க்க அழுத்திப் பிடிக்கவும்</string>
+    <string name="how_total_text">பல பகடைகளை உருட்டிய பிறகு மொத்தத்தைப் பார்க்க பகடைகளின் பகுதியை அழுத்திப் பிடிக்கவும். உங்கள் பகடைகளுக்குத் திரும்ப எங்கேனும் அல்லது «திரும்ப தட்டவும்» ஐத் தட்டவும்.</string>
+    <string name="how_combine_title">வீச்சுகளைக் கூட்டு</string>
+    <string name="how_combine_text">«வீச்சுகளைக் கூட்டு» வசதியால் வெவ்வேறு பகடைகளையும் அவற்றின் முடிவுகளையும் இணைக்கவும்.</string>
+    <string name="how_custom_title">சொந்த உருட்டல்</string>
+    <string name="how_custom_text">நீங்கள் தேர்ந்த வரம்பில் ஓர் எண்ணை உருட்ட «சொந்தம்» ஐப் பயன்படுத்தவும்.</string>
+    <string name="how_coin_title">நாணயம்</string>
+    <string name="how_coin_text">நாணயம் என்பது 1, 2 என இரு பக்கங்கள் கொண்ட பகடை. அமைப்புகளில் அவற்றை «தலை» மற்றும் «பூ» ஆகவோ எண்களாகவோ காட்டலாம். பல நாணயங்கள் இருந்தால் மொத்தத்தைப் பார்க்க அழுத்திப் பிடிக்கவும்.</string>
 </resources>

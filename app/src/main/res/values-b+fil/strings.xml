@@ -69,4 +69,37 @@
     <string name="privacy_data">Ang iyong mga setting ay nakaimbak lang sa teleponong ito at nabubura kapag in-uninstall mo ang app. Walang kinokolekta, ipinapadala, o ibinabahagi sa iba. Hindi sine-save ang mga roll.</string>
     <string name="about_legal">Mga legal na paalala</string>
     <string name="legal_notes">Ang %1$s ay isang independiyenteng app. Wala itong trademark ng iba.</string>
+    <string name="select_view">Pumili ng view</string>
+    <string name="all_dice">Lahat ng dice</string>
+    <string name="more_dice">Dagdag na dice</string>
+    <string name="add_die">Magdagdag ng dice</string>
+    <string name="remove_die">Mag-alis ng dice</string>
+    <string name="dice_edit">%1$s · I-edit</string>
+    <string name="custom_range">Saklaw 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, hindi pa naitatapon</string>
+    <string name="roll_all_dice">I-roll ang %1$s</string>
+    <string name="hold_to_focus">Buksan ang nakalaang view</string>
+    <string name="hold_to_see_total">Ipakita ang kabuuan</string>
+    <string name="total_title">Kabuuan</string>
+    <string name="tap_to_return">I-tap para bumalik</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Paano gamitin</string>
+    <string name="how_gestures_heading">Mga galaw</string>
+    <string name="how_works_heading">Paano ito gumagana</string>
+    <string name="how_tap_title">I-tap para i-roll</string>
+    <string name="how_tap_text">I-tap ang isang dice para i-roll ito. Sa nakalaang view, i-tap ang lugar ng mga dice para i-roll ang lahat nang sabay.</string>
+    <string name="how_switch_title">Magpalit ng view</string>
+    <string name="how_switch_text">I-tap ang pamagat sa itaas ng screen para pumili ng nakalaang view ng dice o bumalik sa “Lahat ng dice”.</string>
+    <string name="how_focus_title">Pindutin nang matagal para mag-focus</string>
+    <string name="how_focus_text">Pindutin nang matagal ang isang dice sa “Lahat ng dice” para buksan ang nakalaang view nito.</string>
+    <string name="how_more_title">Dagdag na dice</string>
+    <string name="how_more_text">I-tap ang “Dagdag na dice” para magdagdag ng dice, at gamitin ang + at − para itakda kung ilan. Binubura ng pagpasok sa “Dagdag na dice” o “I-edit” ang mga resulta: naghahanda ka ng bagong roll. I-tap ang lugar ng mga dice para mag-roll at bumalik sa simpleng view.</string>
+    <string name="how_total_title">Pindutin nang matagal para makita ang kabuuan</string>
+    <string name="how_total_text">Pagkatapos mag-roll ng ilang dice, pindutin nang matagal ang lugar ng mga dice para makita ang kabuuan. Mag-tap kahit saan o sa “I-tap para bumalik” para bumalik sa iyong mga dice.</string>
+    <string name="how_combine_title">Pagsamahin ang mga roll</string>
+    <string name="how_combine_text">Pagsamahin ang magkakaibang dice at ang mga resulta nito gamit ang feature na “Pagsamahin ang mga roll”.</string>
+    <string name="how_custom_title">Sariling roll</string>
+    <string name="how_custom_text">Gamitin ang “Custom” para mag-roll ng numero sa saklaw na pinili mo.</string>
+    <string name="how_coin_title">Barya</string>
+    <string name="how_coin_text">Ang barya ay dice na may dalawang panig, 1 at 2. Sa Mga Setting, maipapakita mo ang mga ito bilang Ulo at Buntot o bilang mga numero. Kapag marami ang barya, pindutin nang matagal para makita ang kabuuan.</string>
 </resources>

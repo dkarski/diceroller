@@ -68,4 +68,37 @@
     <string name="privacy_data">Setelan hanya disimpan di ponsel ini dan dihapus saat Anda mencopot aplikasi. Tidak ada yang dikumpulkan, dikirim, atau dibagikan kepada pihak ketiga. Lemparan tidak disimpan.</string>
     <string name="about_legal">Catatan hukum</string>
     <string name="legal_notes">%1$s adalah aplikasi independen. Aplikasi ini tidak memuat merek dagang pihak ketiga.</string>
+    <string name="select_view">Pilih tampilan</string>
+    <string name="all_dice">Semua dadu</string>
+    <string name="more_dice">Lebih banyak dadu</string>
+    <string name="add_die">Tambah dadu</string>
+    <string name="remove_die">Hapus dadu</string>
+    <string name="dice_edit">%1$s · Edit</string>
+    <string name="custom_range">Rentang 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, belum dilempar</string>
+    <string name="roll_all_dice">Lempar %1$s</string>
+    <string name="hold_to_focus">Buka tampilan khusus</string>
+    <string name="hold_to_see_total">Tampilkan total</string>
+    <string name="total_title">Total</string>
+    <string name="tap_to_return">Ketuk untuk kembali</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Cara penggunaan</string>
+    <string name="how_gestures_heading">Gestur</string>
+    <string name="how_works_heading">Cara kerja</string>
+    <string name="how_tap_title">Ketuk untuk melempar</string>
+    <string name="how_tap_text">Ketuk dadu untuk melemparnya. Di tampilan khusus, ketuk area dadu untuk melempar semua dadu sekaligus.</string>
+    <string name="how_switch_title">Ganti tampilan</string>
+    <string name="how_switch_text">Ketuk judul di bagian atas layar untuk memilih tampilan dadu khusus atau kembali ke “Semua dadu”.</string>
+    <string name="how_focus_title">Tahan untuk fokus</string>
+    <string name="how_focus_text">Tekan dan tahan dadu di “Semua dadu” untuk membuka tampilan khususnya.</string>
+    <string name="how_more_title">Lebih banyak dadu</string>
+    <string name="how_more_text">Ketuk “Lebih banyak dadu” untuk menambah dadu, lalu gunakan + dan − untuk mengatur jumlahnya. Masuk ke “Lebih banyak dadu” atau “Edit” akan menghapus hasil: Anda sedang menyiapkan lemparan baru. Ketuk area dadu untuk melempar dan kembali ke tampilan sederhana.</string>
+    <string name="how_total_title">Tahan untuk melihat total</string>
+    <string name="how_total_text">Setelah melempar beberapa dadu, tahan area dadu untuk melihat totalnya. Ketuk di mana saja atau “Ketuk untuk kembali” untuk kembali ke dadu Anda.</string>
+    <string name="how_combine_title">Jumlahkan lemparan</string>
+    <string name="how_combine_text">Gabungkan berbagai dadu dan hasilnya dengan fitur “Jumlahkan lemparan”.</string>
+    <string name="how_custom_title">Lemparan kustom</string>
+    <string name="how_custom_text">Gunakan “Kustom” untuk melempar angka dalam rentang pilihan Anda.</string>
+    <string name="how_coin_title">Koin</string>
+    <string name="how_coin_text">Koin adalah dadu dengan dua sisi, 1 dan 2. Di Setelan, Anda dapat menampilkannya sebagai Gambar dan Angka atau sebagai angka. Dengan beberapa koin, tahan untuk melihat totalnya.</string>
 </resources>

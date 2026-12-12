@@ -69,4 +69,37 @@
     <string name="privacy_data">Тохиргоо зөвхөн энэ утсанд хадгалагдах ба аппыг устгахад устна. Юу ч цуглуулахгүй, илгээхгүй, гуравдагч этгээдтэй хуваалцахгүй. Шидэлтийг хадгалдаггүй.</string>
     <string name="about_legal">Хууль зүйн мэдээлэл</string>
     <string name="legal_notes">%1$s бол бие даасан апп. Гуравдагч этгээдийн барааны тэмдэг агуулаагүй.</string>
+    <string name="select_view">Харагдац сонгох</string>
+    <string name="all_dice">Бүх шоо</string>
+    <string name="more_dice">Илүү шоо</string>
+    <string name="add_die">Шоо нэмэх</string>
+    <string name="remove_die">Шоо хасах</string>
+    <string name="dice_edit">%1$s · Засах</string>
+    <string name="custom_range">Хүрээ 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, шидээгүй</string>
+    <string name="roll_all_dice">%1$s шидэх</string>
+    <string name="hold_to_focus">Тусдаа харагдацыг нээх</string>
+    <string name="hold_to_see_total">Нийлбэрийг харуулах</string>
+    <string name="total_title">Нийлбэр</string>
+    <string name="tap_to_return">Буцахын тулд товшино уу</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Хэрхэн ашиглах</string>
+    <string name="how_gestures_heading">Дохио зангаа</string>
+    <string name="how_works_heading">Хэрхэн ажилладаг</string>
+    <string name="how_tap_title">Шидэхийн тулд товшино уу</string>
+    <string name="how_tap_text">Шоог шидэхийн тулд товшино уу. Тусдаа харагдацад шооны талбарыг товшвол бүгдийг нэг дор шидэнэ.</string>
+    <string name="how_switch_title">Харагдац солих</string>
+    <string name="how_switch_text">Шооны харагдац сонгох эсвэл «Бүх шоо» руу буцахын тулд дэлгэцийн дээд талын гарчгийг товшино уу.</string>
+    <string name="how_focus_title">Сонгохын тулд дараад барина уу</string>
+    <string name="how_focus_text">«Бүх шоо» дотор шоог дараад барьвал түүний тусдаа харагдац нээгдэнэ.</string>
+    <string name="how_more_title">Илүү шоо</string>
+    <string name="how_more_text">Шоо нэмэхийн тулд «Илүү шоо»-ийг товшоод, тоог + ба − товчоор тохируулна уу. «Илүү шоо» эсвэл «Засах»-ийг нээхэд үр дүн арилна: та шинэ шидэлт бэлдэж байна. Шидээд энгийн харагдац руу буцахын тулд шооны талбарыг товшино уу.</string>
+    <string name="how_total_title">Нийлбэрийг харахын тулд дараад барина уу</string>
+    <string name="how_total_text">Хэд хэдэн шоо шидсэний дараа нийлбэрийг харахын тулд шооны талбарыг дараад барина уу. Шоонууд руугаа буцахын тулд хаана ч юм товшино уу эсвэл «Буцахын тулд товшино уу»-ийг товшино уу.</string>
+    <string name="how_combine_title">Шидэлтийг нэмэх</string>
+    <string name="how_combine_text">«Шидэлтийг нэмэх» функцээр өөр өөр шоо болон тэдгээрийн үр дүнг нэгтгэнэ.</string>
+    <string name="how_custom_title">Өөрийн шидэлт</string>
+    <string name="how_custom_text">Сонгосон хүрээнээсээ тоо шидэхийн тулд «Өөрийн»-ийг ашиглана уу.</string>
+    <string name="how_coin_title">Зоос</string>
+    <string name="how_coin_text">Зоос бол 1 ба 2 гэсэн хоёр талтай шоо юм. Тохиргооноос тэдгээрийг «Сүлд» ба «Тоо» эсвэл тоогоор харуулж болно. Хэд хэдэн зоостой үед нийлбэрийг харахын тулд дараад барина уу.</string>
 </resources>

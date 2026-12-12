@@ -68,4 +68,37 @@
     <string name="privacy_data">ဆက်တင်များကို ဤဖုန်းတွင်သာ သိမ်းဆည်းပြီး အက်ပ်ကို ဖယ်ရှားသောအခါ ဖျက်ပစ်သည်။ မည်သည့်အရာကိုမျှ စုဆောင်းခြင်း၊ ပို့ခြင်း သို့မဟုတ် အခြားသူများနှင့် မျှဝေခြင်း မရှိပါ။ ပစ်ချက်များကို မသိမ်းဆည်းပါ။</string>
     <string name="about_legal">ဥပဒေဆိုင်ရာ အချက်အလက်</string>
     <string name="legal_notes">%1$s သည် လွတ်လပ်သော အက်ပ်ဖြစ်သည်။ တတိယပုဂ္ဂိုလ်၏ ကုန်အမှတ်တံဆိပ်များ မပါဝင်ပါ။</string>
+    <string name="select_view">မြင်ကွင်း ရွေးရန်</string>
+    <string name="all_dice">အန်စာအားလုံး</string>
+    <string name="more_dice">အန်စာ ပိုများရန်</string>
+    <string name="add_die">အန်စာ ထည့်ရန်</string>
+    <string name="remove_die">အန်စာ ဖယ်ရန်</string>
+    <string name="dice_edit">%1$s · တည်းဖြတ်ရန်</string>
+    <string name="custom_range">အကွာအဝေး 1–%1$d</string>
+    <string name="die_not_rolled">%1$s၊ မပစ်ရသေးပါ</string>
+    <string name="roll_all_dice">%1$s ပစ်ရန်</string>
+    <string name="hold_to_focus">သီးသန့်မြင်ကွင်း ဖွင့်ရန်</string>
+    <string name="hold_to_see_total">စုစုပေါင်း ပြရန်</string>
+    <string name="total_title">စုစုပေါင်း</string>
+    <string name="tap_to_return">ပြန်သွားရန် ထိပါ</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">အသုံးပြုပုံ</string>
+    <string name="how_gestures_heading">လက်ဟန်များ</string>
+    <string name="how_works_heading">အလုပ်လုပ်ပုံ</string>
+    <string name="how_tap_title">ပစ်ရန် ထိပါ</string>
+    <string name="how_tap_text">အန်စာကို ပစ်ရန် ထိပါ။ သီးသန့်မြင်ကွင်းတွင် အန်စာနေရာကို ထိလျှင် အားလုံးကို တစ်ပြိုင်နက် ပစ်ပါသည်။</string>
+    <string name="how_switch_title">မြင်ကွင်း ပြောင်းရန်</string>
+    <string name="how_switch_text">အန်စာမြင်ကွင်း ရွေးရန် သို့မဟုတ် «အန်စာအားလုံး» သို့ ပြန်သွားရန် မျက်နှာပြင်အပေါ်ရှိ ခေါင်းစဉ်ကို ထိပါ။</string>
+    <string name="how_focus_title">ရွေးရန် ဖိထားပါ</string>
+    <string name="how_focus_text">«အန်စာအားလုံး» တွင် အန်စာတစ်လုံးကို ဖိထားလျှင် ၎င်း၏ သီးသန့်မြင်ကွင်း ပွင့်လာမည်။</string>
+    <string name="how_more_title">အန်စာ ပိုများရန်</string>
+    <string name="how_more_text">အန်စာထည့်ရန် «အန်စာ ပိုများရန်» ကို ထိပြီး + နှင့် − ဖြင့် အရေအတွက် သတ်မှတ်ပါ။ «အန်စာ ပိုများရန်» သို့မဟုတ် «တည်းဖြတ်ရန်» ဖွင့်လျှင် ရလဒ်များ ပျက်သွားမည်- သင်သည် ပစ်ချက်အသစ်ကို ပြင်ဆင်နေခြင်းဖြစ်သည်။ ပစ်ရန်နှင့် ရိုးရှင်းသောမြင်ကွင်းသို့ ပြန်ရန် အန်စာနေရာကို ထိပါ။</string>
+    <string name="how_total_title">စုစုပေါင်းကြည့်ရန် ဖိထားပါ</string>
+    <string name="how_total_text">အန်စာအများအပြား ပစ်ပြီးနောက် စုစုပေါင်းကြည့်ရန် အန်စာနေရာကို ဖိထားပါ။ သင့်အန်စာများသို့ ပြန်ရန် မည်သည့်နေရာကိုမဆို သို့မဟုတ် «ပြန်သွားရန် ထိပါ» ကို ထိပါ။</string>
+    <string name="how_combine_title">ပစ်ချက်များ ပေါင်းရန်</string>
+    <string name="how_combine_text">«ပစ်ချက်များ ပေါင်းရန်» လုပ်ဆောင်ချက်ဖြင့် မတူညီသောအန်စာများနှင့် ၎င်းတို့၏ ရလဒ်များကို ပေါင်းစပ်ပါ။</string>
+    <string name="how_custom_title">ကိုယ်ပိုင်ပစ်ချက်</string>
+    <string name="how_custom_text">သင်ရွေးထားသော အကွာအဝေးအတွင်း ဂဏန်းတစ်ခု ပစ်ရန် «စိတ်ကြိုက်» ကို သုံးပါ။</string>
+    <string name="how_coin_title">အကြွေစေ့</string>
+    <string name="how_coin_text">အကြွေစေ့သည် 1 နှင့် 2 ဟူသော မျက်နှာနှစ်ဖက်ရှိသည့် အန်စာဖြစ်သည်။ ဆက်တင်များတွင် ၎င်းတို့ကို «ခေါင်း» နှင့် «ပန်း» သို့မဟုတ် ဂဏန်းအဖြစ် ပြနိုင်သည်။ အကြွေစေ့အများအပြားရှိလျှင် စုစုပေါင်းကြည့်ရန် ဖိထားပါ။</string>
 </resources>

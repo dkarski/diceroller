@@ -69,4 +69,37 @@
     <string name="privacy_data">Die Einstellungen werden nur auf diesem Telefon gespeichert und beim Deinstallieren der App gelöscht. Nichts wird erfasst, gesendet oder an Dritte weitergegeben. Würfe werden nicht gespeichert.</string>
     <string name="about_legal">Rechtliche Hinweise</string>
     <string name="legal_notes">%1$s ist eine unabhängige App. Sie enthält keine Marken Dritter.</string>
+    <string name="select_view">Ansicht wählen</string>
+    <string name="all_dice">Alle Würfel</string>
+    <string name="more_dice">Mehr Würfel</string>
+    <string name="add_die">Würfel hinzufügen</string>
+    <string name="remove_die">Würfel entfernen</string>
+    <string name="dice_edit">%1$s · Bearbeiten</string>
+    <string name="custom_range">Bereich 1–%1$d</string>
+    <string name="die_not_rolled">%1$s, nicht gewürfelt</string>
+    <string name="roll_all_dice">%1$s würfeln</string>
+    <string name="hold_to_focus">Eigene Ansicht öffnen</string>
+    <string name="hold_to_see_total">Summe anzeigen</string>
+    <string name="total_title">Summe</string>
+    <string name="tap_to_return">Zum Zurückkehren tippen</string>
+    <string name="coin_total_legend">%1$s = 1 · %2$s = 2</string>
+    <string name="how_to_use">Anleitung</string>
+    <string name="how_gestures_heading">Gesten</string>
+    <string name="how_works_heading">So funktioniert es</string>
+    <string name="how_tap_title">Tippen zum Würfeln</string>
+    <string name="how_tap_text">Tippe auf einen Würfel, um zu würfeln. In einer eigenen Ansicht würfelt ein Tipp auf den Würfelbereich alle Würfel auf einmal.</string>
+    <string name="how_switch_title">Ansichten wechseln</string>
+    <string name="how_switch_text">Tippe oben auf den Titel, um eine eigene Würfelansicht zu wählen oder zu Alle Würfel zurückzukehren.</string>
+    <string name="how_focus_title">Gedrückt halten zum Fokussieren</string>
+    <string name="how_focus_text">Halte in Alle Würfel einen Würfel gedrückt, um seine eigene Ansicht zu öffnen.</string>
+    <string name="how_more_title">Mehr Würfel</string>
+    <string name="how_more_text">Tippe auf Mehr Würfel, um einen weiteren Würfel hinzuzufügen, und stelle die Anzahl mit + und − ein. Mit Mehr Würfel oder Bearbeiten werden die Ergebnisse gelöscht: Du bereitest einen neuen Wurf vor. Tippe auf den Würfelbereich, um zu würfeln und zur einfachen Ansicht zurückzukehren.</string>
+    <string name="how_total_title">Gedrückt halten für die Summe</string>
+    <string name="how_total_text">Halte den Würfelbereich nach dem Würfeln mehrerer Würfel gedrückt, um die Summe zu sehen. Tippe irgendwo oder auf „Zum Zurückkehren tippen“, um zu deinen Würfeln zurückzukehren.</string>
+    <string name="how_combine_title">Würfe addieren</string>
+    <string name="how_combine_text">Kombiniere verschiedene Würfel und ihre Ergebnisse mit der Funktion „Würfe addieren“.</string>
+    <string name="how_custom_title">Eigener Wurf</string>
+    <string name="how_custom_text">Mit „Eigener“ würfelst du eine Zahl in deinem gewählten Bereich.</string>
+    <string name="how_coin_title">Münze</string>
+    <string name="how_coin_text">Eine Münze ist ein Würfel mit zwei Seiten, 1 und 2. In den Einstellungen kannst du sie als Kopf und Zahl oder als Zahlen anzeigen. Bei mehreren Münzen siehst du die Summe, wenn du gedrückt hältst.</string>
 </resources>
