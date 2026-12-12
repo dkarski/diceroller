@@ -10,12 +10,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.divider.HorizontalDividerMMD
 import com.mudita.mmd.components.nav_bar.NavigationBarDefaultsMMD
@@ -66,7 +68,8 @@ fun HomeFrame(
                     Spacer(Modifier.width(6.dp))
                     Icon(
                         painterResource(R.drawable.ic_chevron_right), contentDescription = null,
-                        modifier = Modifier.size(20.dp).rotate(if (selectorOpen) -90f else 90f),
+                        // The icon mirrors in RTL, so the quarter turn flips too: down when closed, up when open, in both directions.
+                        modifier = Modifier.size(20.dp).rotate((if (selectorOpen) -90f else 90f) * (if (LocalLayoutDirection.current == LayoutDirection.Rtl) -1f else 1f)),
                     )
                 }
             },

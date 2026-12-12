@@ -11,12 +11,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mudita.mmd.components.lazy.LazyColumnMMD
@@ -84,7 +86,7 @@ private fun TipRow(tip: Tip, last: Boolean) {
             contentAlignment = Alignment.Center,
         ) {
             if (tip.glyph != null) TextMMD(tip.glyph, fontSize = 16.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
-            else Icon(painterResource(R.drawable.ic_chevron_right), null, Modifier.size(28.dp).rotate(90f))
+            else Icon(painterResource(R.drawable.ic_chevron_right), null, Modifier.size(28.dp).rotate(if (LocalLayoutDirection.current == LayoutDirection.Rtl) -90f else 90f))
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             TextMMD(stringResource(tip.title), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold)
