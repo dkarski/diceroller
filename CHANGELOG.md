@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/dkarski/diceroller/compare/v1.1.0...v1.1.1) (2026-12-13)
+
+
+### Improvements
+
+* The app icon was refined to better match the native Mudita Kompakt icon style ([#15](https://github.com/dkarski/diceroller/issues/15)) ([9b5cab1](https://github.com/dkarski/diceroller/commit/9b5cab17dde5c9665ed796b03648581588b78530))
+
 ## [1.1.0](https://github.com/dkarski/diceroller/compare/v1.0.0...v1.1.0) (2026-12-12)
 
 
