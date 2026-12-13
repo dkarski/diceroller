@@ -29,7 +29,8 @@ UI checks on a connected Kompakt run only in a separate `.test` app, so the data
 stays untouched. Remove it afterwards with `adb uninstall dev.dkarski.diceroller.test`.
 
 ```sh
-./gradlew :app:installDebug -PtestInstall
+./gradlew :app:assembleDebug -PtestInstall
+adb -s "$ANDROID_SERIAL" install -r "$(python3 -c 'import json,pathlib; p=pathlib.Path("app/build/outputs/apk/debug/output-metadata.json"); print(p.parent / json.loads(p.read_text())["elements"][0]["outputFile"])')"
 python3 scripts/uitest.py smoke                    # every shared screen opens, arrow and system Back return
 python3 scripts/l10n_shots.py --reset-test-data en pl ka ml   # screenshots of shared screens per language
 python3 scripts/upgrade_test.py v1.0.0             # update over an older version keeps the settings
@@ -143,3 +144,5 @@ release.keyPassword=...
 
 By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).
 
+
+Device commands require the intended `ANDROID_SERIAL`. Read [device readiness](docs/DEVICE.md) before installation or UI checks; build first and install on that serial only.
