@@ -39,7 +39,7 @@ import dev.dkarski.diceroller.AboutHeader
 import dev.dkarski.diceroller.AppConfig
 import dev.dkarski.diceroller.R
 import dev.dkarski.diceroller.ui.components.Illustration
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

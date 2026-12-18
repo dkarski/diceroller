@@ -26,7 +26,7 @@ import androidx.compose.ui.res.stringResource
 import dev.dkarski.diceroller.AppConfig
 import dev.dkarski.diceroller.R
 import dev.dkarski.diceroller.data.AppLanguages
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.components.SecondaryLayout
 
 /** Keep screen on releases the display after this long without a roll or other action. */
