@@ -4,6 +4,8 @@ These rules come from kompakt-app-template and are the same in every app made fr
 README.md, CONTRIBUTING.md and docs/. Codex reads this file directly, Claude Code through CLAUDE.md. If
 AGENTS.local.md exists (local notes outside Git), read it as well.
 
+Follow [Ink Shared](CONTRIBUTING.md#ink-shared) for Gradle inputs, upgrades and rollback.
+
 Every top bar uses `showDivider = false` plus `HorizontalDividerMMD()` (temporary MMD 1.0.2 workaround); new screens
 get it through `SecondaryLayout`.
 
