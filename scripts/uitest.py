@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Short UI checks on the device, only in the separate .test app (./gradlew :app:installDebug -PtestInstall).
+"""Short UI checks on the device, only in the separate .test app (build assembleDebug -PtestInstall, then install on one serial; docs/DEVICE.md).
 
     python3 scripts/uitest.py smoke        # Dice > Settings > Language/About pages/licence document and back
     python3 scripts/uitest.py views        # View selector, More dice, Total, Hold to focus, How to use (doc-1 of TASK-7)
@@ -18,6 +18,9 @@ import sys
 import tempfile
 import time
 from pathlib import Path
+from kompakt_device import Device
+
+_device = Device()
 
 ROOT = Path(__file__).resolve().parent.parent
 APP = "dev.dkarski.diceroller.test"  # never .debug: that one may hold the developer's own data
@@ -26,13 +29,12 @@ SHOTS = ROOT / "screenshots/uitest"
 
 
 def adb(*args, raw=False):
-    out = subprocess.run(["adb", *args], capture_output=True).stdout
+    out = _device.run(*args, raw=True)
     return out if raw else out.decode(errors="replace")
 
 
 def wake():
-    adb("shell", "input", "keyevent", "KEYCODE_WAKEUP"); time.sleep(1)
-    adb("shell", "wm", "dismiss-keyguard"); time.sleep(2)
+    _device.ready()
 
 
 def start():
@@ -44,6 +46,7 @@ def kill():
 
 
 def nodes():
+    _device.ready(package=APP)
     xml = ""
     for _ in range(4):
         adb("shell", "rm", "-f", "/sdcard/u.xml"); adb("shell", "uiautomator", "dump", "/sdcard/u.xml")
@@ -71,7 +74,6 @@ def _center(text):
     n = find(text)
     assert n, ("not found", text, [x["t"] or x["d"] for x in nodes() if x["t"] or x["d"]])
     x1, y1, x2, y2 = n["b"]
-    adb("shell", "input", "keyevent", "KEYCODE_WAKEUP")
     return str((x1 + x2) // 2), str((y1 + y2) // 2)
 
 
@@ -120,7 +122,7 @@ def ok(condition, message):
 def shot(name):
     path = Path(name) if "/" in name else SHOTS / name
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.with_suffix(".png").write_bytes(adb("exec-out", "screencap", "-p", raw=True))
+    _device.ready(package=APP, screenshot=path.with_suffix(".png"))
 
 
 def sheet(out, *names, columns=5):
