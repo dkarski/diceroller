@@ -34,7 +34,7 @@ import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.diceroller.R
 import dev.dkarski.diceroller.data.*
 import dev.dkarski.diceroller.ui.components.AppOutlinedButton
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 
 /** Columns, rows and the square cell size of a dice layout. */

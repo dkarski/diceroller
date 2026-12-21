@@ -36,7 +36,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.diceroller.R
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 
 /** Rows of every list. MMD draws 65 to 80 dp; 64 dp shows one more row per E Ink page. */

@@ -47,7 +47,7 @@ import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.diceroller.R
 import dev.dkarski.diceroller.data.AppLanguage
 import dev.dkarski.diceroller.data.AppLanguages
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.components.SecondaryLayout
 import dev.dkarski.diceroller.ui.theme.AppTheme
 

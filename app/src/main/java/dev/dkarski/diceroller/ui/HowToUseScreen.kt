@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.sp
 import com.mudita.mmd.components.lazy.LazyColumnMMD
 import com.mudita.mmd.components.text.TextMMD
 import dev.dkarski.diceroller.R
-import dev.dkarski.diceroller.ui.components.DottedDivider
+import dev.dkarski.ink.ui.DottedDivider
 import dev.dkarski.diceroller.ui.theme.AppTheme
 
 // Tips are tall (about 110 dp): two per step, so a swipe never jumps over content that was not seen.

@@ -7,6 +7,8 @@ Please follow the [Code of conduct](CODE_OF_CONDUCT.md).
 
 ## Build
 
+Set up [Ink Shared](#ink-shared) before running Gradle.
+
 Requirements: JDK 17 and the Android SDK with Platform 35 and Build-Tools 35. Set `ANDROID_HOME`, or `sdk.dir` in
 `local.properties`.
 
@@ -29,7 +31,8 @@ UI checks on a connected Kompakt run only in a separate `.test` app, so the data
 stays untouched. Remove it afterwards with `adb uninstall dev.dkarski.diceroller.test`.
 
 ```sh
-./gradlew :app:installDebug -PtestInstall
+./gradlew :app:assembleDebug -PtestInstall
+adb -s "$ANDROID_SERIAL" install -r "$(python3 -c 'import json,pathlib; p=pathlib.Path("app/build/outputs/apk/debug/output-metadata.json"); print(p.parent / json.loads(p.read_text())["elements"][0]["outputFile"])')"
 python3 scripts/uitest.py smoke                    # every shared screen opens, arrow and system Back return
 python3 scripts/l10n_shots.py --reset-test-data en pl ka ml   # screenshots of shared screens per language
 python3 scripts/upgrade_test.py v1.0.0             # update over an older version keeps the settings
@@ -44,6 +47,26 @@ libraries or permissions without discussion first.
 
 English in `app/src/main/res/values/strings.xml` is the source for all 63 languages. To add or change a text, see
 [docs/TRANSLATIONS.md](docs/TRANSLATIONS.md).
+
+## Ink Shared
+
+Gradle downloads the Ink UI version in `gradle/libs.versions.toml` from the public
+[Ink Shared](https://github.com/dkarski/ink-shared) repository. No extra setup is needed. To test a locally
+built library, pass `-PinkUiRepo=<directory>`.
+
+For work on Ink UI sources, `./gradlew --include-build "$UI" :app:assembleDebug`
+uses the Ink Shared ui directory in place of the pinned artifact. Verify the pin without
+substitution. Change the version, affected imports and [runtime notices](docs/licenses/README.md)
+together. Revert that set together. Both 0.1.0 and 0.2.0 provide DottedDivider. Switching between them needs only
+the catalog pin and regenerated notices. Check the selector, dedicated dice, settings
+and language list in both themes. Run the smoke and views checks on the test package.
+
+Ink Tools runs from the checkout with Python 3.12+ (required by the local dice configuration). Before and after a delivery, run
+`python3 scripts/check-ink-tools.py` and compare `python3 scripts/store_shots.py --plan`.
+Stop if integrity fails. Update the manifest `scripts/ink_tools.lock.json` and the files
+it lists from one trusted delivery in a separate commit. Revert that commit to roll back.
+Keep dice scenes and scripted rolls in `scripts/store_shots_config.py` and device operations in
+`scripts/uitest.py`. Tools and UI can be updated independently.
 
 ## Pull requests
 
@@ -143,3 +166,5 @@ release.keyPassword=...
 
 By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).
 
+
+Device commands require the intended `ANDROID_SERIAL`. Read [device readiness](docs/DEVICE.md) before installation or UI checks; build first and install on that serial only.
