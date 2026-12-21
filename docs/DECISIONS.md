@@ -91,4 +91,4 @@ Spec: `ink-diceroller` backlog doc-1. Decided with a clickable mockup run on a p
 Ink UI 0.2.0 supplies DottedDivider so fixes to the dotted pattern and theme colours can be shared.
 Screens still choose placement and insets. The solid MMD top bar workaround stays separate.
 No screen calls AppButton, so the button helpers and dice controls stay local.
-Ink Tools 0.1.1 shares the screenshot engine while DiceRoller owns scenes, scripted rolls and interaction.
+Ink Tools 0.4.0 shares the screenshot engine while DiceRoller owns scenes, scripted rolls and interaction.
